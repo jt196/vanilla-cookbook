@@ -259,12 +259,20 @@ describe('Button component', () => {
 })
 
 describe('RecipeViewIngs button rows', () => {
+	const garlic = {
+		ingredient: 'garlic',
+		quantity: 1,
+		unit: 'clove',
+		additional: 'finely chopped',
+		originalString: '1 clove garlic, finely chopped'
+	}
+
 	/** @param {Record<string, unknown>} userSettings */
 	const renderIngs = (userSettings) =>
 		render(RecipeViewIngs, {
 			props: {
-				ingredients: [],
-				sanitizedIngredients: [],
+				ingredients: [garlic],
+				sanitizedIngredients: [garlic],
 				scale: 1,
 				selectedSystem: 'metric',
 				measurementSystem: { system: 'metric' },
@@ -275,21 +283,46 @@ describe('RecipeViewIngs button rows', () => {
 			}
 		})
 
-	it('hides the unit switch and shows the display toggles with the default settings', () => {
+	const extraToggle = () => screen.queryByRole('button', { name: 'Show or hide extra text' })
+
+	it('hides the unit switch and shows the extra toggle with the default settings', () => {
 		renderIngs({ showUnitButtons: false, showDisplayToggles: true })
 		expect(screen.queryByText('Metric')).not.toBeInTheDocument()
-		expect(screen.getByTestId('display-toggles')).toBeInTheDocument()
+		expect(extraToggle()).toBeInTheDocument()
 	})
 
-	it('shows the unit switch and hides the display toggles when set the other way', () => {
+	it('shows the unit switch and hides the extra toggle when set the other way', () => {
 		renderIngs({ showUnitButtons: true, showDisplayToggles: false })
 		expect(screen.getByText('Metric')).toBeInTheDocument()
-		expect(screen.queryByTestId('display-toggles')).not.toBeInTheDocument()
+		expect(extraToggle()).not.toBeInTheDocument()
+		expect(screen.queryByText(/finely chopped/)).not.toBeInTheDocument()
 	})
 
-	it('shows both rows when the settings are missing, as for logged-out visitors', () => {
+	it('shows both when the settings are missing, as for logged-out visitors', () => {
 		renderIngs({})
 		expect(screen.getByText('Metric')).toBeInTheDocument()
-		expect(screen.getByTestId('display-toggles')).toBeInTheDocument()
+		expect(extraToggle()).toBeInTheDocument()
+	})
+
+	it('expands and collapses the extra text on the line itself', async () => {
+		renderIngs({})
+		const toggle = /** @type {HTMLElement} */ (extraToggle())
+		expect(toggle).toHaveAttribute('aria-expanded', 'false')
+		expect(screen.queryByText('finely chopped')).not.toBeInTheDocument()
+
+		await fireEvent.click(toggle)
+		expect(toggle).toHaveAttribute('aria-expanded', 'true')
+		expect(screen.getByText('finely chopped')).toBeInTheDocument()
+		// Toggling doesn't strike the ingredient through
+		expect(document.querySelector('.struck')).toBeNull()
+
+		await fireEvent.click(toggle)
+		expect(screen.queryByText('finely chopped')).not.toBeInTheDocument()
+	})
+
+	it('starts expanded when Display Extra is on', () => {
+		renderIngs({ ingExtra: true })
+		expect(extraToggle()).toHaveAttribute('aria-expanded', 'true')
+		expect(screen.getByText('finely chopped')).toBeInTheDocument()
 	})
 })

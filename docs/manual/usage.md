@@ -114,11 +114,11 @@ By default, your chosen system will be selected. The recipe system will have an 
 
 US Vol = US volumetric, e.g. cups etc.
 
-#### Second Row - Display
+#### Extra Text
 
 Ingredient display has been optimised for easy skimming. We remove some extra stuff, but sometimes you need to check it.
 
-- **Extra** - displays instructions etc - items that go after a comma or are in brackets, e.g. "1 potato, King Edward". I'm often not interested in these extras, but it's handy to just double check what's there.
+Extra text is what goes after a comma or in brackets, e.g. "1 potato, King Edward". It's hidden by default. Lines that have some show a small **…** after the ingredient: tap it to show that line's extra text, and tap the text to hide it again. To show it on every line by default, turn on **Display Extra** in your recipe settings.
 
 To see an ingredient line as it was written, open the ingredients in [edit mode](#editing-in-place), or turn on **Display Original** in your recipe settings.
 
@@ -440,7 +440,7 @@ Configure how ingredients are displayed. See also [ingredients docs](./ingredien
 
 - **Teaspoons instead of grams** - use these instead of weight for smaller measures
 - **Show Unit Switch** - show the Metric / US Vol / Imperial buttons on recipes
-- **Show Display Toggles** - show the **Extra** button on recipes
+- **Show Display Toggles** - show the small **…** toggle on ingredient lines with extra text
 - **Display Cup Match** - show each ingredient's density match (and its confidence) inline when converting to and from US Cups
 - **Display Original** - show ingredient lines as written instead of parsed
 - **Display Extra** - set as default

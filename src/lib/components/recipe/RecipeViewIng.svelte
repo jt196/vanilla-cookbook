@@ -13,12 +13,13 @@
 	import { i18nMap } from '$lib/submodules/recipe-ingredient-parser/src/i18n'
 	import { t } from '$lib/stores/locale.js'
 
-	/** @type {{ingredient: any, ingredientIndex?: number, scale: any, displayExtra: any, displayDryMatch: any, displayOriginal: any, displaySymbol?: boolean, selectedSystem: any, recipeUid: any, userLanguage?: string, onCheckMatch?: (matchText: string) => void}} */
+	/** @type {{ingredient: any, ingredientIndex?: number, scale: any, displayExtra: any, showExtraToggle?: boolean, displayDryMatch: any, displayOriginal: any, displaySymbol?: boolean, selectedSystem: any, recipeUid: any, userLanguage?: string, onCheckMatch?: (matchText: string) => void}} */
 	let {
 		ingredient,
 		ingredientIndex = 0,
 		scale,
 		displayExtra,
+		showExtraToggle = true,
 		displayDryMatch,
 		displaySymbol,
 		displayOriginal,
@@ -38,6 +39,9 @@
 	let struckThrough = $state(false)
 	let isHighlighted = $state(false)
 	let showAlternatives = $state(false)
+	// Per-line choice to show or hide the extra text; until then the user's default applies
+	let extraOpen = $state(/** @type {boolean|null} */ (null))
+	const showExtra = $derived(extraOpen ?? !!displayExtra)
 
 	// Step 2: Modify handleClick to toggle the struckThrough state
 	function handleClick() {
@@ -66,7 +70,7 @@
 
 	const stopExtras = ['and', 'or']
 	const extraText = $derived.by(() => {
-		if (!displayExtra || !ingredient.additional) return null
+		if (!ingredient.additional) return null
 		const parts = ingredient.additional
 			.split(',')
 			.map((p) => p.trim())
@@ -174,7 +178,25 @@
 						<span>
 							<!-- eslint-disable-next-line svelte/no-at-html-tags -- sanitised with getSanitizedHTML (view page) -->
 							{@html ingredient.ingredient}
-							{#if extraText}
+							{#if extraText && showExtraToggle}
+								<button
+									type="button"
+									class="extra-toggle"
+									class:open={showExtra}
+									aria-label={$t('recipeView.toggleExtra')}
+									title={$t('recipeView.toggleExtra')}
+									aria-expanded={showExtra}
+									onclick={(event) => {
+										event.stopPropagation()
+										extraOpen = !showExtra
+									}}>
+									{#if showExtra}
+										<i>{extraText}</i>
+									{:else}
+										<span aria-hidden="true">…</span>
+									{/if}
+								</button>
+							{:else if extraText && showExtra}
 								<i> | {extraText}</i>
 							{/if}
 							{#if inlineAlternatives.length}
@@ -387,6 +409,32 @@
 		padding: 0 0.15rem;
 		cursor: pointer;
 		vertical-align: middle;
+	}
+
+	.extra-toggle {
+		background: transparent;
+		border: 1px solid transparent;
+		border-radius: 999px;
+		color: color-mix(in oklab, var(--color-base-content) 65%, transparent);
+		cursor: pointer;
+		font: inherit;
+		line-height: 1;
+		padding: 0.1rem 0.4rem;
+		margin: 0 0.15rem;
+		vertical-align: baseline;
+		&:not(.open) {
+			border-color: currentColor;
+			font-size: 0.75em;
+			letter-spacing: 0.05em;
+		}
+		&.open {
+			padding: 0 0.15rem;
+			text-align: left;
+		}
+		&:hover,
+		&:focus-visible {
+			color: var(--color-base-content);
+		}
 	}
 
 	.alt-toggle {

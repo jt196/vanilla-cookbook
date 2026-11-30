@@ -184,7 +184,7 @@ By default, the Extra is hidden, to allow for a clean ingredients list. You can 
 
 ![volumetric-conversion-original](../images/ingredients-extra-hidden.png)
 
-Click on the **Extra** button to show the extra instructions:
+Lines with extra text show a small **…** after the ingredient. Tap it to show that line's extra text, and tap the text to hide it again:
 
 ![volumetric-conversion-original](../images/ingredients-extra-visible.png)
 
