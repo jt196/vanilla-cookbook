@@ -87,6 +87,8 @@ export function clearIngredientCache() {
  * @param {string} toSystem - The measurement system to convert to (e.g., 'imperial').
  * @param {boolean} [skipSmallUnits=false] - Whether to skip conversion of small units like 'pinch' or 'dash'.
  * @param {string} [lang='eng'] - Language code for unit symbols and formatting.
+ * @param {import('./converter.js').SavedIngredientMatches} [savedMatches] - Confirmed density
+ *   matches, which win over fuzzy matching.
  * @returns {Promise<Object[]>} A promise that resolves to the array of converted ingredient objects.
  *
  * @example
@@ -102,7 +104,8 @@ export async function convertIngredientsBackend(
 	fromSystem,
 	toSystem,
 	skipSmallUnits = false,
-	lang = 'eng'
+	lang = 'eng',
+	savedMatches = {}
 ) {
 	try {
 		// Get cached Fuse instance (creates new one if cache is empty)
@@ -120,7 +123,14 @@ export async function convertIngredientsBackend(
 				return normalizeIngredient({ ...ingredient }, {}, lang)
 			}
 
-			const converted = manipulateIngredient(ingredient, fromSystem, toSystem, fuse, lang)
+			const converted = manipulateIngredient(
+				ingredient,
+				fromSystem,
+				toSystem,
+				fuse,
+				lang,
+				savedMatches
+			)
 
 			// If the conversion failed, return the normalised original ingredient
 			if (!converted || converted.error) {
@@ -135,4 +145,20 @@ export async function convertIngredientsBackend(
 		// Fallback: return normalized original ingredients
 		return ingredients.map((ingredient) => normalizeIngredient({ ...ingredient }, {}, lang))
 	}
+}
+
+/**
+ * Searches the ingredient density table, best match first, for the match picker.
+ *
+ * @param {string} query - Text to search for
+ * @param {number} [limit=8] - Maximum number of results
+ * @returns {Promise<Array<{ name: string, gramsPerCup: number }>>}
+ */
+export async function searchIngredients(query, limit = 8) {
+	const text = typeof query === 'string' ? query.trim() : ''
+	if (!text) return []
+	const fuse = await getCachedFuse()
+	return fuse
+		.search(text, { limit })
+		.map(({ item }) => ({ name: item.name, gramsPerCup: item.gramsPerCup }))
 }

@@ -2,6 +2,7 @@
 	import { untrack } from 'svelte'
 	import Scale from '$lib/components/ui/Scale.svelte'
 	import RecipeViewIng from '$lib/components/recipe/RecipeViewIng.svelte'
+	import IngredientMatchDialog from '$lib/components/recipe/IngredientMatchDialog.svelte'
 	import Button from '$lib/components/ui/Button.svelte'
 	import Badge from '$lib/components/ui/Badge.svelte'
 	import { i18nMap } from '$lib/submodules/recipe-ingredient-parser/src/i18n'
@@ -14,12 +15,13 @@
 	import { shoppingItemFromIngredient, shoppingUnitLabel } from '$lib/utils/shopping'
 	import { t } from '$lib/stores/locale.js'
 
-	/** @type {{ingredients: any, sanitizedIngredients: any, scale: any, selectedSystem: any, measurementSystem: any, recipeUid: any, user: any, onScaleChange?: (scale: number) => void, onSelectedSystemChange?: (system: string) => void, baseServings?: number }} */
+	/** @type {{ingredients: any, sanitizedIngredients: any, scale: any, selectedSystem: any, measurementSystem: any, recipeUid: any, user: any, onScaleChange?: (scale: number) => void, onSelectedSystemChange?: (system: string) => void, onMatchesChanged?: () => void, baseServings?: number }} */
 	let {
 		ingredients,
 		sanitizedIngredients,
 		onScaleChange,
 		onSelectedSystemChange,
+		onMatchesChanged,
 		measurementSystem,
 		recipeUid,
 		scale,
@@ -41,6 +43,25 @@
 			(selectedSystem === 'americanVolumetric' &&
 				(originalSystem === 'metric' || originalSystem === 'imperial'))
 	)
+
+	// Density matches: logged-in users can confirm or fix them (saved per user)
+	let isMatchOpen = $state(false)
+	let matchFocus = $state(/** @type {string|null} */ (null))
+	const canFixMatches = $derived(!!user?.userId && isVolumetricConversion)
+	const matchedIngredients = $derived(sanitizedIngredients.filter((i) => i.matchText))
+	const uncheckedMatchCount = $derived(
+		new Set(
+			matchedIngredients
+				.filter((i) => ['likely', 'guess', 'none'].includes(i.matchConfidence))
+				.map((i) => i.matchText)
+		).size
+	)
+
+	/** @param {string|null} [matchText] - Open on one ingredient, or all when omitted */
+	function openMatches(matchText = null) {
+		matchFocus = matchText
+		isMatchOpen = true
+	}
 
 	// Determine which badges are actually used in the ingredients
 	const hasApprox = $derived(sanitizedIngredients.some((i) => i.approx))
@@ -163,9 +184,23 @@
 				{displayDryMatch}
 				{displayOriginal}
 				{selectedSystem}
-				userLanguage={user?.language || 'eng'} />
+				userLanguage={user?.language || 'eng'}
+				onCheckMatch={canFixMatches ? openMatches : undefined} />
 		{/each}
 	</ul>
+
+	{#if canFixMatches && matchedIngredients.length > 0}
+		<Button
+			style={uncheckedMatchCount ? 'soft' : 'ghost'}
+			color={uncheckedMatchCount ? 'warning' : 'primary'}
+			size="xs"
+			class="mb-2"
+			onclick={() => openMatches()}>
+			{uncheckedMatchCount
+				? $t('recipeView.checkMatchesCount', { count: uncheckedMatchCount })
+				: $t('recipeView.checkMatches')}
+		</Button>
+	{/if}
 
 	{#if hasDefaultDensity}
 		<p class="text-sm italic text-base-content/60 my-2">{$t('recipeView.defaultDensity')}</p>
@@ -272,6 +307,12 @@
 		</div>
 	{/if}
 </div>
+
+<IngredientMatchDialog
+	bind:isOpen={isMatchOpen}
+	ingredients={sanitizedIngredients}
+	focusText={matchFocus}
+	onSaved={onMatchesChanged} />
 
 {#if isAddAllOpen}
 	<Dialog bind:isOpen={isAddAllOpen}>

@@ -276,6 +276,14 @@ As you can see the longer honey ingredient failed. If you want it to work better
 
 - 1 cup honey, Madagascan weeping bee => **336** *grams* honey *| Madagascan weeping bee | Honey (336 g/cup)*
 
+### Checking and fixing matches
+
+When you're logged in and converting between cups and weights, any ingredient whose match isn't a sure thing gets a small warning icon next to it: amber when the match is **Likely** (e.g. "flour" matched "Flour (self-raising)"), red when it's a **Guess** or there's **No match** (water density). An ingredient whose name is exactly a database name gets no icon.
+
+Tap the icon to fix that one ingredient, or use **Check matches** under the ingredient list to see every match in the recipe at once. Each row shows the match and how confident it is. Hit **Change** to search the ingredient database and pick the right one, untick anything you don't want to save, then **Save matches**.
+
+Saved matches are yours: they apply to every recipe with that ingredient name, not just this one, and they don't change the recipe text. "yellow onions" saved as "Onions (minced)" stays matched in every recipe that uses yellow onions. Saved matches show as **Saved**; use **Forget** to send an ingredient back to automatic matching.
+
 ## Advanced: Ingredient Matching Configuration
 
 The conversion feature uses fuzzy matching (Fuse.js) to find ingredients in the density database. The defaults work well for most cases, but advanced users can fine-tune the matching behaviour via environment variables.

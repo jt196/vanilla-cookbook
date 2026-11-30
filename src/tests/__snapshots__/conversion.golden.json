@@ -61,7 +61,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "kosher salt"
    },
    {
     "quantity": 28.5,
@@ -87,7 +89,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "cheese",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "pecorino cheese"
    },
    {
     "quantity": 40.5,
@@ -109,7 +113,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "olive",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "extra-virgin olive oil"
    },
    {
     "quantity": null,
@@ -148,7 +154,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "lemon",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "one lemon"
    },
    {
     "quantity": 0.6,
@@ -169,7 +177,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "pepper",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "red pepper flakes"
    },
    {
     "quantity": 0,
@@ -246,6 +256,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "kosher salt",
     "usedDefaultDensity": false
    },
    {
@@ -272,7 +284,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "cheese",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "pecorino cheese"
    },
    {
     "quantity": 1.6,
@@ -289,6 +303,8 @@
     "matchType": "word",
     "matchedWord": "olive",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "extra-virgin olive oil",
     "usedDefaultDensity": false
    },
    {
@@ -328,7 +344,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "lemon",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "one lemon"
    },
    {
     "quantity": 0,
@@ -344,6 +362,8 @@
     "matchType": "word",
     "matchedWord": "pepper",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "red pepper flakes",
     "usedDefaultDensity": false
    },
    {
@@ -386,7 +406,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "bloem"
    },
    {
     "quantity": 0.85,
@@ -405,7 +427,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "suiker"
    },
    {
     "quantity": 0.5,
@@ -438,7 +462,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "boter",
-    "matchScore": 0.22
+    "matchScore": 0.22,
+    "matchConfidence": "guess",
+    "matchText": "koude boter"
    },
    {
     "quantity": 2,
@@ -481,7 +507,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "rozijnen"
    },
    {
     "quantity": 8,
@@ -536,7 +564,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "paneermeel"
    },
    {
     "quantity": 2,
@@ -850,7 +880,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "mozzarella"
    },
    {
     "quantity": 226.8,
@@ -891,7 +923,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "fuzzy",
-    "matchScore": 0.5
+    "matchScore": 0.5,
+    "matchConfidence": "guess",
+    "matchText": "parmesan cheese"
    },
    {
     "quantity": 1,
@@ -926,7 +960,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "fuzzy",
-    "matchScore": 0.412423964482104
+    "matchScore": 0.412423964482104,
+    "matchConfidence": "guess",
+    "matchText": "parsely"
    },
    {
     "quantity": 54,
@@ -946,7 +982,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "olive oil"
    },
    {
     "quantity": 71,
@@ -969,7 +1007,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "onion"
    },
    {
     "quantity": 2,
@@ -1034,7 +1074,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "basil"
    },
    {
     "quantity": 9.6,
@@ -1055,7 +1097,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "kosher salt"
    },
    {
     "quantity": 4.9,
@@ -1074,7 +1118,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "oregano"
    },
    {
     "quantity": 3.5,
@@ -1098,7 +1144,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "black",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "black pepper"
    },
    {
     "quantity": 2.3,
@@ -1121,7 +1169,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "pepper",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "red pepper flakes"
    },
    {
     "quantity": 15.9,
@@ -1142,7 +1192,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "apple",
-    "matchScore": 0.001
+    "matchScore": 0.001,
+    "matchConfidence": "guess",
+    "matchText": "apple cider vinegar"
    }
   ]
  },
@@ -1197,7 +1249,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "mozzarella"
    },
    {
     "quantity": 8,
@@ -1238,7 +1292,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "fuzzy",
-    "matchScore": 0.5
+    "matchScore": 0.5,
+    "matchConfidence": "guess",
+    "matchText": "parmesan cheese"
    },
    {
     "quantity": 1,
@@ -1268,6 +1324,8 @@
     ],
     "matchType": "fuzzy",
     "matchScore": 0.412423964482104,
+    "matchConfidence": "guess",
+    "matchText": "parsely",
     "usedDefaultDensity": false
    },
    {
@@ -1283,6 +1341,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "olive oil",
     "usedDefaultDensity": false
    },
    {
@@ -1306,7 +1366,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "onion"
    },
    {
     "quantity": 2,
@@ -1366,6 +1428,8 @@
     ],
     "matchType": "exact",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "basil",
     "usedDefaultDensity": false
    },
    {
@@ -1382,6 +1446,8 @@
     "toTaste": true,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "kosher salt",
     "usedDefaultDensity": false
    },
    {
@@ -1397,6 +1463,8 @@
     "unitSystem": null,
     "matchType": "fallback",
     "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "oregano",
     "usedDefaultDensity": true
    },
    {
@@ -1416,6 +1484,8 @@
     "matchType": "word",
     "matchedWord": "black",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "black pepper",
     "usedDefaultDensity": false
    },
    {
@@ -1434,6 +1504,8 @@
     "matchType": "word",
     "matchedWord": "pepper",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "red pepper flakes",
     "usedDefaultDensity": false
    },
    {
@@ -1450,6 +1522,8 @@
     "matchType": "word",
     "matchedWord": "apple",
     "matchScore": 0.001,
+    "matchConfidence": "guess",
+    "matchText": "apple cider vinegar",
     "usedDefaultDensity": false
    }
   ]
@@ -1477,7 +1551,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "olive oil"
    },
    {
     "quantity": 142,
@@ -1500,7 +1576,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "instruction",
-    "matchScore": 0.2996150181638993
+    "matchScore": 0.29961501816389924,
+    "matchConfidence": "likely",
+    "matchText": "onion"
    },
    {
     "quantity": 1,
@@ -1551,7 +1629,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "salt"
    },
    {
     "quantity": 184,
@@ -1572,7 +1652,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "chicken",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "chicken broth"
    },
    {
     "quantity": 28,
@@ -1621,7 +1703,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "paprika"
    },
    {
     "quantity": 1.1,
@@ -1641,7 +1725,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "pepper"
    },
    {
     "quantity": 4.1,
@@ -1662,7 +1748,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "white sugar"
    },
    {
     "quantity": 232,
@@ -1687,7 +1775,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "cream",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "heavy whipping cream"
    },
    {
     "quantity": 14,
@@ -1713,7 +1803,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "basil",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "basil leaves"
    }
   ]
  },
@@ -1735,6 +1827,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "olive oil",
     "usedDefaultDensity": false
    },
    {
@@ -1758,7 +1852,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "instruction",
-    "matchScore": 0.2996150181638993
+    "matchScore": 0.29961501816389924,
+    "matchConfidence": "likely",
+    "matchText": "onion"
    },
    {
     "quantity": 1,
@@ -1804,6 +1900,8 @@
     "toTaste": true,
     "matchType": "exact",
     "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "salt",
     "usedDefaultDensity": false
    },
    {
@@ -1825,7 +1923,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "chicken",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "chicken broth"
    },
    {
     "quantity": 28,
@@ -1870,6 +1970,8 @@
     "unitSystem": null,
     "matchType": "fallback",
     "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "paprika",
     "usedDefaultDensity": true
    },
    {
@@ -1885,6 +1987,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "pepper",
     "usedDefaultDensity": false
    },
    {
@@ -1901,6 +2005,8 @@
     "toTaste": true,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "white sugar",
     "usedDefaultDensity": false
    },
    {
@@ -1926,7 +2032,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "cream",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "heavy whipping cream"
    },
    {
     "quantity": 0.5,
@@ -1947,6 +2055,8 @@
     "matchType": "word",
     "matchedWord": "basil",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "basil leaves",
     "usedDefaultDensity": false
    }
   ]
@@ -2069,7 +2179,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "à c de levure"
    }
   ]
  },
@@ -2191,7 +2303,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "à c de levure"
    }
   ]
  },
@@ -2221,7 +2335,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "butter"
    },
    {
     "quantity": 65.9,
@@ -2241,7 +2357,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "granulated sugar"
    },
    {
     "quantity": 70.9,
@@ -2261,7 +2379,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "brown sugar"
    },
    {
     "quantity": 1,
@@ -2294,7 +2414,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "extract",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "vanilla extract"
    },
    {
     "quantity": 150,
@@ -2314,7 +2436,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 9.287439764962262e-10
+    "matchScore": 9.287439764962262e-10,
+    "matchConfidence": "exact",
+    "matchText": "all purpose flour"
    },
    {
     "quantity": 1.5,
@@ -2334,7 +2458,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "salt"
    },
    {
     "quantity": 2,
@@ -2354,7 +2480,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "baking powder"
    },
    {
     "quantity": 283.5,
@@ -2389,7 +2517,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "salt",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "flaky sea salt"
    }
   ]
  },
@@ -2419,7 +2549,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "butter"
    },
    {
     "quantity": 2.3,
@@ -2439,7 +2571,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "granulated sugar"
    },
    {
     "quantity": 2.5,
@@ -2459,7 +2593,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "brown sugar"
    },
    {
     "quantity": 1,
@@ -2487,6 +2623,8 @@
     "matchType": "word",
     "matchedWord": "extract",
     "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "vanilla extract",
     "usedDefaultDensity": false
    },
    {
@@ -2507,7 +2645,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 9.287439764962262e-10
+    "matchScore": 9.287439764962262e-10,
+    "matchConfidence": "exact",
+    "matchText": "all purpose flour"
    },
    {
     "quantity": 0,
@@ -2522,6 +2662,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "salt",
     "usedDefaultDensity": false
    },
    {
@@ -2537,6 +2679,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "baking powder",
     "usedDefaultDensity": false
    },
    {
@@ -2567,6 +2711,8 @@
     "matchType": "word",
     "matchedWord": "salt",
     "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "flaky sea salt",
     "usedDefaultDensity": false
    }
   ]
@@ -2595,7 +2741,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "meringue",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "meringue cookies"
    },
    {
     "quantity": 240,
@@ -2619,7 +2767,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "mexican",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "mexican wedding cookies"
    },
    {
     "quantity": 680.39,
@@ -2656,7 +2806,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "granulated sugar"
    },
    {
     "quantity": 3.7,
@@ -2677,7 +2829,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "lemon",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "lemon zest"
    },
    {
     "quantity": 464,
@@ -2697,7 +2851,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "heavy cream"
    },
    {
     "quantity": 60,
@@ -2731,7 +2887,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "fuzzy",
-    "matchScore": 0.5
+    "matchScore": 0.5,
+    "matchConfidence": "guess",
+    "matchText": "powdered sugar"
    },
    {
     "quantity": 14,
@@ -2752,7 +2910,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "extract",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "vanilla extract"
    },
    {
     "quantity": 1.5,
@@ -2772,7 +2932,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "salt"
    }
   ]
  },
@@ -2800,7 +2962,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "meringue",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "meringue cookies"
    },
    {
     "quantity": 8.5,
@@ -2824,7 +2988,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "mexican",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "mexican wedding cookies"
    },
    {
     "quantity": 1.5,
@@ -2856,6 +3022,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "granulated sugar",
     "usedDefaultDensity": false
    },
    {
@@ -2872,6 +3040,8 @@
     "matchType": "word",
     "matchedWord": "lemon",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "lemon zest",
     "usedDefaultDensity": false
    },
    {
@@ -2892,7 +3062,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "heavy cream"
    },
    {
     "quantity": 2.1,
@@ -2926,7 +3098,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "fuzzy",
-    "matchScore": 0.5
+    "matchScore": 0.5,
+    "matchConfidence": "guess",
+    "matchText": "powdered sugar"
    },
    {
     "quantity": 0.5,
@@ -2942,6 +3116,8 @@
     "matchType": "word",
     "matchedWord": "extract",
     "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "vanilla extract",
     "usedDefaultDensity": false
    },
    {
@@ -2957,6 +3133,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "salt",
     "usedDefaultDensity": false
    }
   ]
@@ -2985,7 +3163,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "oats",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "old fashioned rolled oats"
    },
    {
     "quantity": 946.4,
@@ -3005,7 +3185,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "water"
    },
    {
     "quantity": 3.6,
@@ -3025,7 +3207,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "kosher salt"
    },
    {
     "quantity": 3.1,
@@ -3045,7 +3229,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.001
+    "matchScore": 0.001,
+    "matchConfidence": "likely",
+    "matchText": "cinnamon"
    },
    {
     "quantity": 19.5,
@@ -3066,7 +3252,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "maple syrup"
    },
    {
     "quantity": 48.5,
@@ -3087,7 +3275,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "oats",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "old fashioned rolled oats"
    },
    {
     "quantity": 177.4,
@@ -3107,7 +3297,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "water"
    },
    {
     "quantity": 0.6,
@@ -3127,7 +3319,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "kosher salt"
    },
    {
     "quantity": 0.5,
@@ -3147,7 +3341,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.001
+    "matchScore": 0.001,
+    "matchConfidence": "likely",
+    "matchText": "cinnamon"
    }
   ]
  },
@@ -3175,7 +3371,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "oats",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "old fashioned rolled oats"
    },
    {
     "quantity": 2.1,
@@ -3195,7 +3393,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "water"
    },
    {
     "quantity": 0.1,
@@ -3210,6 +3410,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "kosher salt",
     "usedDefaultDensity": false
    },
    {
@@ -3225,6 +3427,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 0.001,
+    "matchConfidence": "likely",
+    "matchText": "cinnamon",
     "usedDefaultDensity": false
    },
    {
@@ -3241,6 +3445,8 @@
     "optional": true,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "maple syrup",
     "usedDefaultDensity": false
    },
    {
@@ -3262,7 +3468,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "oats",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "old fashioned rolled oats"
    },
    {
     "quantity": 6.3,
@@ -3282,7 +3490,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "water"
    },
    {
     "quantity": 0,
@@ -3297,6 +3507,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "kosher salt",
     "usedDefaultDensity": false
    },
    {
@@ -3312,6 +3524,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 0.001,
+    "matchConfidence": "likely",
+    "matchText": "cinnamon",
     "usedDefaultDensity": false
    }
   ]
@@ -3360,7 +3574,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "chicken",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "chicken broth"
    },
    {
     "quantity": 56,
@@ -3394,7 +3610,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "lemon juice"
    },
    {
     "quantity": 40.5,
@@ -3417,7 +3635,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "olive oil"
    },
    {
     "quantity": 3,
@@ -3454,7 +3674,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "oregano"
    },
    {
     "quantity": 4.8,
@@ -3474,7 +3696,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "kosher salt"
    },
    {
     "quantity": 0,
@@ -3535,7 +3759,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "chicken",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "chicken broth"
    },
    {
     "quantity": 2,
@@ -3569,7 +3795,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "lemon juice"
    },
    {
     "quantity": 1.6,
@@ -3587,6 +3815,8 @@
     ],
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "olive oil",
     "usedDefaultDensity": false
    },
    {
@@ -3620,6 +3850,8 @@
     ],
     "matchType": "fallback",
     "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "oregano",
     "usedDefaultDensity": true
    },
    {
@@ -3635,6 +3867,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "kosher salt",
     "usedDefaultDensity": false
    },
    {
@@ -3675,7 +3909,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "olive oil"
    },
    {
     "quantity": 0.5,
@@ -3728,7 +3964,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "seasoning",
-    "matchScore": 0.13682105473575515
+    "matchScore": 0.13682105473575515,
+    "matchConfidence": "guess",
+    "matchText": "stone house seasoning"
    },
    {
     "quantity": 7.4,
@@ -3769,7 +4007,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "oregano"
    },
    {
     "quantity": 0,
@@ -3802,7 +4042,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.0597035286583837
+    "matchScore": 0.0597035286583837,
+    "matchConfidence": "likely",
+    "matchText": "tomato sauce"
    },
    {
     "quantity": 8,
@@ -3840,7 +4082,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "fuzzy",
-    "matchScore": 0.5
+    "matchScore": 0.5,
+    "matchConfidence": "guess",
+    "matchText": "parmesan cheese"
    },
    {
     "quantity": 113.5,
@@ -3864,7 +4108,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "ricotta",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "ricotta cheese"
    }
   ]
  },
@@ -3886,6 +4132,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "olive oil",
     "usedDefaultDensity": false
    },
    {
@@ -3934,6 +4182,8 @@
     "matchType": "word",
     "matchedWord": "seasoning",
     "matchScore": 0.13682105473575515,
+    "matchConfidence": "guess",
+    "matchText": "stone house seasoning",
     "usedDefaultDensity": false
    },
    {
@@ -3971,6 +4221,8 @@
     ],
     "matchType": "fallback",
     "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "oregano",
     "usedDefaultDensity": true
    },
    {
@@ -4004,7 +4256,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.0597035286583837
+    "matchScore": 0.0597035286583837,
+    "matchConfidence": "likely",
+    "matchText": "tomato sauce"
    },
    {
     "quantity": 8,
@@ -4042,7 +4296,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "fuzzy",
-    "matchScore": 0.5
+    "matchScore": 0.5,
+    "matchConfidence": "guess",
+    "matchText": "parmesan cheese"
    },
    {
     "quantity": 4,
@@ -4066,7 +4322,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "ricotta",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "ricotta cheese"
    }
   ]
  },
@@ -4105,7 +4363,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "milk"
    },
    {
     "quantity": 28.5,
@@ -4128,7 +4388,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "pecans"
    },
    {
     "quantity": 57,
@@ -4151,7 +4413,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "cranberries"
    },
    {
     "quantity": 39.9,
@@ -4171,7 +4435,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "brown sugar"
    }
   ]
  },
@@ -4210,7 +4476,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "milk"
    },
    {
     "quantity": 1,
@@ -4233,7 +4501,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "pecans"
    },
    {
     "quantity": 2,
@@ -4256,7 +4526,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "cranberries"
    },
    {
     "quantity": 1.6,
@@ -4271,6 +4543,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "brown sugar",
     "usedDefaultDensity": false
    }
   ]
@@ -4311,7 +4585,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "platte",
-    "matchScore": 0.3610064201300151
+    "matchScore": 0.3610064201300151,
+    "matchConfidence": "guess",
+    "matchText": "verse platte peterselie"
    },
    {
     "quantity": 1,
@@ -4568,7 +4844,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "olive",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "extra-virgin olive oil"
    },
    {
     "quantity": 35.5,
@@ -4591,7 +4869,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "instruction",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "onion"
    },
    {
     "quantity": 17.7,
@@ -4615,7 +4895,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "bell",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "red bell pepper"
    },
    {
     "quantity": 17.7,
@@ -4638,7 +4920,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "celery"
    },
    {
     "quantity": 0,
@@ -4670,7 +4954,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "capers"
    },
    {
     "quantity": 566.99,
@@ -4707,7 +4993,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "mayonnaise"
    },
    {
     "quantity": 12.5,
@@ -4727,7 +5015,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 9.287439764962262e-10
+    "matchScore": 9.287439764962262e-10,
+    "matchConfidence": "exact",
+    "matchText": "panko bread crumbs"
    },
    {
     "quantity": 2,
@@ -4763,7 +5053,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "mustard",
-    "matchScore": 0.01857804455091699
+    "matchScore": 0.01857804455091699,
+    "matchConfidence": "guess",
+    "matchText": "dijon mustard"
    },
    {
     "quantity": 1,
@@ -4808,7 +5100,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 9.287439764962262e-10
+    "matchScore": 9.287439764962262e-10,
+    "matchConfidence": "exact",
+    "matchText": "panko bread crumbs"
    },
    {
     "quantity": 27,
@@ -4828,7 +5122,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "olive oil"
    }
   ]
  },
@@ -4851,6 +5147,8 @@
     "matchType": "word",
     "matchedWord": "olive",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "extra-virgin olive oil",
     "usedDefaultDensity": false
    },
    {
@@ -4874,7 +5172,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "instruction",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "onion"
    },
    {
     "quantity": 1,
@@ -4893,6 +5193,8 @@
     "matchType": "word",
     "matchedWord": "bell",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "red bell pepper",
     "usedDefaultDensity": false
    },
    {
@@ -4911,6 +5213,8 @@
     ],
     "matchType": "exact",
     "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "celery",
     "usedDefaultDensity": false
    },
    {
@@ -4939,6 +5243,8 @@
     "unitSystem": null,
     "matchType": "fallback",
     "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "capers",
     "usedDefaultDensity": true
    },
    {
@@ -4976,7 +5282,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "mayonnaise"
    },
    {
     "quantity": 0.4,
@@ -4996,7 +5304,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 9.287439764962262e-10
+    "matchScore": 9.287439764962262e-10,
+    "matchConfidence": "exact",
+    "matchText": "panko bread crumbs"
    },
    {
     "quantity": 2,
@@ -5027,6 +5337,8 @@
     "matchType": "word",
     "matchedWord": "mustard",
     "matchScore": 0.01857804455091699,
+    "matchConfidence": "guess",
+    "matchText": "dijon mustard",
     "usedDefaultDensity": false
    },
    {
@@ -5067,6 +5379,8 @@
     "toTaste": true,
     "matchType": "exact",
     "matchScore": 9.287439764962262e-10,
+    "matchConfidence": "exact",
+    "matchText": "panko bread crumbs",
     "usedDefaultDensity": false
    },
    {
@@ -5082,6 +5396,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "olive oil",
     "usedDefaultDensity": false
    }
   ]
@@ -5325,7 +5641,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "sugar"
    },
    {
     "quantity": 56.5,
@@ -5349,7 +5667,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "butter"
    },
    {
     "quantity": 315,
@@ -5369,7 +5689,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.01857804455091699
+    "matchScore": 0.01857804455091699,
+    "matchConfidence": "likely",
+    "matchText": "cottage cheese"
    },
    {
     "quantity": 174,
@@ -5390,7 +5712,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "cream",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "full-fat sour cream"
    },
    {
     "quantity": 99,
@@ -5410,7 +5734,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "sugar"
    },
    {
     "quantity": 3.7,
@@ -5431,7 +5757,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "lemon",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "lemon zest"
    },
    {
     "quantity": 14,
@@ -5451,7 +5779,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "lemon juice"
    },
    {
     "quantity": 1,
@@ -5499,7 +5829,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "extract",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "vanilla extract"
    }
   ]
  },
@@ -5536,6 +5868,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "sugar",
     "usedDefaultDensity": false
    },
    {
@@ -5555,6 +5889,8 @@
     ],
     "matchType": "exact",
     "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "butter",
     "usedDefaultDensity": false
    },
    {
@@ -5575,7 +5911,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.01857804455091699
+    "matchScore": 0.01857804455091699,
+    "matchConfidence": "likely",
+    "matchText": "cottage cheese"
    },
    {
     "quantity": 6.1,
@@ -5596,7 +5934,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "cream",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "full-fat sour cream"
    },
    {
     "quantity": 3.5,
@@ -5616,7 +5956,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "sugar"
    },
    {
     "quantity": 0.2,
@@ -5632,6 +5974,8 @@
     "matchType": "word",
     "matchedWord": "lemon",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "lemon zest",
     "usedDefaultDensity": false
    },
    {
@@ -5647,6 +5991,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "lemon juice",
     "usedDefaultDensity": false
    },
    {
@@ -5690,6 +6036,8 @@
     "matchType": "word",
     "matchedWord": "extract",
     "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "vanilla extract",
     "usedDefaultDensity": false
    }
   ]
@@ -5800,7 +6148,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "dust",
-    "matchScore": 0.25
+    "matchScore": 0.25,
+    "matchConfidence": "guess",
+    "matchText": "meathead's memphis dust"
    },
    {
     "quantity": 0.8,
@@ -5835,7 +6185,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "salt",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "morton coarse kosher salt"
    },
    {
     "quantity": 0.33,
@@ -5856,7 +6208,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "barbecue sauce"
    }
   ]
  },
@@ -6033,7 +6387,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "honey",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "honey apples"
    },
    {
     "quantity": 142,
@@ -6069,7 +6425,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "carrots"
    },
    {
     "quantity": 21.3,
@@ -6092,7 +6450,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "instruction",
-    "matchScore": 0.21348836667125198
+    "matchScore": 0.21348836667125198,
+    "matchConfidence": "likely",
+    "matchText": "green onion"
    },
    {
     "quantity": 66.6,
@@ -6115,7 +6475,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "cherries"
    },
    {
     "quantity": 38,
@@ -6138,7 +6500,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "pecans"
    },
    {
     "quantity": 30,
@@ -6162,7 +6526,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "parsley",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "flat leaf parsley"
    },
    {
     "quantity": 0,
@@ -6194,7 +6560,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "olive oil"
    },
    {
     "quantity": 23.9,
@@ -6215,7 +6583,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "apple",
-    "matchScore": 0.001
+    "matchScore": 0.001,
+    "matchConfidence": "guess",
+    "matchText": "apple cider vinegar"
    },
    {
     "quantity": 3.5,
@@ -6236,7 +6606,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "mustard",
-    "matchScore": 0.01857804455091699
+    "matchScore": 0.01857804455091699,
+    "matchConfidence": "guess",
+    "matchText": "dijon mustard"
    },
    {
     "quantity": 10.5,
@@ -6256,7 +6628,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "honey"
    },
    {
     "quantity": 1,
@@ -6419,7 +6793,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "honey",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "honey apples"
    },
    {
     "quantity": 5,
@@ -6455,7 +6831,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "carrots"
    },
    {
     "quantity": 0.8,
@@ -6478,7 +6856,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "instruction",
-    "matchScore": 0.21348836667125198
+    "matchScore": 0.21348836667125198,
+    "matchConfidence": "likely",
+    "matchText": "green onion"
    },
    {
     "quantity": 2.3,
@@ -6501,7 +6881,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "cherries"
    },
    {
     "quantity": 1.3,
@@ -6524,7 +6906,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "pecans"
    },
    {
     "quantity": 1.1,
@@ -6548,7 +6932,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "parsley",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "flat leaf parsley"
    },
    {
     "quantity": 0,
@@ -6575,6 +6961,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "olive oil",
     "usedDefaultDensity": false
    },
    {
@@ -6591,6 +6979,8 @@
     "matchType": "word",
     "matchedWord": "apple",
     "matchScore": 0.001,
+    "matchConfidence": "guess",
+    "matchText": "apple cider vinegar",
     "usedDefaultDensity": false
    },
    {
@@ -6607,6 +6997,8 @@
     "matchType": "word",
     "matchedWord": "mustard",
     "matchScore": 0.01857804455091699,
+    "matchConfidence": "guess",
+    "matchText": "dijon mustard",
     "usedDefaultDensity": false
    },
    {
@@ -6622,6 +7014,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "honey",
     "usedDefaultDensity": false
    },
    {
@@ -6706,7 +7100,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "oats",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "old fashioned rolled oats"
    },
    {
     "quantity": 946.4,
@@ -6726,7 +7122,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "water"
    },
    {
     "quantity": 3.6,
@@ -6746,7 +7144,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "kosher salt"
    },
    {
     "quantity": 3.1,
@@ -6766,7 +7166,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.001
+    "matchScore": 0.001,
+    "matchConfidence": "likely",
+    "matchText": "cinnamon"
    },
    {
     "quantity": 19.5,
@@ -6787,7 +7189,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "maple syrup"
    },
    {
     "quantity": 48.5,
@@ -6808,7 +7212,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "oats",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "old fashioned rolled oats"
    },
    {
     "quantity": 177.4,
@@ -6828,7 +7234,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "water"
    },
    {
     "quantity": 0.6,
@@ -6848,7 +7256,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "kosher salt"
    },
    {
     "quantity": 0.5,
@@ -6868,7 +7278,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.001
+    "matchScore": 0.001,
+    "matchConfidence": "likely",
+    "matchText": "cinnamon"
    }
   ]
  },
@@ -6896,7 +7308,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "oats",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "old fashioned rolled oats"
    },
    {
     "quantity": 2.1,
@@ -6916,7 +7330,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "water"
    },
    {
     "quantity": 0.1,
@@ -6931,6 +7347,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "kosher salt",
     "usedDefaultDensity": false
    },
    {
@@ -6946,6 +7364,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 0.001,
+    "matchConfidence": "likely",
+    "matchText": "cinnamon",
     "usedDefaultDensity": false
    },
    {
@@ -6962,6 +7382,8 @@
     "optional": true,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "maple syrup",
     "usedDefaultDensity": false
    },
    {
@@ -6983,7 +7405,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "oats",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "old fashioned rolled oats"
    },
    {
     "quantity": 6.3,
@@ -7003,7 +7427,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "water"
    },
    {
     "quantity": 0,
@@ -7018,6 +7444,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "kosher salt",
     "usedDefaultDensity": false
    },
    {
@@ -7033,6 +7461,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 0.001,
+    "matchConfidence": "likely",
+    "matchText": "cinnamon",
     "usedDefaultDensity": false
    }
   ]
@@ -7381,7 +7811,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "mozzarella"
    },
    {
     "quantity": 0.77,
@@ -7402,7 +7834,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "crème",
-    "matchScore": 0.3205001277290518
+    "matchScore": 0.3205001277290518,
+    "matchConfidence": "guess",
+    "matchText": "crème fraîche épaisse"
    },
    {
     "quantity": 1,
@@ -7688,7 +8122,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "coconut oil"
    },
    {
     "quantity": 1,
@@ -7789,7 +8225,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "ginger"
    },
    {
     "quantity": 9.8,
@@ -7811,7 +8249,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "coriander"
    },
    {
     "quantity": 368.54,
@@ -7847,7 +8287,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "carrots"
    },
    {
     "quantity": 5.3,
@@ -7869,7 +8311,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "red",
-    "matchScore": 0.06292572195040995
+    "matchScore": 0.06292572195040995,
+    "matchConfidence": "guess",
+    "matchText": "thai red curry paste"
    },
    {
     "quantity": 4.8,
@@ -7890,7 +8334,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "kosher salt"
    },
    {
     "quantity": 3.5,
@@ -7915,7 +8361,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "black",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "black pepper"
    },
    {
     "quantity": 300,
@@ -7940,7 +8388,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "spinach",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "spinach leaves"
    },
    {
     "quantity": 9,
@@ -7960,7 +8410,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.01857804455091699
+    "matchScore": 0.01857804455091699,
+    "matchConfidence": "likely",
+    "matchText": "lime juice"
    },
    {
     "quantity": 13.3,
@@ -7982,7 +8434,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "brown sugar"
    },
    {
     "quantity": 4,
@@ -8006,7 +8460,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "cilantro"
    },
    {
     "quantity": 0,
@@ -8042,6 +8498,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "coconut oil",
     "usedDefaultDensity": false
    },
    {
@@ -8138,6 +8596,8 @@
     ],
     "matchType": "exact",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "ginger",
     "usedDefaultDensity": false
    },
    {
@@ -8156,6 +8616,8 @@
     ],
     "matchType": "fallback",
     "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "coriander",
     "usedDefaultDensity": true
    },
    {
@@ -8192,7 +8654,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "carrots"
    },
    {
     "quantity": 0.5,
@@ -8209,6 +8673,8 @@
     "matchType": "word",
     "matchedWord": "red",
     "matchScore": 0.06292572195040995,
+    "matchConfidence": "guess",
+    "matchText": "thai red curry paste",
     "usedDefaultDensity": false
    },
    {
@@ -8225,6 +8691,8 @@
     "toTaste": true,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "kosher salt",
     "usedDefaultDensity": false
    },
    {
@@ -8245,6 +8713,8 @@
     "matchType": "word",
     "matchedWord": "black",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "black pepper",
     "usedDefaultDensity": false
    },
    {
@@ -8270,7 +8740,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "spinach",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "spinach leaves"
    },
    {
     "quantity": 0.5,
@@ -8285,6 +8757,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 0.01857804455091699,
+    "matchConfidence": "likely",
+    "matchText": "lime juice",
     "usedDefaultDensity": false
    },
    {
@@ -8302,6 +8776,8 @@
     "toTaste": true,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "brown sugar",
     "usedDefaultDensity": false
    },
    {
@@ -8326,7 +8802,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "cilantro"
    },
    {
     "quantity": 0,
@@ -8687,7 +9165,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "sourdough",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "sourdough discard"
    },
    {
     "quantity": 0.23,
@@ -8707,7 +9187,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "sour cream"
    },
    {
     "quantity": 0.26,
@@ -8741,7 +9223,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "vegetable oil"
    },
    {
     "quantity": 2,
@@ -8777,7 +9261,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "extract",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "vanilla extract"
    },
    {
     "quantity": 0.96,
@@ -8811,7 +9297,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 9.287439764962262e-10
+    "matchScore": 9.287439764962262e-10,
+    "matchConfidence": "exact",
+    "matchText": "mini chocolate chips"
    },
    {
     "quantity": 1.18,
@@ -8845,7 +9333,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "all-purpose flour"
    },
    {
     "quantity": 0.86,
@@ -8879,7 +9369,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "granulated sugar"
    },
    {
     "quantity": 1.2,
@@ -8899,7 +9391,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "baking powder"
    },
    {
     "quantity": 0.4,
@@ -8919,7 +9413,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "baking soda"
    },
    {
     "quantity": 0.4,
@@ -8939,7 +9435,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "salt"
    },
    {
     "quantity": 0.6,
@@ -8962,7 +9460,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.001
+    "matchScore": 0.001,
+    "matchConfidence": "likely",
+    "matchText": "cinnamon"
    },
    {
     "quantity": 0.1,
@@ -8981,7 +9481,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "nutmeg"
    }
   ]
  },
@@ -9034,7 +9536,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "olive oil"
    },
    {
     "quantity": 14.1,
@@ -9068,7 +9572,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "butter"
    },
    {
     "quantity": 1,
@@ -9131,7 +9637,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "tomato paste"
    },
    {
     "quantity": 16.2,
@@ -9151,7 +9659,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.0597035286583837
+    "matchScore": 0.0597035286583837,
+    "matchConfidence": "likely",
+    "matchText": "vodka"
    },
    {
     "quantity": 58,
@@ -9171,7 +9681,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "heavy cream"
    },
    {
     "quantity": 0,
@@ -9235,6 +9747,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "olive oil",
     "usedDefaultDensity": false
    },
    {
@@ -9264,6 +9778,8 @@
     ],
     "matchType": "exact",
     "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "butter",
     "usedDefaultDensity": false
    },
    {
@@ -9322,6 +9838,8 @@
     ],
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "tomato paste",
     "usedDefaultDensity": false
    },
    {
@@ -9337,6 +9855,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 0.0597035286583837,
+    "matchConfidence": "likely",
+    "matchText": "vodka",
     "usedDefaultDensity": false
    },
    {
@@ -9357,7 +9877,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "heavy cream"
    },
    {
     "quantity": 0,
@@ -9432,7 +9954,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "pork"
    },
    {
     "quantity": 1.64,
@@ -9484,7 +10008,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "beef"
    },
    {
     "quantity": 0.49,
@@ -9509,7 +10035,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "parsley",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "flat-leaf parsley leaves"
    },
    {
     "quantity": 1,
@@ -9545,7 +10073,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "milk",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "full-fat milk"
    },
    {
     "quantity": 0.89,
@@ -9597,7 +10127,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.2506781151995667
+    "matchScore": 0.2506781151995667,
+    "matchConfidence": "likely",
+    "matchText": "breadcrumbs"
    },
    {
     "quantity": 0.75,
@@ -9652,7 +10184,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "parmesan"
    },
    {
     "quantity": 3,
@@ -9685,7 +10219,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "salt",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "sea salt"
    },
    {
     "quantity": 0.13,
@@ -9709,7 +10245,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "extra",
-    "matchScore": 0.001
+    "matchScore": 0.001,
+    "matchConfidence": "guess",
+    "matchText": "extra virgin olive oil"
    },
    {
     "quantity": 0.13,
@@ -9730,7 +10268,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "extra",
-    "matchScore": 0.001
+    "matchScore": 0.001,
+    "matchConfidence": "guess",
+    "matchText": "extra virgin olive oil"
    },
    {
     "quantity": 1,
@@ -9770,7 +10310,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "leaves",
-    "matchScore": 0.17754387423161339
+    "matchScore": 0.17754387423161339,
+    "matchConfidence": "guess",
+    "matchText": "thyme leaves"
    },
    {
     "quantity": 1,
@@ -9832,7 +10374,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "tomato",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "oz tomato passata"
    },
    {
     "quantity": 0,
@@ -9894,7 +10438,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "wild",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "wild rocket"
    },
    {
     "quantity": 10,
@@ -9940,7 +10486,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "kale"
    },
    {
     "quantity": 5,
@@ -9986,7 +10534,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "fuzzy",
-    "matchScore": 0.4268985965940786
+    "matchScore": 0.4268985965940786,
+    "matchConfidence": "guess",
+    "matchText": "oz spinach"
    },
    {
     "quantity": 1,
@@ -10025,7 +10575,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "seeds",
-    "matchScore": 0.12027401062119145
+    "matchScore": 0.12027401062119145,
+    "matchConfidence": "guess",
+    "matchText": "fennel seeds"
    },
    {
     "quantity": 0,
@@ -10142,7 +10694,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "fuzzy",
-    "matchScore": 0.412423964482104
+    "matchScore": 0.412423964482104,
+    "matchConfidence": "guess",
+    "matchText": "burrata"
    }
   ]
  },
@@ -10801,7 +11355,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "spaghetti"
    },
    {
     "quantity": 1.1,
@@ -10821,7 +11377,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "olive oil"
    },
    {
     "quantity": 0.5,
@@ -10845,7 +11403,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "bacon",
-    "matchScore": 0.03162277660168379
+    "matchScore": 0.03162277660168379,
+    "matchConfidence": "guess",
+    "matchText": "smoked streaky bacon"
    },
    {
     "quantity": 1,
@@ -10896,7 +11456,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "sweet",
-    "matchScore": 0.01857804455091699
+    "matchScore": 0.01857804455091699,
+    "matchConfidence": "guess",
+    "matchText": "sweet smoked paprika"
    },
    {
     "quantity": 800,
@@ -11096,7 +11658,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "aubergine"
    },
    {
     "quantity": 4,
@@ -11127,7 +11691,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "stangensellerie"
    },
    {
     "quantity": 1,
@@ -11184,7 +11750,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "oliven",
-    "matchScore": 0.28173906304863156
+    "matchScore": 0.28173906304863156,
+    "matchConfidence": "guess",
+    "matchText": "entsteinte grüne oliven"
    },
    {
     "quantity": 0.17,
@@ -11203,7 +11771,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "kapernäpfel"
    },
    {
     "quantity": 0,
@@ -11261,7 +11831,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "fuzzy",
-    "matchScore": 0.412423964482104
+    "matchScore": 0.412423964482104,
+    "matchConfidence": "guess",
+    "matchText": "burrata"
    },
    {
     "quantity": 1,
@@ -11592,7 +12164,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "ricotta",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "ricotta cheese"
    },
    {
     "quantity": 18.7,
@@ -11615,7 +12189,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "fuzzy",
-    "matchScore": 0.5
+    "matchScore": 0.5,
+    "matchConfidence": "guess",
+    "matchText": "parmesan cheese"
    },
    {
     "quantity": 453.59,
@@ -11668,7 +12244,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.11271974561755103
+    "matchScore": 0.11271974561755103,
+    "matchConfidence": "likely",
+    "matchText": "mozzarella cheese"
    },
    {
     "quantity": 130,
@@ -11688,7 +12266,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "spaghetti sauce"
    },
    {
     "quantity": 3,
@@ -11708,7 +12288,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "salt"
    },
    {
     "quantity": 72.5,
@@ -11729,7 +12311,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "mix",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "original bisquick™ mix"
    },
    {
     "quantity": 236,
@@ -11749,7 +12333,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "milk"
    },
    {
     "quantity": 2,
@@ -11818,7 +12404,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "ricotta",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "ricotta cheese"
    },
    {
     "quantity": 1.6,
@@ -11836,6 +12424,8 @@
     ],
     "matchType": "fuzzy",
     "matchScore": 0.5,
+    "matchConfidence": "guess",
+    "matchText": "parmesan cheese",
     "usedDefaultDensity": false
    },
    {
@@ -11889,7 +12479,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.11271974561755103
+    "matchScore": 0.11271974561755103,
+    "matchConfidence": "likely",
+    "matchText": "mozzarella cheese"
    },
    {
     "quantity": 4.6,
@@ -11909,7 +12501,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "spaghetti sauce"
    },
    {
     "quantity": 0.1,
@@ -11924,6 +12518,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "salt",
     "usedDefaultDensity": false
    },
    {
@@ -11945,7 +12541,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "mix",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "original bisquick™ mix"
    },
    {
     "quantity": 8.3,
@@ -11965,7 +12563,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "milk"
    },
    {
     "quantity": 2,
@@ -12017,7 +12617,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "soy milk"
    },
    {
     "quantity": 180,
@@ -12054,7 +12656,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "lemon"
    },
    {
     "quantity": 108,
@@ -12074,7 +12678,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "vegetable oil"
    },
    {
     "quantity": 4.7,
@@ -12098,7 +12704,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "extract",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "vanilla extract"
    },
    {
     "quantity": 282.5,
@@ -12118,7 +12726,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "flour"
    },
    {
     "quantity": 8,
@@ -12138,7 +12748,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "baking powder"
    },
    {
     "quantity": 6,
@@ -12172,7 +12784,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "baking soda"
    },
    {
     "quantity": 1,
@@ -12209,7 +12823,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "sugar",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "cane sugar"
    },
    {
     "quantity": 198.45,
@@ -12242,7 +12858,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "cornstarch"
    },
    {
     "quantity": 99.22,
@@ -12288,7 +12906,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "fuzzy",
-    "matchScore": 0.5
+    "matchScore": 0.5,
+    "matchConfidence": "guess",
+    "matchText": "powdered sugar"
    },
    {
     "quantity": 4.7,
@@ -12308,7 +12928,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.1972392177586917
+    "matchScore": 0.1972392177586917,
+    "matchConfidence": "likely",
+    "matchText": "blueberry powder"
    },
    {
     "quantity": 4.9,
@@ -12328,7 +12950,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "san-apart"
    },
    {
     "quantity": 28,
@@ -12348,7 +12972,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "lemon juice"
    },
    {
     "quantity": 0,
@@ -12411,7 +13037,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "soy milk"
    },
    {
     "quantity": 6.3,
@@ -12448,7 +13076,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "lemon"
    },
    {
     "quantity": 3.8,
@@ -12468,7 +13098,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "vegetable oil"
    },
    {
     "quantity": 0.2,
@@ -12487,6 +13119,8 @@
     "matchType": "word",
     "matchedWord": "extract",
     "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "vanilla extract",
     "usedDefaultDensity": false
    },
    {
@@ -12507,7 +13141,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "flour"
    },
    {
     "quantity": 0.3,
@@ -12522,6 +13158,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "baking powder",
     "usedDefaultDensity": false
    },
    {
@@ -12551,6 +13189,8 @@
     ],
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "baking soda",
     "usedDefaultDensity": false
    },
    {
@@ -12588,7 +13228,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "sugar",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "cane sugar"
    },
    {
     "quantity": 7,
@@ -12616,6 +13258,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "cornstarch",
     "usedDefaultDensity": false
    },
    {
@@ -12657,6 +13301,8 @@
     "unitSystem": null,
     "matchType": "fuzzy",
     "matchScore": 0.5,
+    "matchConfidence": "guess",
+    "matchText": "powdered sugar",
     "usedDefaultDensity": false
    },
    {
@@ -12672,6 +13318,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 0.1972392177586917,
+    "matchConfidence": "likely",
+    "matchText": "blueberry powder",
     "usedDefaultDensity": false
    },
    {
@@ -12688,6 +13336,8 @@
     "optional": true,
     "matchType": "fallback",
     "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "san-apart",
     "usedDefaultDensity": true
    },
    {
@@ -12703,6 +13353,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "lemon juice",
     "usedDefaultDensity": false
    },
    {
@@ -12921,7 +13573,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "butter"
    },
    {
     "quantity": 3,
@@ -12994,7 +13648,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "jam",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "blackberry jam"
    },
    {
     "quantity": 1,
@@ -13403,7 +14059,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "pork",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "no added hormones pork belly"
    },
    {
     "quantity": 2,
@@ -13436,7 +14094,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "noodles",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "ramen noodles"
    },
    {
     "quantity": 2,
@@ -13468,7 +14128,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "mushrooms"
    },
    {
     "quantity": 1,
@@ -13525,7 +14187,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "miso",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "sweet white miso paste"
    },
    {
     "quantity": 0.13,
@@ -13548,7 +14212,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "butter"
    },
    {
     "quantity": 0.18,
@@ -13569,7 +14235,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "sauce",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "soy-miso sauce"
    },
    {
     "quantity": 1.4,
@@ -13592,7 +14260,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "fuzzy",
-    "matchScore": 0.3205001277290518
+    "matchScore": 0.3205001277290518,
+    "matchConfidence": "guess",
+    "matchText": "mirin"
    },
    {
     "quantity": 1.4,
@@ -13612,7 +14282,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "honey"
    },
    {
     "quantity": 2,
@@ -13631,7 +14303,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "gochujang"
    },
    {
     "quantity": 1,
@@ -13650,7 +14324,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "furikake"
    }
   ]
  },
@@ -13691,7 +14367,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "oyster",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "oyster sauce"
    },
    {
     "quantity": 2,
@@ -13831,7 +14509,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "fish sauce"
    },
    {
     "quantity": 0.5,
@@ -13993,7 +14673,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "oyster",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "oyster sauce"
    },
    {
     "quantity": 2,
@@ -14128,6 +14810,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "fish sauce",
     "usedDefaultDensity": false
    },
    {
@@ -14277,7 +14961,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "oats",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "old-fashioned oats"
    },
    {
     "quantity": 0.69,
@@ -14297,7 +14983,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "fuzzy",
-    "matchScore": 0.5
+    "matchScore": 0.5,
+    "matchConfidence": "guess",
+    "matchText": "nonfat plain greek yogurt"
    },
    {
     "quantity": 0,
@@ -14399,7 +15087,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.2773500981126146
+    "matchScore": 0.2773500981126146,
+    "matchConfidence": "likely",
+    "matchText": "cookie butter"
    },
    {
     "quantity": 0,
@@ -14602,7 +15292,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "oats",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "old fashioned rolled oats"
    },
    {
     "quantity": 946.4,
@@ -14622,7 +15314,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "water"
    },
    {
     "quantity": 3.6,
@@ -14642,7 +15336,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "kosher salt"
    },
    {
     "quantity": 3.1,
@@ -14662,7 +15358,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.001
+    "matchScore": 0.001,
+    "matchConfidence": "likely",
+    "matchText": "cinnamon"
    },
    {
     "quantity": 19.5,
@@ -14683,7 +15381,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "maple syrup"
    },
    {
     "quantity": 48.5,
@@ -14704,7 +15404,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "oats",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "old fashioned rolled oats"
    },
    {
     "quantity": 177.4,
@@ -14724,7 +15426,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "water"
    },
    {
     "quantity": 0.6,
@@ -14744,7 +15448,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "kosher salt"
    },
    {
     "quantity": 0.5,
@@ -14764,7 +15470,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.001
+    "matchScore": 0.001,
+    "matchConfidence": "likely",
+    "matchText": "cinnamon"
    }
   ]
  },
@@ -14792,7 +15500,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "oats",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "old fashioned rolled oats"
    },
    {
     "quantity": 2.1,
@@ -14812,7 +15522,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "water"
    },
    {
     "quantity": 0.1,
@@ -14827,6 +15539,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "kosher salt",
     "usedDefaultDensity": false
    },
    {
@@ -14842,6 +15556,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 0.001,
+    "matchConfidence": "likely",
+    "matchText": "cinnamon",
     "usedDefaultDensity": false
    },
    {
@@ -14858,6 +15574,8 @@
     "optional": true,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "maple syrup",
     "usedDefaultDensity": false
    },
    {
@@ -14879,7 +15597,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "oats",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "old fashioned rolled oats"
    },
    {
     "quantity": 6.3,
@@ -14899,7 +15619,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "water"
    },
    {
     "quantity": 0,
@@ -14914,6 +15636,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "kosher salt",
     "usedDefaultDensity": false
    },
    {
@@ -14929,6 +15653,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 0.001,
+    "matchConfidence": "likely",
+    "matchText": "cinnamon",
     "usedDefaultDensity": false
    }
   ]
@@ -14970,7 +15696,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "oyster",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "oyster sauce"
    },
    {
     "quantity": 2,
@@ -15110,7 +15838,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "fish sauce"
    },
    {
     "quantity": 0.5,
@@ -15272,7 +16002,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "oyster",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "oyster sauce"
    },
    {
     "quantity": 2,
@@ -15407,6 +16139,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "fish sauce",
     "usedDefaultDensity": false
    },
    {
@@ -15570,7 +16304,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "kosher salt"
    },
    {
     "quantity": 71.9,
@@ -15591,7 +16327,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "olive",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "extra-virgin olive oil"
    },
    {
     "quantity": null,
@@ -15629,7 +16367,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "lemon",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "one lemon"
    },
    {
     "quantity": 226.8,
@@ -15670,7 +16410,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "broccoli",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "broccoli florets"
    },
    {
     "quantity": 141.75,
@@ -15723,7 +16465,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.01857804455091699
+    "matchScore": 0.01857804455091699,
+    "matchConfidence": "likely",
+    "matchText": "pumpkin seeds"
    },
    {
     "quantity": 25,
@@ -15747,7 +16491,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "fuzzy",
-    "matchScore": 0.5
+    "matchScore": 0.5,
+    "matchConfidence": "guess",
+    "matchText": "parmesan cheese"
    }
   ]
  },
@@ -15784,6 +16530,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "kosher salt",
     "usedDefaultDensity": false
    },
    {
@@ -15805,7 +16553,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "olive",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "extra-virgin olive oil"
    },
    {
     "quantity": 0,
@@ -15875,7 +16625,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "broccoli",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "broccoli florets"
    },
    {
     "quantity": 5,
@@ -15928,7 +16680,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.01857804455091699
+    "matchScore": 0.01857804455091699,
+    "matchConfidence": "likely",
+    "matchText": "pumpkin seeds"
    },
    {
     "quantity": 0.9,
@@ -15952,7 +16706,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "fuzzy",
-    "matchScore": 0.5
+    "matchScore": 0.5,
+    "matchConfidence": "guess",
+    "matchText": "parmesan cheese"
    }
   ]
  },
@@ -16356,7 +17112,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "olive oil"
    },
    {
     "quantity": 1,
@@ -16445,7 +17203,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "carrots"
    },
    {
     "quantity": 0.5,
@@ -16534,7 +17294,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "basil"
    },
    {
     "quantity": 0.25,
@@ -16571,7 +17333,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "parsley"
    },
    {
     "quantity": 0.5,
@@ -16607,7 +17371,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "thyme"
    },
    {
     "quantity": 1,
@@ -16699,7 +17465,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "salt"
    },
    {
     "quantity": 0.66,
@@ -16734,7 +17502,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "egg",
-    "matchScore": 0.001
+    "matchScore": 0.001,
+    "matchConfidence": "guess",
+    "matchText": "egg noodles"
    }
   ]
  },
@@ -16762,7 +17532,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "avocado",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "avocado oil"
    },
    {
     "quantity": 453.59,
@@ -16800,7 +17572,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "oregano"
    },
    {
     "quantity": 2.8,
@@ -16821,7 +17595,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "smoked",
-    "matchScore": 0.13682105473575515
+    "matchScore": 0.13682105473575515,
+    "matchConfidence": "guess",
+    "matchText": "smoked paprika"
    },
    {
     "quantity": 6,
@@ -16842,7 +17618,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "salt",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "sea salt"
    },
    {
     "quantity": 1.8,
@@ -16866,7 +17644,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "black",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "black pepper"
    },
    {
     "quantity": 1,
@@ -16917,7 +17697,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "tomato paste"
    },
    {
     "quantity": 1,
@@ -16967,7 +17749,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "cauliflower",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "cauliflower rice"
    },
    {
     "quantity": 6,
@@ -17003,7 +17787,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "cheese",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "monterey jack cheese"
    },
    {
     "quantity": 0,
@@ -17042,6 +17828,8 @@
     "matchType": "word",
     "matchedWord": "avocado",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "avocado oil",
     "usedDefaultDensity": false
    },
    {
@@ -17076,6 +17864,8 @@
     ],
     "matchType": "fallback",
     "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "oregano",
     "usedDefaultDensity": true
    },
    {
@@ -17092,6 +17882,8 @@
     "matchType": "word",
     "matchedWord": "smoked",
     "matchScore": 0.13682105473575515,
+    "matchConfidence": "guess",
+    "matchText": "smoked paprika",
     "usedDefaultDensity": false
    },
    {
@@ -17108,6 +17900,8 @@
     "matchType": "word",
     "matchedWord": "salt",
     "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "sea salt",
     "usedDefaultDensity": false
    },
    {
@@ -17127,6 +17921,8 @@
     "matchType": "word",
     "matchedWord": "black",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "black pepper",
     "usedDefaultDensity": false
    },
    {
@@ -17173,6 +17969,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "tomato paste",
     "usedDefaultDensity": false
    },
    {
@@ -17223,7 +18021,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "cauliflower",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "cauliflower rice"
    },
    {
     "quantity": 6,
@@ -17259,7 +18059,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "cheese",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "monterey jack cheese"
    },
    {
     "quantity": 0,
@@ -17305,7 +18107,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.08669618757582168
+    "matchScore": 0.08669618757582168,
+    "matchConfidence": "likely",
+    "matchText": "cheddar cheese"
    },
    {
     "quantity": 113,
@@ -17328,7 +18132,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.01857804455091699
+    "matchScore": 0.01857804455091699,
+    "matchConfidence": "likely",
+    "matchText": "swiss cheese"
    },
    {
     "quantity": 1,
@@ -17378,7 +18184,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "bacon",
-    "matchScore": 0.03162277660168379
+    "matchScore": 0.03162277660168379,
+    "matchConfidence": "guess",
+    "matchText": "real bacon bits"
    },
    {
     "quantity": 1,
@@ -17443,7 +18251,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "heavy cream"
    },
    {
     "quantity": 3,
@@ -17464,7 +18274,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "onion",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "onion powder"
    },
    {
     "quantity": 1,
@@ -17485,7 +18297,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "white",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "white pepper"
    },
    {
     "quantity": 1.2,
@@ -17507,7 +18321,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "nutmeg"
    }
   ]
  },
@@ -17537,7 +18353,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.08669618757582168
+    "matchScore": 0.08669618757582168,
+    "matchConfidence": "likely",
+    "matchText": "cheddar cheese"
    },
    {
     "quantity": 4,
@@ -17560,7 +18378,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.01857804455091699
+    "matchScore": 0.01857804455091699,
+    "matchConfidence": "likely",
+    "matchText": "swiss cheese"
    },
    {
     "quantity": 1,
@@ -17610,7 +18430,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "bacon",
-    "matchScore": 0.03162277660168379
+    "matchScore": 0.03162277660168379,
+    "matchConfidence": "guess",
+    "matchText": "real bacon bits"
    },
    {
     "quantity": 1,
@@ -17675,7 +18497,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "heavy cream"
    },
    {
     "quantity": 0.2,
@@ -17691,6 +18515,8 @@
     "matchType": "word",
     "matchedWord": "onion",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "onion powder",
     "usedDefaultDensity": false
    },
    {
@@ -17707,6 +18533,8 @@
     "matchType": "word",
     "matchedWord": "white",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "white pepper",
     "usedDefaultDensity": false
    },
    {
@@ -17725,6 +18553,8 @@
     ],
     "matchType": "fallback",
     "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "nutmeg",
     "usedDefaultDensity": true
    }
   ]
@@ -17751,7 +18581,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "spätzle"
    },
    {
     "quantity": 0.66,
@@ -17771,7 +18603,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.28173906304863156
+    "matchScore": 0.28173906304863156,
+    "matchConfidence": "likely",
+    "matchText": "tomate"
    },
    {
     "quantity": 1,
@@ -17803,7 +18637,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "parmesan"
    },
    {
     "quantity": 1,
@@ -17870,7 +18706,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "schinkenwürfel"
    },
    {
     "quantity": 1,
@@ -18060,7 +18898,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "fuzzy",
-    "matchScore": 0.47974469838414624
+    "matchScore": 0.47974469838414624,
+    "matchConfidence": "guess",
+    "matchText": "speck"
    },
    {
     "quantity": 2,
@@ -18131,7 +18971,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "tomaten",
-    "matchScore": 0.412423964482104
+    "matchScore": 0.412423964482104,
+    "matchConfidence": "guess",
+    "matchText": "dose/n tomaten"
    },
    {
     "quantity": 0,
@@ -18174,7 +19016,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "hackfleisch"
    },
    {
     "quantity": 1,
@@ -18427,7 +19271,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "tomates",
-    "matchScore": 0.2526478959047245
+    "matchScore": 0.2526478959047245,
+    "matchConfidence": "guess",
+    "matchText": "de tomates cerises"
    },
    {
     "quantity": 0.5,
@@ -18605,7 +19451,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "olive oil"
    },
    {
     "quantity": 2,
@@ -18645,7 +19493,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "cabbage",
-    "matchScore": 0.01857804455091699
+    "matchScore": 0.01857804455091699,
+    "matchConfidence": "guess",
+    "matchText": "red cabbage"
    },
    {
     "quantity": 1,
@@ -18715,7 +19565,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "instruction",
-    "matchScore": 0.27835974472817626
+    "matchScore": 0.27835974472817626,
+    "matchConfidence": "likely",
+    "matchText": "ginger"
    },
    {
     "quantity": 4,
@@ -18738,7 +19590,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "cilantro"
    },
    {
     "quantity": 56.5,
@@ -18759,7 +19613,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "butter",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "creamy peanut butter"
    },
    {
     "quantity": 1,
@@ -18796,7 +19652,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "sodium",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "low sodium soy sauce"
    },
    {
     "quantity": 29.6,
@@ -18816,7 +19674,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "water"
    },
    {
     "quantity": 10.5,
@@ -18836,7 +19696,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "honey"
    }
   ]
  },
@@ -18858,6 +19720,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "olive oil",
     "usedDefaultDensity": false
    },
    {
@@ -18898,7 +19762,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "cabbage",
-    "matchScore": 0.01857804455091699
+    "matchScore": 0.01857804455091699,
+    "matchConfidence": "guess",
+    "matchText": "red cabbage"
    },
    {
     "quantity": 1,
@@ -18963,6 +19829,8 @@
     ],
     "matchType": "instruction",
     "matchScore": 0.27835974472817626,
+    "matchConfidence": "likely",
+    "matchText": "ginger",
     "usedDefaultDensity": false
    },
    {
@@ -18986,7 +19854,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "cilantro"
    },
    {
     "quantity": 2,
@@ -19007,7 +19877,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "butter",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "creamy peanut butter"
    },
    {
     "quantity": 1,
@@ -19039,6 +19911,8 @@
     "matchType": "word",
     "matchedWord": "sodium",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "low sodium soy sauce",
     "usedDefaultDensity": false
    },
    {
@@ -19054,6 +19928,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "water",
     "usedDefaultDensity": false
    },
    {
@@ -19069,6 +19945,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "honey",
     "usedDefaultDensity": false
    }
   ]
@@ -19337,7 +20215,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.01857804455091699
+    "matchScore": 0.01857804455091699,
+    "matchConfidence": "likely",
+    "matchText": "cabbage"
    },
    {
     "quantity": 256,
@@ -19361,7 +20241,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "carrot"
    },
    {
     "quantity": 142,
@@ -19384,7 +20266,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "celery"
    },
    {
     "quantity": 16,
@@ -19407,7 +20291,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.01857804455091699
+    "matchScore": 0.01857804455091699,
+    "matchConfidence": "likely",
+    "matchText": "green onion"
    },
    {
     "quantity": 61.3,
@@ -19430,7 +20316,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "fuzzy",
-    "matchScore": 0.5
+    "matchScore": 0.5,
+    "matchConfidence": "guess",
+    "matchText": "blue cheese"
    },
    {
     "quantity": 169.5,
@@ -19450,7 +20338,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "mayonnaise"
    },
    {
     "quantity": 60,
@@ -19473,7 +20363,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "sauce"
    },
    {
     "quantity": 31.9,
@@ -19494,7 +20386,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "apple",
-    "matchScore": 0.001
+    "matchScore": 0.001,
+    "matchConfidence": "guess",
+    "matchText": "apple cider vinegar"
    },
    {
     "quantity": 42,
@@ -19515,7 +20409,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "honey"
    },
    {
     "quantity": 3,
@@ -19535,7 +20431,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "salt"
    },
    {
     "quantity": 2.3,
@@ -19555,7 +20453,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "pepper"
    }
   ]
  },
@@ -19586,7 +20486,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.01857804455091699
+    "matchScore": 0.01857804455091699,
+    "matchConfidence": "likely",
+    "matchText": "cabbage"
    },
    {
     "quantity": 9,
@@ -19610,7 +20512,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "carrot"
    },
    {
     "quantity": 5,
@@ -19633,7 +20537,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "celery"
    },
    {
     "quantity": 0.6,
@@ -19656,7 +20562,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.01857804455091699
+    "matchScore": 0.01857804455091699,
+    "matchConfidence": "likely",
+    "matchText": "green onion"
    },
    {
     "quantity": 2.2,
@@ -19679,7 +20587,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "fuzzy",
-    "matchScore": 0.5
+    "matchScore": 0.5,
+    "matchConfidence": "guess",
+    "matchText": "blue cheese"
    },
    {
     "quantity": 6,
@@ -19699,7 +20609,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "mayonnaise"
    },
    {
     "quantity": 2.1,
@@ -19717,6 +20629,8 @@
     ],
     "matchType": "exact",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "sauce",
     "usedDefaultDensity": false
    },
    {
@@ -19733,6 +20647,8 @@
     "matchType": "word",
     "matchedWord": "apple",
     "matchScore": 0.001,
+    "matchConfidence": "guess",
+    "matchText": "apple cider vinegar",
     "usedDefaultDensity": false
    },
    {
@@ -19749,6 +20665,8 @@
     "optional": true,
     "matchType": "exact",
     "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "honey",
     "usedDefaultDensity": false
    },
    {
@@ -19764,6 +20682,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "salt",
     "usedDefaultDensity": false
    },
    {
@@ -19779,6 +20699,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "pepper",
     "usedDefaultDensity": false
    }
   ]
@@ -19807,7 +20729,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "blue",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "blue marlin"
    },
    {
     "quantity": 0,
@@ -19840,7 +20764,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "juice",
-    "matchScore": 0.13682105473575515
+    "matchScore": 0.13682105473575515,
+    "matchConfidence": "guess",
+    "matchText": "calamansi juice"
    },
    {
     "quantity": 0.8,
@@ -19861,7 +20787,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "salt",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "garlic salt"
    },
    {
     "quantity": 0.18,
@@ -19881,7 +20809,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.13682105473575515
+    "matchScore": 0.13682105473575515,
+    "matchConfidence": "likely",
+    "matchText": "seasoning"
    },
    {
     "quantity": 0,
@@ -19916,7 +20846,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "butter"
    },
    {
     "quantity": 1.1,
@@ -19940,7 +20872,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "garlic"
    },
    {
     "quantity": 0,
@@ -20288,7 +21222,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "fuzzy",
-    "matchScore": 0.5
+    "matchScore": 0.5,
+    "matchConfidence": "guess",
+    "matchText": "gouda cheese"
    },
    {
     "quantity": 37.5,
@@ -20312,7 +21248,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "leaves",
-    "matchScore": 0.17754387423161339
+    "matchScore": 0.17754387423161339,
+    "matchConfidence": "guess",
+    "matchText": "tarragon leaves"
    },
    {
     "quantity": 26.2,
@@ -20335,7 +21273,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.14082740356215992
+    "matchScore": 0.14082740356215992,
+    "matchConfidence": "exact",
+    "matchText": "sunflower seeds"
    },
    {
     "quantity": 0,
@@ -20369,7 +21309,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "olive oil"
    },
    {
     "quantity": 14,
@@ -20390,7 +21332,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "lemon juice"
    },
    {
     "quantity": 0,
@@ -20500,7 +21444,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "fuzzy",
-    "matchScore": 0.5
+    "matchScore": 0.5,
+    "matchConfidence": "guess",
+    "matchText": "gouda cheese"
    },
    {
     "quantity": 1.3,
@@ -20524,7 +21470,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "leaves",
-    "matchScore": 0.17754387423161339
+    "matchScore": 0.17754387423161339,
+    "matchConfidence": "guess",
+    "matchText": "tarragon leaves"
    },
    {
     "quantity": 1.6,
@@ -20542,6 +21490,8 @@
     ],
     "matchType": "exact",
     "matchScore": 0.14082740356215992,
+    "matchConfidence": "exact",
+    "matchText": "sunflower seeds",
     "usedDefaultDensity": false
    },
    {
@@ -20571,6 +21521,8 @@
     "toTaste": true,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "olive oil",
     "usedDefaultDensity": false
    },
    {
@@ -20587,6 +21539,8 @@
     "toTaste": true,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "lemon juice",
     "usedDefaultDensity": false
    },
    {
@@ -20712,7 +21666,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.24922862871281862
+    "matchScore": 0.24922862871281862,
+    "matchConfidence": "likely",
+    "matchText": "chinese"
    },
    {
     "quantity": 18.6,
@@ -20735,7 +21691,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "sesame oil"
    },
    {
     "quantity": 19.7,
@@ -20758,7 +21716,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "a href=https://cooking.nytimes.com/recipes/1022366-chile-crisp>chile"
    },
    {
     "quantity": 2,
@@ -20921,7 +21881,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.24922862871281862
+    "matchScore": 0.24922862871281862,
+    "matchConfidence": "likely",
+    "matchText": "chinese"
    },
    {
     "quantity": 0.7,
@@ -20939,6 +21901,8 @@
     ],
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "sesame oil",
     "usedDefaultDensity": false
    },
    {
@@ -20958,6 +21922,8 @@
     ],
     "matchType": "fallback",
     "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "a href=https://cooking.nytimes.com/recipes/1022366-chile-crisp>chile",
     "usedDefaultDensity": true
    },
    {
@@ -21298,7 +22264,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.2526478959047245
+    "matchScore": 0.2526478959047245,
+    "matchConfidence": "exact",
+    "matchText": "sesame seeds"
    },
    {
     "quantity": 2.6,
@@ -21318,7 +22286,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "soy sauce"
    },
    {
     "quantity": 1.2,
@@ -21352,7 +22322,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "rice",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "rice vinegar"
    },
    {
     "quantity": 1.8,
@@ -21372,7 +22344,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "sugar"
    },
    {
     "quantity": 2.1,
@@ -21392,7 +22366,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "sesame oil"
    },
    {
     "quantity": 2.1,
@@ -21433,7 +22409,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "fuzzy",
-    "matchScore": 0.5
+    "matchScore": 0.5,
+    "matchConfidence": "guess",
+    "matchText": "clove garlic"
    },
    {
     "quantity": 0,
@@ -21681,7 +22659,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "extra",
-    "matchScore": 0.001
+    "matchScore": 0.001,
+    "matchConfidence": "guess",
+    "matchText": "extra virgin olive oil"
    },
    {
     "quantity": 6.2,
@@ -21704,7 +22684,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "instruction",
-    "matchScore": 0.27835974472817626
+    "matchScore": 0.27835974472817626,
+    "matchConfidence": "likely",
+    "matchText": "garlic"
    },
    {
     "quantity": 907.18,
@@ -21741,7 +22723,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "pepper"
    },
    {
     "quantity": 28.35,
@@ -21814,7 +22798,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "extra",
-    "matchScore": 0.001
+    "matchScore": 0.001,
+    "matchConfidence": "guess",
+    "matchText": "extra virgin olive oil"
    },
    {
     "quantity": 0.3,
@@ -21832,6 +22818,8 @@
     ],
     "matchType": "instruction",
     "matchScore": 0.27835974472817626,
+    "matchConfidence": "likely",
+    "matchText": "garlic",
     "usedDefaultDensity": false
    },
    {
@@ -21864,6 +22852,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "pepper",
     "usedDefaultDensity": false
    },
    {
@@ -21990,7 +22980,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "tomato paste"
    },
    {
     "quantity": 4.9,
@@ -22012,7 +23004,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "oregano"
    },
    {
     "quantity": 4.7,
@@ -22035,7 +23029,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "basil"
    },
    {
     "quantity": 28.35,
@@ -22078,6 +23074,8 @@
     "matchType": "word",
     "matchedWord": "chicken",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "chicken stock",
     "usedDefaultDensity": false
    },
    {
@@ -22160,7 +23158,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "ricotta"
    },
    {
     "quantity": 113.4,
@@ -22312,6 +23312,8 @@
     "unitSystem": null,
     "matchType": "exact",
     "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "tomato paste",
     "usedDefaultDensity": false
    },
    {
@@ -22330,6 +23332,8 @@
     ],
     "matchType": "fallback",
     "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "oregano",
     "usedDefaultDensity": true
    },
    {
@@ -22348,6 +23352,8 @@
     ],
     "matchType": "exact",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "basil",
     "usedDefaultDensity": false
    },
    {
@@ -22391,6 +23397,8 @@
     "matchType": "word",
     "matchedWord": "chicken",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "chicken stock",
     "usedDefaultDensity": false
    },
    {
@@ -22473,7 +23481,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "ricotta"
    },
    {
     "quantity": 4,
@@ -22578,7 +23588,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "potatoes"
    },
    {
     "quantity": 426,
@@ -22616,7 +23628,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "carrots"
    },
    {
     "quantity": 213,
@@ -22650,7 +23664,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.17259128373587504
+    "matchScore": 0.17259128373587504,
+    "matchConfidence": "likely",
+    "matchText": "shelled peas"
    },
    {
     "quantity": 284,
@@ -22687,7 +23703,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "onions"
    },
    {
     "quantity": 907.18,
@@ -22750,7 +23768,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "thyme"
    },
    {
     "quantity": 14,
@@ -22785,7 +23805,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "garlic",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "garlic powder"
    },
    {
     "quantity": 473.2,
@@ -22819,7 +23841,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "water"
    },
    {
     "quantity": 480,
@@ -22853,7 +23877,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.0597035286583837
+    "matchScore": 0.0597035286583837,
+    "matchConfidence": "likely",
+    "matchText": "beef broth"
    },
    {
     "quantity": 12,
@@ -22899,7 +23925,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "salt",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "canning salt"
    }
   ]
  },
@@ -22944,7 +23972,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "potatoes"
    },
    {
     "quantity": 15,
@@ -22982,7 +24012,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "carrots"
    },
    {
     "quantity": 7.5,
@@ -23016,7 +24048,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.17259128373587504
+    "matchScore": 0.17259128373587504,
+    "matchConfidence": "likely",
+    "matchText": "shelled peas"
    },
    {
     "quantity": 10,
@@ -23053,7 +24087,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "onions"
    },
    {
     "quantity": 2,
@@ -23112,6 +24148,8 @@
     ],
     "matchType": "fallback",
     "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "thyme",
     "usedDefaultDensity": true
    },
    {
@@ -23142,6 +24180,8 @@
     "matchType": "word",
     "matchedWord": "garlic",
     "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "garlic powder",
     "usedDefaultDensity": false
    },
    {
@@ -23176,7 +24216,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 2.220446049250313e-16
+    "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "exact",
+    "matchText": "water"
    },
    {
     "quantity": 1.1,
@@ -23210,7 +24252,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.0597035286583837
+    "matchScore": 0.0597035286583837,
+    "matchConfidence": "likely",
+    "matchText": "beef broth"
    },
    {
     "quantity": 0.3,
@@ -23251,6 +24295,8 @@
     "matchType": "word",
     "matchedWord": "salt",
     "matchScore": 2.220446049250313e-16,
+    "matchConfidence": "guess",
+    "matchText": "canning salt",
     "usedDefaultDensity": false
    }
   ]
@@ -23297,7 +24343,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "juice",
-    "matchScore": 0.13682105473575515
+    "matchScore": 0.13682105473575515,
+    "matchConfidence": "guess",
+    "matchText": "elderberry juice"
    },
    {
     "quantity": 56,
@@ -23317,7 +24365,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "lemon juice"
    },
    {
     "quantity": 891,
@@ -23337,7 +24387,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "sugar"
    },
    {
     "quantity": 1,
@@ -23409,7 +24461,9 @@
     "usedDefaultDensity": false,
     "matchType": "word",
     "matchedWord": "juice",
-    "matchScore": 0.13682105473575515
+    "matchScore": 0.13682105473575515,
+    "matchConfidence": "guess",
+    "matchText": "elderberry juice"
    },
    {
     "quantity": 2,
@@ -23429,7 +24483,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 8.569061098350962e-12
+    "matchScore": 8.569061098350962e-12,
+    "matchConfidence": "exact",
+    "matchText": "lemon juice"
    },
    {
     "quantity": 2,
@@ -23449,7 +24505,9 @@
     },
     "usedDefaultDensity": false,
     "matchType": "exact",
-    "matchScore": 0.007568328950209746
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "likely",
+    "matchText": "sugar"
    },
    {
     "quantity": 1,
@@ -23537,7 +24595,9 @@
     },
     "usedDefaultDensity": true,
     "matchType": "fallback",
-    "matchScore": 1
+    "matchScore": 1,
+    "matchConfidence": "none",
+    "matchText": "compote de fraises"
    },
    {
     "quantity": 0,
