@@ -22,6 +22,8 @@ Instructions/states (e.g. “finely chopped”, “lukewarm”, “rinsed”) ar
 
 ## Original Ingredient
 
+This is the ingredient list as it was written. You'll see it when you open the ingredients in [edit mode](usage.md#editing-in-place), or on every recipe if you turn on **Display Original** in your recipe settings.
+
 ![volumetric-conversion-original](../images/ingredients-volconv-original.png)
 
 ## Parsed Ingredient
@@ -280,9 +282,13 @@ As you can see the longer honey ingredient failed. If you want it to work better
 
 When you're logged in and converting between cups and weights, any ingredient whose match isn't a sure thing gets a small warning icon next to it: amber when the match is **Likely** (e.g. "flour" matched "Flour (self-raising)"), red when it's a **Guess** or there's **No match** (water density). An ingredient whose name is exactly a database name gets no icon.
 
+![Match warning icons](../images/ingredients-match-flags.png)
+
 Tap the icon to fix that one ingredient, or use **Check matches** under the ingredient list to see every match in the recipe at once. Each row shows the match and how confident it is. Hit **Change** to search the ingredient database and pick the right one, untick anything you don't want to save, then **Save matches**.
 
-Saved matches apply to every recipe with that ingredient name, not just this one, and they don't change the recipe text. Matches are shared: anything one person saves helps everyone on the site (if two people disagree, the most recent save wins), but your own saved matches always come first for you. "yellow onions" saved as "Onions (minced)" stays matched in every recipe that uses yellow onions. Saved matches show as **Saved**; use **Forget** to send an ingredient back to automatic matching.
+![Check matches dialog](../images/ingredients-match-dialog.png)
+
+Saved matches apply to every recipe with that ingredient name, not just this one, and they don't change the recipe text. Matches are shared: anything one person saves helps everyone on the site (if two people disagree, the most recent save wins), but the recipe owner's saved matches come before the shared ones, and your own come first of all. "yellow onions" saved as "Onions (minced)" stays matched in every recipe that uses yellow onions. Saved matches show as **Saved**; use **Forget** to send an ingredient back to automatic matching.
 
 ## Advanced: Ingredient Matching Configuration
 
