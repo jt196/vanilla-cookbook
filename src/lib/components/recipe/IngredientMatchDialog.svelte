@@ -17,6 +17,7 @@
 	 *   text: string,
 	 *   current: Density | null,
 	 *   confidence: string,
+	 *   mine: boolean,
 	 *   choice: Density | null,
 	 *   include: boolean,
 	 *   searching: boolean,
@@ -62,6 +63,7 @@
 				text: ing.matchText,
 				current,
 				confidence: ing.matchConfidence,
+				mine: !!ing.matchMine,
 				choice: current,
 				include: !!current && ing.matchConfidence !== 'confirmed',
 				searching: !current || !!focus,
@@ -174,7 +176,11 @@
 								{/if}
 								{#if row.choice?.name === row.current?.name}
 									<Badge size="sm" style="soft" color={confidenceColor[row.confidence]}>
-										{$t(`ingredientMatch.confidence.${row.confidence}`)}
+										{$t(
+											row.confidence === 'confirmed' && !row.mine
+												? 'ingredientMatch.savedByOthers'
+												: `ingredientMatch.confidence.${row.confidence}`
+										)}
 									</Badge>
 								{:else}
 									<Badge size="sm" style="soft" color="info">
@@ -189,7 +195,7 @@
 									{$t('ingredientMatch.change')}
 								</Button>
 							{/if}
-							{#if row.confidence === 'confirmed'}
+							{#if row.confidence === 'confirmed' && row.mine}
 								<Button
 									size="xs"
 									style="ghost"

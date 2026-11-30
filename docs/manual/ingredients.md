@@ -282,7 +282,7 @@ When you're logged in and converting between cups and weights, any ingredient wh
 
 Tap the icon to fix that one ingredient, or use **Check matches** under the ingredient list to see every match in the recipe at once. Each row shows the match and how confident it is. Hit **Change** to search the ingredient database and pick the right one, untick anything you don't want to save, then **Save matches**.
 
-Saved matches apply to every recipe with that ingredient name, not just this one, and they don't change the recipe text. An admin's saved matches are the defaults for everyone on the site; anything you save yourself takes priority over them. "yellow onions" saved as "Onions (minced)" stays matched in every recipe that uses yellow onions. Saved matches show as **Saved**; use **Forget** to send an ingredient back to automatic matching.
+Saved matches apply to every recipe with that ingredient name, not just this one, and they don't change the recipe text. Matches are shared: anything one person saves helps everyone on the site (if two people disagree, the most recent save wins), but your own saved matches always come first for you. "yellow onions" saved as "Onions (minced)" stays matched in every recipe that uses yellow onions. Saved matches show as **Saved**; use **Forget** to send an ingredient back to automatic matching.
 
 ## Advanced: Ingredient Matching Configuration
 

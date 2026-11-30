@@ -7,7 +7,6 @@ vi.mock('$lib/server/prisma', () => {
 		ingredient: { findMany: vi.fn() },
 		ingredientMatch: { findMany: vi.fn(), upsert: vi.fn(), deleteMany: vi.fn() },
 		recipe: { findUnique: vi.fn() },
-		authUser: { findMany: vi.fn(async () => []) },
 		$transaction: vi.fn(async (ops) => ops)
 	}
 	return { prisma }
@@ -86,25 +85,34 @@ describe('saved matches', () => {
 describe('loading saved matches', () => {
 	beforeEach(() => vi.clearAllMocks())
 
-	it('lets the viewer override the recipe owner', async () => {
+	it('pools everyone, latest save winning, under the owner and viewer', async () => {
+		const row = (userId, text, ingredientName) => ({ userId, text, ingredientName, gramsPerCup: 1 })
+		// Oldest first, as the query orders them
 		vi.mocked(prisma.ingredientMatch.findMany).mockResolvedValue(
 			fake([
-				{ userId: 'viewer', text: 'flour', ingredientName: 'All-Purpose Flour', gramsPerCup: 120 },
-				{
-					userId: 'owner',
-					text: 'flour',
-					ingredientName: 'Flour (self-raising)',
-					gramsPerCup: 125
-				},
-				{ userId: 'owner', text: 'sugar', ingredientName: 'Brown sugar', gramsPerCup: 220 }
+				row('viewer', 'flour', 'All-Purpose Flour'),
+				row('owner', 'flour', 'Flour (self-raising)'),
+				row('owner', 'sugar', 'Brown sugar'),
+				row('other', 'oats', 'Rolled Oats'),
+				row('other', 'flour', 'Bread flour')
 			])
 		)
+		// Anyone gets the pool, the latest flour save winning
+		const pooled = await loadSavedMatches([])
+		expect(pooled.flour.ingredientName).toBe('Bread flour')
+		expect(pooled.oats.ingredientName).toBe('Rolled Oats')
+		// The owner's and then the viewer's own matches come first
+		expect((await loadSavedMatches(['owner'])).flour.ingredientName).toBe('Flour (self-raising)')
 		const matches = await loadSavedMatches(['owner', 'viewer'])
 		expect(matches.flour.ingredientName).toBe('All-Purpose Flour')
-		// A viewer who is also an admin listed earlier still wins
-		const asAdmin = await loadSavedMatches(['viewer', 'owner', 'viewer'])
-		expect(asAdmin.flour.ingredientName).toBe('All-Purpose Flour')
 		expect(matches.sugar.ingredientName).toBe('Brown sugar')
+		// A viewer listed earlier as well still wins
+		// Only the viewer's own matches are theirs to forget
+		const asViewer = await loadSavedMatches(['owner', 'viewer'], 'viewer')
+		expect(asViewer.flour.mine).toBe(true)
+		expect(asViewer.sugar.mine).toBe(false)
+		const repeated = await loadSavedMatches(['viewer', 'owner', 'viewer'])
+		expect(repeated.flour.ingredientName).toBe('All-Purpose Flour')
 	})
 
 	it("only uses the owner's matches when the viewer can see the recipe", async () => {
@@ -117,14 +125,6 @@ describe('loading saved matches', () => {
 			fake({ userId: 'owner', is_public: true, auth_user: { publicRecipes: false } })
 		)
 		expect(await matchUsersForRecipe('r1', null)).toEqual(['owner'])
-	})
-
-	it("puts admins' matches first, as defaults everyone else can override", async () => {
-		vi.mocked(prisma.authUser.findMany).mockResolvedValue(fake([{ id: 'admin' }]))
-		vi.mocked(prisma.recipe.findUnique).mockResolvedValue(
-			fake({ userId: 'owner', is_public: true, auth_user: { publicRecipes: false } })
-		)
-		expect(await matchUsersForRecipe('r1', 'viewer')).toEqual(['admin', 'owner', 'viewer'])
 	})
 })
 

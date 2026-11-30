@@ -899,7 +899,7 @@ export default {
 
 	ingredientMatch: {
 		title: 'Ingredient matches',
-		hint: "Converting between cups and grams uses each ingredient's density. Pick the right one and it is remembered for every recipe.",
+		hint: "Converting between cups and grams uses each ingredient's density. Pick the right one and it is remembered for every recipe, and shared with everyone on this site.",
 		empty: 'No ingredients in this recipe need a density match.',
 		include: 'Save the match for {name}',
 		noMatch: 'No match, using water density',
@@ -907,6 +907,7 @@ export default {
 		forget: 'Forget',
 		search: 'Search ingredients',
 		changed: 'Changed',
+		savedByOthers: 'Saved by others',
 		save: 'Save matches ({count})',
 		saveFail: 'Could not save the ingredient matches.',
 		confidence: {

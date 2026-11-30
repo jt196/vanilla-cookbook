@@ -157,6 +157,7 @@ export function cachedSearch(fuse, query) {
  * @typedef {Object} SavedIngredientMatch
  * @property {string} ingredientName - Name of the confirmed Ingredient row
  * @property {number} gramsPerCup - Its density, snapshotted when the match was saved
+ * @property {boolean} [mine] - Saved by the viewer (so they can forget it), not by someone else
  */
 
 /**
@@ -219,7 +220,7 @@ export function matchConfidence(matchType, query, matchedName) {
  * @param {import('fuse.js').default<any>} fuse - Fuse instance configured with ingredient database
  * @param {Array<string>} [instructions=[]] - Optional preparation instructions (sliced, chopped, etc.)
  * @param {SavedIngredientMatches} [savedMatches] - The user's confirmed matches
- * @returns {{ingredient: {name: string, gramsPerCup: number}, usedDefaultDensity: boolean, matchType: string, matchedWord?: string, matchScore: number, matchConfidence: MatchConfidence, matchText: string}} Matched ingredient and metadata (`matchText` is the key a saved match uses)
+ * @returns {{ingredient: {name: string, gramsPerCup: number}, usedDefaultDensity: boolean, matchType: string, matchedWord?: string, matchScore: number, matchConfidence: MatchConfidence, matchMine?: boolean, matchText: string}} Matched ingredient and metadata (`matchText` is the key a saved match uses)
  */
 function findIngredientDensity(ingredient, fuse, instructions = [], savedMatches) {
 	const matchText = normalizeMatchText(ingredient)
@@ -231,6 +232,7 @@ function findIngredientDensity(ingredient, fuse, instructions = [], savedMatches
 			matchType: 'confirmed',
 			matchScore: 0,
 			matchConfidence: 'confirmed',
+			matchMine: !!saved.mine,
 			matchText
 		}
 	}
@@ -373,7 +375,7 @@ function fuzzyIngredientDensity(ingredient, fuse, instructions = []) {
  * the ingredient matched and how sure that is.
  *
  * @param {ReturnType<typeof findIngredientDensity>} matchResult
- * @returns {{matchType: string, matchedWord?: string, matchScore: number, matchConfidence: MatchConfidence, matchText: string}}
+ * @returns {{matchType: string, matchedWord?: string, matchScore: number, matchConfidence: MatchConfidence, matchMine?: boolean, matchText: string}}
  */
 function matchMetadata(matchResult) {
 	return {
@@ -381,6 +383,7 @@ function matchMetadata(matchResult) {
 		matchedWord: matchResult.matchedWord,
 		matchScore: matchResult.matchScore,
 		matchConfidence: matchResult.matchConfidence,
+		matchMine: matchResult.matchMine,
 		matchText: matchResult.matchText
 	}
 }
@@ -902,6 +905,7 @@ export const manipulateIngredient = (
 			matchedWord: standardResult.matchedWord ?? matchResult.matchedWord,
 			matchScore: standardResult.matchScore ?? matchResult.matchScore,
 			matchConfidence: standardResult.matchConfidence ?? matchResult.matchConfidence,
+			matchMine: standardResult.matchMine ?? matchResult.matchMine,
 			matchText: standardResult.matchText ?? matchResult.matchText,
 			usedDefaultDensity: standardResult.usedDefaultDensity ?? matchResult.usedDefaultDensity
 		}

@@ -7,8 +7,8 @@ import { loadSavedMatches, matchUsersForRecipe } from '$lib/server/ingredientMat
  * Convert ingredient lines between unit systems (metric, US volumetric, imperial). Body:
  * `{ ingredients, fromSystem, toSystem, skipSmallUnits, language, recipeUid }`.
  *
- * Density matches the viewer (and, for a recipe they can see, its owner) confirmed are
- * used ahead of fuzzy matching.
+ * Saved density matches (everyone's, then the recipe owner's and the viewer's own on
+ * top) are used ahead of fuzzy matching.
  *
  * @type {import('./$types').RequestHandler}
  */
@@ -16,8 +16,10 @@ export const POST = async ({ request, locals }) => {
 	try {
 		// Parse JSON data from the request body
 		const requestBody = await request.json()
+		const viewerId = locals.user?.userId ?? null
 		const savedMatches = await loadSavedMatches(
-			await matchUsersForRecipe(requestBody.recipeUid, locals.user?.userId)
+			await matchUsersForRecipe(requestBody.recipeUid, viewerId),
+			viewerId
 		)
 		// Manipulate the JSON data (e.g., using convertIngredientsBackend)
 		const manipulatedData = await convertIngredientsBackend(
