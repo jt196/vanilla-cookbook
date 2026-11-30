@@ -3,7 +3,7 @@
 	import { normalizeIngredient } from '$lib/utils/converter'
 	import { determineSystem, parseRecipeText } from '$lib/utils/converter'
 	import { getSanitizedHTML } from '$lib/utils/render'
-	import { onMount, onDestroy } from 'svelte'
+	import { onMount, onDestroy, untrack } from 'svelte'
 	import { setupWakeLock, cleanupWakeLock } from '$lib/utils/wakeLock.js'
 	import { rememberRecipe } from '$lib/utils/recentRecipes'
 
@@ -57,6 +57,12 @@
 	let scale = $state(1)
 
 	let convertedIngredients = $state([])
+
+	// Ingredients the server already converted to the viewer's units. Used once, on the
+	// first conversion, if the system and ingredient text still match; switching units,
+	// editing or changing a match afterwards goes through the conversion API.
+	/** @type {{ system: string, source: string, ingredients: Object[] } | null} */
+	let preconverted = untrack(() => data.initialIngredients ?? null)
 
 	let recipeFeedback = $state('')
 
@@ -380,11 +386,18 @@
 	$effect(() => {
 		if (!isMounted || !selectedSystem) return
 
+		const initial = preconverted
+		preconverted = null
 		if (selectedSystem === measurementSystem.system) {
-			console.log('from system === to system')
 			convertedIngredients = ingredientsArray.map((ing) =>
 				normalizeIngredient(ing, {}, viewUser.language)
 			)
+			loadingIngredients = false
+		} else if (
+			initial?.system === selectedSystem &&
+			initial.source === (untrack(() => recipe.ingredients) ?? '')
+		) {
+			convertedIngredients = initial.ingredients
 			loadingIngredients = false
 		} else {
 			handleIngAPIFetch(measurementSystem, selectedSystem)

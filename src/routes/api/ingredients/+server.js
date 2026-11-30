@@ -1,7 +1,4 @@
-// Import necessary modules and functions
-
-import { convertIngredientsBackend } from '$lib/utils/converterBackend.js'
-import { loadSavedMatches, matchUsersForRecipe } from '$lib/server/ingredientMatches.js'
+import { convertRecipeIngredients } from '$lib/server/ingredientMatches.js'
 
 /**
  * Convert ingredient lines between unit systems (metric, US volumetric, imperial). Body:
@@ -16,20 +13,15 @@ export const POST = async ({ request, locals }) => {
 	try {
 		// Parse JSON data from the request body
 		const requestBody = await request.json()
-		const viewerId = locals.user?.userId ?? null
-		const savedMatches = await loadSavedMatches(
-			await matchUsersForRecipe(requestBody.recipeUid, viewerId),
-			viewerId
-		)
-		// Manipulate the JSON data (e.g., using convertIngredientsBackend)
-		const manipulatedData = await convertIngredientsBackend(
-			requestBody.ingredients,
-			requestBody.fromSystem,
-			requestBody.toSystem,
-			requestBody.skipSmallUnits,
-			requestBody.language,
-			savedMatches
-		)
+		const manipulatedData = await convertRecipeIngredients({
+			ingredients: requestBody.ingredients,
+			fromSystem: requestBody.fromSystem,
+			toSystem: requestBody.toSystem,
+			skipSmallUnits: requestBody.skipSmallUnits,
+			language: requestBody.language,
+			recipeUid: requestBody.recipeUid,
+			viewerId: locals.user?.userId ?? null
+		})
 
 		// Return the manipulated data as a JSON response
 		return new Response(JSON.stringify(manipulatedData), {

@@ -20,7 +20,11 @@ import {
 	normalizeMatchText
 } from '$lib/utils/converter'
 import { getFuseOptions } from '$lib/utils/config'
-import { loadSavedMatches, matchUsersForRecipe } from '$lib/server/ingredientMatches'
+import {
+	clearSavedMatchCache,
+	loadSavedMatches,
+	matchUsersForRecipe
+} from '$lib/server/ingredientMatches'
 import { PUT, DELETE } from '../routes/api/ingredients/match/+server.js'
 import { fake } from './helpers/fake.js'
 
@@ -83,7 +87,10 @@ describe('saved matches', () => {
 })
 
 describe('loading saved matches', () => {
-	beforeEach(() => vi.clearAllMocks())
+	beforeEach(() => {
+		vi.clearAllMocks()
+		clearSavedMatchCache()
+	})
 
 	it('pools everyone, latest save winning, under the owner and viewer', async () => {
 		const row = (userId, text, ingredientName) => ({ userId, text, ingredientName, gramsPerCup: 1 })
@@ -179,5 +186,56 @@ describe('/api/ingredients/match', () => {
 		await expect(call(DELETE, 'DELETE', { text: 'flour' }, null)).rejects.toMatchObject({
 			status: 401
 		})
+	})
+})
+
+describe('saved match cache', () => {
+	const flour = (ingredientName) =>
+		fake([{ userId: 'u1', text: 'flour', ingredientName, gramsPerCup: 120 }])
+
+	beforeEach(() => {
+		vi.clearAllMocks()
+		clearSavedMatchCache()
+	})
+
+	it('reads saved matches once, then serves them from memory', async () => {
+		vi.mocked(prisma.ingredientMatch.findMany).mockResolvedValue(flour('All-Purpose Flour'))
+		await Promise.all([loadSavedMatches([]), loadSavedMatches(['u1'])])
+		await loadSavedMatches(['u1'], 'u1')
+		expect(prisma.ingredientMatch.findMany).toHaveBeenCalledTimes(1)
+	})
+
+	it.each([
+		['saving', () => PUT, 'PUT', { matches: [{ text: 'flour', ingredientName: 'Bread flour' }] }],
+		['forgetting', () => DELETE, 'DELETE', { text: 'flour' }]
+	])('reads them again after %s a match', async (_, handler, method, body) => {
+		vi.mocked(prisma.ingredientMatch.findMany).mockResolvedValue(flour('All-Purpose Flour'))
+		expect((await loadSavedMatches([])).flour.ingredientName).toBe('All-Purpose Flour')
+
+		vi.mocked(prisma.ingredient.findMany).mockResolvedValue(
+			fake([{ name: 'Bread flour', gramsPerCup: 130 }])
+		)
+		vi.mocked(prisma.ingredientMatch.deleteMany).mockResolvedValue(fake({ count: 1 }))
+		const response = await handler()(
+			fake({
+				request: new Request('http://localhost/api/ingredients/match', {
+					method,
+					body: JSON.stringify(body)
+				}),
+				locals: { user: { userId: 'u1' } }
+			})
+		)
+		expect(response.status).toBe(200)
+
+		vi.mocked(prisma.ingredientMatch.findMany).mockResolvedValue(flour('Bread flour'))
+		expect((await loadSavedMatches([])).flour.ingredientName).toBe('Bread flour')
+		expect(prisma.ingredientMatch.findMany).toHaveBeenCalledTimes(2)
+	})
+
+	it('does not keep a failed read', async () => {
+		vi.mocked(prisma.ingredientMatch.findMany).mockRejectedValueOnce(new Error('busy'))
+		await expect(loadSavedMatches([])).rejects.toThrow('busy')
+		vi.mocked(prisma.ingredientMatch.findMany).mockResolvedValue(flour('All-Purpose Flour'))
+		expect((await loadSavedMatches([])).flour.ingredientName).toBe('All-Purpose Flour')
 	})
 })

@@ -1,4 +1,44 @@
 import { prisma } from '$lib/server/prisma'
+import { convertIngredientsBackend } from '$lib/utils/converterBackend.js'
+
+/**
+ * Every saved match, oldest first, kept in memory between conversions. The promise itself
+ * is cached, so concurrent conversions share one query and a clear during a query still
+ * makes the next conversion read fresh rows.
+ *
+ * @type {ReturnType<typeof queryAllMatches> | null}
+ */
+let cachedMatchRows = null
+
+/** @returns {ReturnType<typeof prisma.ingredientMatch.findMany>} */
+const queryAllMatches = () => prisma.ingredientMatch.findMany({ orderBy: { updatedAt: 'asc' } })
+
+/**
+ * All saved matches, oldest first, from memory when possible.
+ *
+ * @returns {ReturnType<typeof queryAllMatches>}
+ */
+function allMatchRows() {
+	if (!cachedMatchRows) {
+		const query = queryAllMatches()
+		cachedMatchRows = query
+		// Don't keep a failed query: the next conversion tries again
+		query.catch(() => {
+			if (cachedMatchRows === query) cachedMatchRows = null
+		})
+	}
+	return cachedMatchRows
+}
+
+/**
+ * Drop the in-memory saved matches, so the next conversion reads them again. Call after
+ * anything that adds, changes or removes saved matches (including deleting a user).
+ *
+ * @returns {void}
+ */
+export function clearSavedMatchCache() {
+	cachedMatchRows = null
+}
 
 /**
  * Loads saved ingredient matches into one lookup keyed by normalised ingredient text.
@@ -14,7 +54,7 @@ export async function loadSavedMatches(userIds, viewerId = null) {
 	const valid = userIds.filter((id) => typeof id === 'string' && id)
 	// Keep each user's last (highest priority) position
 	const ids = valid.filter((id, index) => valid.lastIndexOf(id) === index)
-	const rows = await prisma.ingredientMatch.findMany({ orderBy: { updatedAt: 'asc' } })
+	const rows = await allMatchRows()
 	/** @type {import('$lib/utils/converter.js').SavedIngredientMatches} */
 	const matches = {}
 	/** @param {typeof rows[number]} row */
@@ -56,4 +96,42 @@ export async function matchUsersForRecipe(recipeUid, viewerId) {
 	}
 	if (viewerId) ids.push(viewerId)
 	return ids
+}
+
+/**
+ * Convert a recipe's parsed ingredient lines to another unit system for one viewer, using
+ * saved density matches (shared pool, then the recipe owner's, then the viewer's own)
+ * ahead of fuzzy matching. Shared by the conversion API and the recipe page load.
+ *
+ * @param {Object} options
+ * @param {Object[]} options.ingredients - Parsed ingredient lines (from `ingredientProcess`)
+ * @param {string} options.fromSystem - The recipe's unit system
+ * @param {string} options.toSystem - The unit system to convert to
+ * @param {boolean} [options.skipSmallUnits] - Leave small units like pinch or dash alone
+ * @param {string} [options.language] - Language code for unit symbols and formatting
+ * @param {string|null} [options.recipeUid] - Recipe being converted, if any
+ * @param {string|null} [options.viewerId] - Logged-in user, if any
+ * @returns {Promise<Object[]>} The converted ingredient objects
+ */
+export async function convertRecipeIngredients({
+	ingredients,
+	fromSystem,
+	toSystem,
+	skipSmallUnits,
+	language,
+	recipeUid = null,
+	viewerId = null
+}) {
+	const savedMatches = await loadSavedMatches(
+		await matchUsersForRecipe(recipeUid, viewerId),
+		viewerId
+	)
+	return convertIngredientsBackend(
+		ingredients,
+		fromSystem,
+		toSystem,
+		skipSmallUnits,
+		language,
+		savedMatches
+	)
 }
