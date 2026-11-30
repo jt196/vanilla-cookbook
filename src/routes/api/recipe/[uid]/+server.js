@@ -140,6 +140,91 @@ export async function PUT({ request, locals, params }) {
 	}
 }
 
+// Text fields that can be edited one at a time from the recipe page
+const PATCHABLE_FIELDS = [
+	'name',
+	'description',
+	'source',
+	'source_url',
+	'prep_time',
+	'cook_time',
+	'total_time',
+	'servings',
+	'ingredients',
+	'equipment',
+	'directions',
+	'notes',
+	'nutritional_info'
+]
+const TIME_FIELDS = ['prep_time', 'cook_time', 'total_time']
+
+/**
+ * Update some of a recipe's text fields, for editing in place on the recipe page. JSON body
+ * of `{ field: string | null }`; other fields are left as they are. Returns the saved values,
+ * with times stored as ISO 8601 where they parse.
+ *
+ * @param {import('./$types').RequestEvent} event
+ * @returns {Promise<Response>}
+ */
+export async function PATCH({ request, locals, params }) {
+	const user = requireAuth(locals)
+	const { uid } = params
+
+	let body
+	try {
+		body = await request.json()
+	} catch {
+		body = null
+	}
+	if (!body || typeof body !== 'object' || Array.isArray(body)) {
+		return jsonError(400, { error: 'Invalid recipe payload', code: 'recipe.msg.invalidPayload' })
+	}
+
+	/** @type {Record<string, any>} */
+	const updates = {}
+	for (const [key, value] of Object.entries(body)) {
+		if (!PATCHABLE_FIELDS.includes(key)) continue
+		if (value !== null && typeof value !== 'string') {
+			return jsonError(400, {
+				error: `Invalid value for ${key}`,
+				code: 'recipe.msg.invalidPayload'
+			})
+		}
+		updates[key] = value
+	}
+	if (!Object.keys(updates).length) {
+		return jsonError(400, { error: 'No editable fields', code: 'recipe.msg.invalidPayload' })
+	}
+	if ('name' in updates && !updates.name?.trim()) {
+		return jsonError(400, { error: 'A recipe needs a name', code: 'recipe.msg.nameRequired' })
+	}
+
+	try {
+		const recipe = await prisma.recipe.findUnique({ where: { uid } })
+		requireOwnership(user, recipe)
+
+		// Total minutes can come from prep + cook, so read all three times together
+		if (TIME_FIELDS.some((field) => field in updates)) {
+			Object.assign(updates, recipeTimeFields({ ...recipe, ...updates }))
+		}
+
+		await prisma.recipe.update({ where: { uid }, data: updates })
+		queueEmbeddingUpdate(locals, uid)
+
+		return jsonSuccess({
+			message: 'Recipe updated successfully',
+			code: 'recipe.msg.updated',
+			recipe: updates
+		})
+	} catch (err) {
+		if (err.status) throw err
+		return jsonError(500, {
+			error: `Failed to update recipe: ${err.message}`,
+			code: 'recipe.msg.updateFail'
+		})
+	}
+}
+
 /**
  * A recipe with its photos, categories and parent, if the viewer may see it, plus whether
  * they've favourited or copied it.

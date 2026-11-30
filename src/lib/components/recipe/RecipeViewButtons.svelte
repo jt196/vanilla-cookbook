@@ -22,7 +22,7 @@
 	import Spinner from '$lib/components/ui/Spinner.svelte'
 	import { t } from '$lib/stores/locale.js'
 
-	/** @type {{recipe: any, updateLogs: any, favRecipe: any, pubRecipe: any, logs?: any, viewOnly?: boolean, scale?: number, baseServings?: number, onRestoreScale?: (scale: number) => void, onLogUpdated?: (logId: string, note: string | null, scale: number) => Promise<void>, onLogDeleted?: (logId: string) => Promise<void>, viewerUserId?: string | null}} */
+	/** @type {{recipe: any, updateLogs: any, favRecipe: any, pubRecipe: any, logs?: any, viewOnly?: boolean, scale?: number, baseServings?: number, onRestoreScale?: (scale: number) => void, onLogUpdated?: (logId: string, note: string | null, scale: number) => Promise<void>, onLogDeleted?: (logId: string) => Promise<void>, viewerUserId?: string | null, editing?: boolean, onToggleEdit?: (() => void) | null}} */
 	let {
 		recipe,
 		updateLogs,
@@ -35,7 +35,9 @@
 		onRestoreScale = null,
 		onLogUpdated = null,
 		onLogDeleted = null,
-		viewerUserId = null
+		viewerUserId = null,
+		editing = false,
+		onToggleEdit = null
 	} = $props()
 	let showDeleteConfirm = $state(false)
 	let pendingDeleteUid = $state(null)
@@ -115,18 +117,30 @@
 	</button>
 {/if}
 {#if !viewOnly}
-	<a
-		href="/recipe/{recipe?.uid}/edit"
-		class="btn btn-soft btn-primary btn-sm tooltip"
-		data-tip={$t('recipe.editRecipe')}
-		data-testid="edit-button">
-		<Edit width="20px" height="20px" fill="currentColor" />
-	</a>
+	{#if onToggleEdit}
+		<button
+			onclick={onToggleEdit}
+			class="btn btn-soft btn-primary btn-sm tooltip"
+			class:btn-active={editing}
+			aria-pressed={editing}
+			data-tip={$t('recipe.editInPlace')}
+			data-testid="edit-button">
+			<Edit width="20px" height="20px" fill="currentColor" />
+		</button>
+	{:else}
+		<a
+			href="/recipe/{recipe?.uid}/edit"
+			class="btn btn-soft btn-primary btn-sm tooltip"
+			data-tip={$t('recipe.editRecipe')}
+			data-testid="edit-button">
+			<Edit width="20px" height="20px" fill="currentColor" />
+		</a>
+	{/if}
 	<a
 		href="/recipe/{recipe?.uid}/images"
 		class="btn btn-soft btn-primary btn-sm tooltip"
 		data-tip={$t('recipe.editImages')}
-		data-testid="edit-button">
+		data-testid="edit-images-button">
 		<Images width="20px" height="20px" fill="currentColor" />
 	</a>
 	<button

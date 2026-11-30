@@ -34,7 +34,8 @@
 	// Inline "| Flour (120 g/cup)" after each line: a user setting; the Check matches
 	// dialog shows the same thing on demand
 	const displayDryMatch = $derived(!!user.ingMatch)
-	let displayOriginal = $state(untrack(() => user.ingOriginal))
+	// The raw ingredient text is a setting; edit mode shows it for changing
+	const displayOriginal = $derived(!!user.ingOriginal)
 
 	let hasDefaultDensity = $derived(sanitizedIngredients.some((i) => i.usedDefaultDensity === true))
 
@@ -277,15 +278,7 @@
 	{/if}
 
 	{#if user.showDisplayToggles !== false}
-		<div class="flex flex-wrap gap-1">
-			<Button
-				style={displayOriginal ? 'standard' : 'soft'}
-				color="primary"
-				size="sm"
-				class="flex-1"
-				onclick={() => (displayOriginal = !displayOriginal)}>
-				{$t('recipeView.toggleOriginal')}
-			</Button>
+		<div class="flex flex-wrap gap-1" data-testid="display-toggles">
 			{#if sanitizedIngredients.some((item) => item.additional)}
 				<Button
 					style={displayExtra ? 'standard' : 'soft'}

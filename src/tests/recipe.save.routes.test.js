@@ -25,7 +25,7 @@ import { saveFile } from '$lib/utils/import/importHelpers'
 import * as imageBackend from '$lib/utils/image/imageBackend'
 import { regenerateRecipeEmbedding } from '$lib/server/semanticEmbedding'
 import { POST as createPost } from '../routes/api/recipe/+server.js'
-import { PUT as updatePut } from '../routes/api/recipe/[uid]/+server.js'
+import { PUT as updatePut, PATCH as updatePatch } from '../routes/api/recipe/[uid]/+server.js'
 
 import { fake } from './helpers/fake.js'
 
@@ -229,5 +229,65 @@ describe('PUT /api/recipe/[uid]', () => {
 			site: { semantic: { enabled: true, provider: 'openai', model: 'm' } }
 		})
 		expect(regenerateRecipeEmbedding).toHaveBeenCalledWith('r1', 'openai', 'm')
+	})
+})
+
+describe('PATCH /api/recipe/[uid]', () => {
+	const patch = (body) =>
+		updatePatch(
+			fake({
+				request: new Request('http://localhost/api/recipe/r1', {
+					method: 'PATCH',
+					headers: { 'Content-Type': 'application/json' },
+					body: typeof body === 'string' ? body : JSON.stringify(body)
+				}),
+				locals: locals(),
+				params: { uid: 'r1' }
+			})
+		)
+
+	it('saves only the fields sent, ignoring ones it may not change', async () => {
+		const res = await patch({ notes: 'Less salt', userId: 'attacker', rating: 5 })
+		expect(res.status).toBe(200)
+		const { data } = vi.mocked(prisma.recipe.update).mock.calls[0][0]
+		expect(data).toEqual({ notes: 'Less salt' })
+		expect((await res.json()).recipe).toEqual({ notes: 'Less salt' })
+	})
+
+	it('reads times together with the stored ones, so the total still adds up', async () => {
+		vi.mocked(prisma.recipe.findUnique).mockResolvedValue(
+			fake({ uid: 'r1', userId: 'u1', prep_time: 'PT10M', cook_time: null, total_time: null })
+		)
+		const res = await patch({ cook_time: '20 minutes' })
+		const { data } = vi.mocked(prisma.recipe.update).mock.calls[0][0]
+		expect(data).toMatchObject({
+			prep_time: 'PT10M',
+			cook_time: 'PT20M',
+			cook_minutes: 20,
+			total_minutes: 30
+		})
+		expect((await res.json()).recipe).toMatchObject({ cook_time: 'PT20M' })
+	})
+
+	it('leaves times alone when none are sent', async () => {
+		await patch({ servings: '4' })
+		const { data } = vi.mocked(prisma.recipe.update).mock.calls[0][0]
+		expect(data).toEqual({ servings: '4' })
+	})
+
+	it('rejects bad payloads and an empty name', async () => {
+		expect((await patch('not json')).status).toBe(400)
+		expect((await patch({ rating: 5 })).status).toBe(400)
+		expect((await patch({ notes: 42 })).status).toBe(400)
+		expect((await patch({ name: '  ' })).status).toBe(400)
+		expect(prisma.recipe.update).not.toHaveBeenCalled()
+	})
+
+	it("refuses to change another user's recipe", async () => {
+		vi.mocked(prisma.recipe.findUnique).mockResolvedValue(
+			fake({ uid: 'r1', userId: 'someone-else' })
+		)
+		await expect(patch({ notes: 'Mine now' })).rejects.toMatchObject({ status: 403 })
+		expect(prisma.recipe.update).not.toHaveBeenCalled()
 	})
 })
