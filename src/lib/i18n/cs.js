@@ -782,7 +782,6 @@ export default {
     "systemImperial": "Imperiální",
     "toggleOriginal": "Originál",
     "toggleExtra": "Extra",
-    "toggleMatch": "Shoda",
     "toggleAlternatives": "Přepnout alternativy",
     "altUnit": "jednotka",
     "altIngredient": "ingr."

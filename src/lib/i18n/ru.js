@@ -782,7 +782,6 @@ export default {
     "systemImperial": "Имперская",
     "toggleOriginal": "Оригинал",
     "toggleExtra": "Дополнительно",
-    "toggleMatch": "Соответствие",
     "toggleAlternatives": "Переключить альтернативы",
     "altUnit": "ед.",
     "altIngredient": "инг."

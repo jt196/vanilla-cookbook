@@ -8,11 +8,12 @@
 		scaledQuantityForPlural
 	} from '$lib/utils/ingredientAmount'
 	import Shopping from '$lib/components/svg/Shopping.svelte'
+	import Warning from '$lib/components/svg/Warning.svelte'
 	import Badge from '$lib/components/ui/Badge.svelte'
 	import { i18nMap } from '$lib/submodules/recipe-ingredient-parser/src/i18n'
 	import { t } from '$lib/stores/locale.js'
 
-	/** @type {{ingredient: any, ingredientIndex?: number, scale: any, displayExtra: any, displayDryMatch: any, displayOriginal: any, displaySymbol?: boolean, selectedSystem: any, recipeUid: any, userLanguage?: string}} */
+	/** @type {{ingredient: any, ingredientIndex?: number, scale: any, displayExtra: any, displayDryMatch: any, displayOriginal: any, displaySymbol?: boolean, selectedSystem: any, recipeUid: any, userLanguage?: string, onCheckMatch?: (matchText: string) => void}} */
 	let {
 		ingredient,
 		ingredientIndex = 0,
@@ -23,8 +24,14 @@
 		displayOriginal,
 		selectedSystem,
 		recipeUid,
-		userLanguage = 'eng'
+		userLanguage = 'eng',
+		onCheckMatch
 	} = $props()
+
+	// Density matches worth a second look: anything but a saved or exact name match
+	const needsMatchCheck = $derived(
+		['likely', 'guess', 'none'].includes(ingredient.matchConfidence) && !!ingredient.matchText
+	)
 
 	let scaleIng = $derived(normalizeScale(scale))
 
@@ -178,6 +185,27 @@
 							{#if displayDryMatch && ingredient.dryIngredient}
 								<i>
 									| {ingredient.dryIngredient.name} ({ingredient.dryIngredient.gramsPerCup} g/cup)</i>
+								{#if ingredient.matchConfidence}
+									<small class="muted">
+										· {$t(`ingredientMatch.confidence.${ingredient.matchConfidence}`)}</small>
+								{/if}
+							{/if}
+							{#if onCheckMatch && needsMatchCheck}
+								<button
+									type="button"
+									class={`match-flag tooltip ${ingredient.matchConfidence === 'likely' ? 'text-warning' : 'text-error'}`}
+									data-tip={$t('recipeView.matchFlag', {
+										name: ingredient.dryIngredient?.name ?? '—'
+									})}
+									aria-label={$t('recipeView.matchFlag', {
+										name: ingredient.dryIngredient?.name ?? '—'
+									})}
+									onclick={(event) => {
+										event.stopPropagation()
+										onCheckMatch(ingredient.matchText)
+									}}>
+									<Warning width="14px" height="14px" />
+								</button>
 							{/if}
 							{#if ingredient.usedDefaultDensity === true}
 								*
@@ -351,6 +379,14 @@
 
 	.inline-alts {
 		margin-left: 0.25rem;
+	}
+
+	.match-flag {
+		background: transparent;
+		border: none;
+		padding: 0 0.15rem;
+		cursor: pointer;
+		vertical-align: middle;
 	}
 
 	.alt-toggle {

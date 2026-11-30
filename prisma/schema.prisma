@@ -172,6 +172,7 @@ model AuthUser {
   shopping_list_item ShoppingListItem[]
   purchase_logs      PurchaseLog[]
   recipe_favorites   RecipeFavorite[]
+  ingredient_matches IngredientMatch[]
 
   @@map("auth_user")
 }
@@ -235,4 +236,19 @@ model Ingredient {
   gramsPerCup Float
   createdAt   DateTime @default(now())
   updatedAt   DateTime @updatedAt
+}
+
+/// A user's confirmed density match: recipe ingredient text -> Ingredient. Keyed by the
+/// ingredient's name (not id) and snapshots its density, as reseeding rebuilds Ingredient.
+model IngredientMatch {
+  id             String   @id @default(uuid())
+  auth_user      AuthUser @relation(fields: [userId], references: [id], onDelete: Cascade)
+  userId         String
+  text           String
+  ingredientName String
+  gramsPerCup    Float
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  @@unique([userId, text])
 }

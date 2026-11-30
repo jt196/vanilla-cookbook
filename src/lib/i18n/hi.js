@@ -782,7 +782,6 @@ export default {
     "systemImperial": "इंपीरियल",
     "toggleOriginal": "मूल",
     "toggleExtra": "अतिरिक्त",
-    "toggleMatch": "मिलान",
     "toggleAlternatives": "विकल्प टॉगल करें",
     "altUnit": "इकाई",
     "altIngredient": "सामग्री"

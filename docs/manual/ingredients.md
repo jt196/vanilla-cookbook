@@ -245,7 +245,7 @@ Weight and volumes of liquid are easy enough to convert from one system to anoth
 
 - 1 cup vegetable oil => **216** *grams* vegetable oil | *Vegetable oil (216 g/cup)*
 
-That last bit isn't the extra, but the **Cup Match** - unchecked by default, I've included it so folks can feel reassured that they're not adding an incorrect match to their baking recipe.
+That last bit isn't the extra, but the **Cup Match**. It's off by default; turn it on in your recipe settings to see every match inline, or use **Check matches** (below) to review them whenever you want reassurance you're not adding an incorrect match to your baking recipe.
 
 "How do you perform this feat of conjuring"? I hear you ask!
 
@@ -275,6 +275,14 @@ If a line has a multiplier (e.g. `6 x 50 g patties`), the main quantity remains 
 As you can see the longer honey ingredient failed. If you want it to work better, just move the extra bit to after a comma or in brackets:
 
 - 1 cup honey, Madagascan weeping bee => **336** *grams* honey *| Madagascan weeping bee | Honey (336 g/cup)*
+
+### Checking and fixing matches
+
+When you're logged in and converting between cups and weights, any ingredient whose match isn't a sure thing gets a small warning icon next to it: amber when the match is **Likely** (e.g. "flour" matched "Flour (self-raising)"), red when it's a **Guess** or there's **No match** (water density). An ingredient whose name is exactly a database name gets no icon.
+
+Tap the icon to fix that one ingredient, or use **Check matches** under the ingredient list to see every match in the recipe at once. Each row shows the match and how confident it is. Hit **Change** to search the ingredient database and pick the right one, untick anything you don't want to save, then **Save matches**.
+
+Saved matches apply to every recipe with that ingredient name, not just this one, and they don't change the recipe text. Matches are shared: anything one person saves helps everyone on the site (if two people disagree, the most recent save wins), but your own saved matches always come first for you. "yellow onions" saved as "Onions (minced)" stays matched in every recipe that uses yellow onions. Saved matches show as **Saved**; use **Forget** to send an ingredient back to automatic matching.
 
 ## Advanced: Ingredient Matching Configuration
 

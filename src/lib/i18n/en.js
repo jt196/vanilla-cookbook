@@ -889,10 +889,34 @@ export default {
 		systemImperial: 'Imperial',
 		toggleOriginal: 'Original',
 		toggleExtra: 'Extra',
-		toggleMatch: 'Match',
+		checkMatches: 'Check matches',
+		checkMatchesCount: 'Check matches ({count})',
+		matchFlag: 'Check the weight/volume match: {name}',
 		toggleAlternatives: 'Toggle alternatives',
 		altUnit: 'unit',
 		altIngredient: 'ing'
+	},
+
+	ingredientMatch: {
+		title: 'Ingredient matches',
+		hint: "Converting between cups and grams uses each ingredient's density. Pick the right one and it is remembered for every recipe, and shared with everyone on this site.",
+		empty: 'No ingredients in this recipe need a density match.',
+		include: 'Save the match for {name}',
+		noMatch: 'No match, using water density',
+		change: 'Change',
+		forget: 'Forget',
+		search: 'Search ingredients',
+		changed: 'Changed',
+		savedByOthers: 'Saved by others',
+		save: 'Save matches ({count})',
+		saveFail: 'Could not save the ingredient matches.',
+		confidence: {
+			confirmed: 'Saved',
+			exact: 'Exact',
+			likely: 'Likely',
+			guess: 'Guess',
+			none: 'No match'
+		}
 	},
 
 	nutritionView: {
