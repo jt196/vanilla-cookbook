@@ -29,6 +29,30 @@ const BLOCKED_V4 = [
 
 const v4ToInt = (ip) => ip.split('.').reduce((n, octet) => (n << 8) + Number(octet), 0) >>> 0
 
+/** @param {string} hi @param {string} lo */
+const hexPairToIpv4 = (hi, lo) => {
+	const a = parseInt(hi, 16)
+	const b = parseInt(lo, 16)
+	return `${(a >> 8) & 0xff}.${a & 0xff}.${(b >> 8) & 0xff}.${b & 0xff}`
+}
+
+/**
+ * IPv4 carried inside an IPv6 address, or null.
+ * `URL` rewrites `::ffff:127.0.0.1` to `::ffff:7f00:1`, so the dotted form alone is not enough.
+ *
+ * @param {string} v6 - lowercased IPv6 literal
+ * @returns {string | null}
+ */
+const embeddedIpv4 = (v6) => {
+	const mappedDotted = v6.match(/^::ffff:(\d+\.\d+\.\d+\.\d+)$/)
+	if (mappedDotted) return mappedDotted[1]
+	const mappedHex = v6.match(/^(?:(?:0:){5}ffff|::ffff):([0-9a-f]{1,4}):([0-9a-f]{1,4})$/)
+	if (mappedHex) return hexPairToIpv4(mappedHex[1], mappedHex[2])
+	const nat64 = v6.match(/^64:ff9b::(?:(\d+\.\d+\.\d+\.\d+)|([0-9a-f]{1,4}):([0-9a-f]{1,4}))$/)
+	if (nat64) return nat64[1] || hexPairToIpv4(nat64[2], nat64[3])
+	return null
+}
+
 /**
  * Whether an IP address is private, loopback, link-local or otherwise non-public.
  *
@@ -45,9 +69,8 @@ export function isPrivateAddress(ip) {
 	}
 
 	const v6 = ip.toLowerCase()
-	// IPv4-mapped (::ffff:a.b.c.d) is checked as the IPv4 address it maps to
-	const mapped = v6.match(/^::ffff:(\d+\.\d+\.\d+\.\d+)$/)
-	if (mapped) return isPrivateAddress(mapped[1])
+	const embedded = embeddedIpv4(v6)
+	if (embedded) return isPrivateAddress(embedded)
 	return (
 		v6 === '::' ||
 		v6 === '::1' ||
