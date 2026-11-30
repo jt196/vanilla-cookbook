@@ -788,7 +788,6 @@ export default {
     "systemImperial": "إمبراطوري",
     "toggleOriginal": "الأصلي",
     "toggleExtra": "إضافي",
-    "toggleMatch": "مطابقة",
     "toggleAlternatives": "تبديل البدائل",
     "altUnit": "وحدة",
     "altIngredient": "مكون"

@@ -848,7 +848,6 @@ export default {
     "systemImperial": "Imperial",
     "toggleOriginal": "Original",
     "toggleExtra": "Extra",
-    "toggleMatch": "Anpassen",
     "toggleAlternatives": "Alternativen umschalten",
     "altUnit": "Einheit",
     "altIngredient": "Zutat"

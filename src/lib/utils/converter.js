@@ -154,6 +154,104 @@ export function cachedSearch(fuse, query) {
 }
 
 /**
+ * @typedef {Object} SavedIngredientMatch
+ * @property {string} ingredientName - Name of the confirmed Ingredient row
+ * @property {number} gramsPerCup - Its density, snapshotted when the match was saved
+ * @property {boolean} [mine] - Saved by the viewer (so they can forget it), not by someone else
+ */
+
+/**
+ * @typedef {Record<string, SavedIngredientMatch>} SavedIngredientMatches
+ * Confirmed matches keyed by `normalizeMatchText(ingredient)`.
+ */
+
+/**
+ * @typedef {'confirmed'|'exact'|'likely'|'guess'|'none'} MatchConfidence
+ */
+
+/**
+ * Normalises an ingredient name into the key used for saved matches: lower case, tags
+ * and surrounding punctuation stripped, whitespace collapsed. "Yellow  Onions," and
+ * "yellow onions" share one key.
+ *
+ * @param {string|null|undefined} text - Parsed ingredient name (not the whole line)
+ * @returns {string} The key, or '' for empty input
+ */
+export function normalizeMatchText(text) {
+	if (typeof text !== 'string') return ''
+	return text
+		.replace(/<[^>]*>/g, ' ')
+		.toLowerCase()
+		.replace(/\s+/g, ' ')
+		.replace(/^[\s.,;:*()-]+|[\s.,;:*()-]+$/g, '')
+}
+
+/**
+ * How far to trust a density match. Fuse scores alone mislead: "flour" scores 0.008
+ * against "Flour (self-raising)", so only a name that equals the search text counts as
+ * exact (word order and punctuation aside); any other strict match is "likely", looser
+ * passes a "guess".
+ *
+ * @param {string} matchType - From findIngredientDensity ('confirmed', 'exact', 'instruction', 'fuzzy', 'word', 'fallback')
+ * @param {string} query - The ingredient name that was searched
+ * @param {string} [matchedName] - The matched Ingredient's name
+ * @returns {MatchConfidence}
+ */
+export function matchConfidence(matchType, query, matchedName) {
+	if (matchType === 'confirmed') return 'confirmed'
+	if (matchType === 'fallback' || !matchedName) return 'none'
+	// Same words in any order: "Onions, chopped" is an exact match for "chopped onions"
+	const simplify = (/** @type {string} */ value) =>
+		normalizeMatchText(value)
+			.replace(/[^\p{L}\p{N} ]+/gu, ' ')
+			.split(' ')
+			.filter(Boolean)
+			.sort()
+			.join(' ')
+	if (simplify(query) === simplify(matchedName)) return 'exact'
+	return matchType === 'exact' || matchType === 'instruction' ? 'likely' : 'guess'
+}
+
+/**
+ * Finds ingredient density: a match the user saved wins, otherwise Fuse fuzzy matching
+ * (see `fuzzyIngredientDensity`). Adds `matchConfidence` to the result.
+ *
+ * @param {string} ingredient - The ingredient name to search for
+ * @param {import('fuse.js').default<any>} fuse - Fuse instance configured with ingredient database
+ * @param {Array<string>} [instructions=[]] - Optional preparation instructions (sliced, chopped, etc.)
+ * @param {SavedIngredientMatches} [savedMatches] - The user's confirmed matches
+ * @returns {{ingredient: {name: string, gramsPerCup: number}, usedDefaultDensity: boolean, matchType: string, matchedWord?: string, matchScore: number, matchConfidence: MatchConfidence, matchMine?: boolean, matchText: string}} Matched ingredient and metadata (`matchText` is the key a saved match uses)
+ */
+function findIngredientDensity(ingredient, fuse, instructions = [], savedMatches) {
+	const matchText = normalizeMatchText(ingredient)
+	const saved = savedMatches?.[matchText]
+	if (saved) {
+		return {
+			ingredient: { name: saved.ingredientName, gramsPerCup: saved.gramsPerCup },
+			usedDefaultDensity: false,
+			matchType: 'confirmed',
+			matchScore: 0,
+			matchConfidence: 'confirmed',
+			matchMine: !!saved.mine,
+			matchText
+		}
+	}
+	const result = fuzzyIngredientDensity(ingredient, fuse, instructions)
+	// "walnuts" + "chopped" is exactly "Chopped Walnuts": judge with the instructions too
+	const withInstructions = `${(instructions ?? []).join(' ')} ${ingredient}`
+	const confidence = [ingredient, withInstructions]
+		.map((query) => matchConfidence(result.matchType, query, result.ingredient?.name))
+		.includes('exact')
+		? 'exact'
+		: matchConfidence(result.matchType, ingredient, result.ingredient?.name)
+	return {
+		...result,
+		matchConfidence: confidence,
+		matchText
+	}
+}
+
+/**
  * Finds ingredient density using Fuse fuzzy matching with multi-word fallback.
  *
  * This function attempts to match ingredients in four passes:
@@ -167,7 +265,7 @@ export function cachedSearch(fuse, query) {
  * @param {Array<string>} [instructions=[]] - Optional preparation instructions (sliced, chopped, etc.)
  * @returns {{ingredient: Object, usedDefaultDensity: boolean, matchType: string, matchedWord?: string, matchScore: number}} Matched ingredient and metadata
  */
-function findIngredientDensity(ingredient, fuse, instructions = []) {
+function fuzzyIngredientDensity(ingredient, fuse, instructions = []) {
 	// Pass 1: Try with instructions included (if provided)
 	if (instructions && instructions.length > 0) {
 		const withInstructions = `${instructions.join(' ')} ${ingredient}`.trim()
@@ -269,6 +367,24 @@ function findIngredientDensity(ingredient, fuse, instructions = []) {
 		usedDefaultDensity: true,
 		matchType: 'fallback',
 		matchScore: 1
+	}
+}
+
+/**
+ * The match fields a density conversion copies onto its result, so the UI can show what
+ * the ingredient matched and how sure that is.
+ *
+ * @param {ReturnType<typeof findIngredientDensity>} matchResult
+ * @returns {{matchType: string, matchedWord?: string, matchScore: number, matchConfidence: MatchConfidence, matchMine?: boolean, matchText: string}}
+ */
+function matchMetadata(matchResult) {
+	return {
+		matchType: matchResult.matchType,
+		matchedWord: matchResult.matchedWord,
+		matchScore: matchResult.matchScore,
+		matchConfidence: matchResult.matchConfidence,
+		matchMine: matchResult.matchMine,
+		matchText: matchResult.matchText
 	}
 }
 
@@ -650,6 +766,7 @@ export function normalizeIngredient(ingredientObj, options = {}, lang = 'eng') {
  * @param {string} toSystem - The target measurement system
  * @param {import('fuse.js').default<any>} fuse - Fuse instance for ingredient density lookups
  * @param {string} lang - Language code for unit symbols
+ * @param {SavedIngredientMatches} [savedMatches] - The user's confirmed density matches
  * @returns {Object} The converted ingredient object with updated quantity and unit
  *
  * @example
@@ -663,7 +780,14 @@ export function normalizeIngredient(ingredientObj, options = {}, lang = 'eng') {
  * )
  * // Returns: { quantity: 240, unit: 'gram', ingredient: 'flour', ... }
  */
-export const manipulateIngredient = (ingredientObj, fromSystem, toSystem, fuse, lang) => {
+export const manipulateIngredient = (
+	ingredientObj,
+	fromSystem,
+	toSystem,
+	fuse,
+	lang,
+	savedMatches
+) => {
 	const { quantity, unit, ingredient, instructions } = ingredientObj
 	let matchResult = null
 
@@ -714,7 +838,7 @@ export const manipulateIngredient = (ingredientObj, fromSystem, toSystem, fuse, 
 	if (requiresDensityLookup) {
 		// Look up ingredient density (with water as fallback and multi-word support)
 		// Pass instructions for improved matching (e.g., "sliced onions" might match "onions, sliced")
-		matchResult = findIngredientDensity(ingredient, fuse, instructions)
+		matchResult = findIngredientDensity(ingredient, fuse, instructions, savedMatches)
 		const dryIngredient = matchResult.ingredient
 		const usedDefaultDensity = matchResult.usedDefaultDensity
 
@@ -727,13 +851,7 @@ export const manipulateIngredient = (ingredientObj, fromSystem, toSystem, fuse, 
 				usedDefaultDensity,
 				lang
 			)
-			// Add matching metadata to result
-			return {
-				...converted,
-				matchType: matchResult.matchType,
-				matchedWord: matchResult.matchedWord,
-				matchScore: matchResult.matchScore
-			}
+			return { ...converted, ...matchMetadata(matchResult) }
 		}
 
 		// Pathway 3: americanVolumetric → metric
@@ -747,13 +865,7 @@ export const manipulateIngredient = (ingredientObj, fromSystem, toSystem, fuse, 
 				lang
 			)
 			if (result) {
-				// Add matching metadata to result
-				return {
-					...result,
-					matchType: matchResult.matchType,
-					matchedWord: matchResult.matchedWord,
-					matchScore: matchResult.matchScore
-				}
+				return { ...result, ...matchMetadata(matchResult) }
 			}
 			// If null, fall through to standard conversion
 		}
@@ -769,13 +881,7 @@ export const manipulateIngredient = (ingredientObj, fromSystem, toSystem, fuse, 
 				lang
 			)
 			if (result) {
-				// Add matching metadata to result
-				return {
-					...result,
-					matchType: matchResult.matchType,
-					matchedWord: matchResult.matchedWord,
-					matchScore: matchResult.matchScore
-				}
+				return { ...result, ...matchMetadata(matchResult) }
 			}
 			// If null, fall through to standard conversion
 		}
@@ -798,6 +904,9 @@ export const manipulateIngredient = (ingredientObj, fromSystem, toSystem, fuse, 
 			matchType: standardResult.matchType ?? matchResult.matchType,
 			matchedWord: standardResult.matchedWord ?? matchResult.matchedWord,
 			matchScore: standardResult.matchScore ?? matchResult.matchScore,
+			matchConfidence: standardResult.matchConfidence ?? matchResult.matchConfidence,
+			matchMine: standardResult.matchMine ?? matchResult.matchMine,
+			matchText: standardResult.matchText ?? matchResult.matchText,
 			usedDefaultDensity: standardResult.usedDefaultDensity ?? matchResult.usedDefaultDensity
 		}
 	}

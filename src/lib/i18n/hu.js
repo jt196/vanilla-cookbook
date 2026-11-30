@@ -788,7 +788,6 @@ export default {
     "systemImperial": "Birodalmi",
     "toggleOriginal": "Eredeti",
     "toggleExtra": "Extra",
-    "toggleMatch": "Egyezés",
     "toggleAlternatives": "Alternatívák váltása",
     "altUnit": "egység",
     "altIngredient": "összetevő"

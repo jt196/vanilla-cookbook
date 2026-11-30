@@ -788,7 +788,6 @@ export default {
     "systemImperial": "Imperial",
     "toggleOriginal": "Asli",
     "toggleExtra": "Ekstra",
-    "toggleMatch": "Cocok",
     "toggleAlternatives": "Alihkan alternatif",
     "altUnit": "satuan",
     "altIngredient": "bahan"

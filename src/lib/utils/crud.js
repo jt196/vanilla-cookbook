@@ -232,6 +232,42 @@ export const addIngredientsToShoppingList = (items) =>
 	)
 
 /**
+ * Searches the ingredient density table for the match picker.
+ * @param {string} query
+ * @returns {Promise<{ success: boolean, data?: { results: Array<{ name: string, gramsPerCup: number }> }, error?: string, code?: string | null }>}
+ */
+export const searchIngredientDensities = (query) =>
+	asResult(
+		`/api/ingredients/match?q=${encodeURIComponent(query)}`,
+		{ method: 'GET' },
+		'Error searching ingredients'
+	)
+
+/**
+ * Saves confirmed density matches (recipe ingredient text to ingredient table name).
+ * @param {Array<{ text: string, ingredientName: string }>} matches
+ * @returns {Promise<{ success: boolean, data?: any, error?: string, code?: string | null }>}
+ */
+export const saveIngredientMatches = (matches) =>
+	asResult(
+		'/api/ingredients/match',
+		jsonInit('PUT', { matches }),
+		'Error saving ingredient matches'
+	)
+
+/**
+ * Forgets a confirmed density match, returning the ingredient to automatic matching.
+ * @param {string} text - The recipe's ingredient name
+ * @returns {Promise<{ success: boolean, data?: any, error?: string, code?: string | null }>}
+ */
+export const deleteIngredientMatch = (text) =>
+	asResult(
+		'/api/ingredients/match',
+		jsonInit('DELETE', { text }),
+		'Error removing ingredient match'
+	)
+
+/**
  * Updates a shopping list item.
  * @param {object} item - Must include `uid`.
  * @returns {Promise<object>} The updated item.

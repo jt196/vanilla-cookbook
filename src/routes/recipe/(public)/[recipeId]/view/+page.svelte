@@ -138,7 +138,8 @@
 					fromSystem: measurementSystem.system,
 					toSystem: selectedSystem,
 					skipSmallUnits: viewUser.skipSmallUnits,
-					language: viewUser.language
+					language: viewUser.language,
+					recipeUid: recipe.uid
 				})
 			})
 
@@ -521,7 +522,8 @@
 						{measurementSystem}
 						{selectedSystem}
 						onScaleChange={handleScaleChange}
-						onSelectedSystemChange={handleSelectedSystemChange} />
+						onSelectedSystemChange={handleSelectedSystemChange}
+						onMatchesChanged={() => handleIngAPIFetch(measurementSystem, selectedSystem)} />
 				</InlineEdit>
 				<InlineEdit
 					{editing}
