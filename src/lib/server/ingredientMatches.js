@@ -9,7 +9,9 @@ import { prisma } from '$lib/server/prisma'
  * @returns {Promise<import('$lib/utils/converter.js').SavedIngredientMatches>}
  */
 export async function loadSavedMatches(userIds) {
-	const ids = [...new Set(userIds.filter((id) => typeof id === 'string' && id))]
+	const valid = userIds.filter((id) => typeof id === 'string' && id)
+	// Keep each user's last (highest priority) position
+	const ids = valid.filter((id, index) => valid.lastIndexOf(id) === index)
 	if (!ids.length) return {}
 	const rows = await prisma.ingredientMatch.findMany({ where: { userId: { in: ids } } })
 	/** @type {import('$lib/utils/converter.js').SavedIngredientMatches} */
@@ -24,16 +26,21 @@ export async function loadSavedMatches(userIds) {
 }
 
 /**
- * The users whose saved matches apply when converting a recipe's ingredients: the
- * recipe owner (when the viewer may see the recipe) and then the viewer.
+ * The users whose saved matches apply when converting a recipe's ingredients, lowest
+ * priority first: admins (their matches are the site's defaults), the recipe owner (when
+ * the viewer may see the recipe), then the viewer.
  *
  * @param {string|null|undefined} recipeUid - Recipe being converted, if any
  * @param {string|null|undefined} viewerId - Logged-in user, if any
  * @returns {Promise<string[]>}
  */
 export async function matchUsersForRecipe(recipeUid, viewerId) {
+	const admins = await prisma.authUser.findMany({
+		where: { OR: [{ isAdmin: true }, { isRoot: true }] },
+		select: { id: true }
+	})
 	/** @type {string[]} */
-	const ids = []
+	const ids = admins.map((admin) => admin.id)
 	if (typeof recipeUid === 'string' && recipeUid) {
 		const recipe = await prisma.recipe.findUnique({
 			where: { uid: recipeUid },

@@ -7,6 +7,7 @@ vi.mock('$lib/server/prisma', () => {
 		ingredient: { findMany: vi.fn() },
 		ingredientMatch: { findMany: vi.fn(), upsert: vi.fn(), deleteMany: vi.fn() },
 		recipe: { findUnique: vi.fn() },
+		authUser: { findMany: vi.fn(async () => []) },
 		$transaction: vi.fn(async (ops) => ops)
 	}
 	return { prisma }
@@ -100,6 +101,9 @@ describe('loading saved matches', () => {
 		)
 		const matches = await loadSavedMatches(['owner', 'viewer'])
 		expect(matches.flour.ingredientName).toBe('All-Purpose Flour')
+		// A viewer who is also an admin listed earlier still wins
+		const asAdmin = await loadSavedMatches(['viewer', 'owner', 'viewer'])
+		expect(asAdmin.flour.ingredientName).toBe('All-Purpose Flour')
 		expect(matches.sugar.ingredientName).toBe('Brown sugar')
 	})
 
@@ -113,6 +117,14 @@ describe('loading saved matches', () => {
 			fake({ userId: 'owner', is_public: true, auth_user: { publicRecipes: false } })
 		)
 		expect(await matchUsersForRecipe('r1', null)).toEqual(['owner'])
+	})
+
+	it("puts admins' matches first, as defaults everyone else can override", async () => {
+		vi.mocked(prisma.authUser.findMany).mockResolvedValue(fake([{ id: 'admin' }]))
+		vi.mocked(prisma.recipe.findUnique).mockResolvedValue(
+			fake({ userId: 'owner', is_public: true, auth_user: { publicRecipes: false } })
+		)
+		expect(await matchUsersForRecipe('r1', 'viewer')).toEqual(['admin', 'owner', 'viewer'])
 	})
 })
 
