@@ -6,7 +6,7 @@ import path from 'path'
 import sharp from 'sharp'
 
 vi.mock('$lib/server/prisma', () => ({
-	prisma: { recipePhoto: { findUnique: vi.fn() } }
+	prisma: { recipePhoto: { findUnique: vi.fn() }, recipe: { findUnique: vi.fn() } }
 }))
 
 import { prisma } from '$lib/server/prisma'
@@ -26,13 +26,21 @@ async function writeJpeg(id, width = 1200, height = 800) {
 
 /**
  * @param {string | null} fileType
- * @param {{ w?: number, etag?: string, id?: string }} [options]
+ * @param {{ w?: number, etag?: string, id?: string, recipe?: object | null, user?: object | null }} [options]
  */
-function serve(fileType, { w, etag, id = 'p1' } = {}) {
-	vi.mocked(prisma.recipePhoto.findUnique).mockResolvedValue(fake({ id, fileType }))
+function serve(
+	fileType,
+	{ w, etag, id = 'p1', recipe = { uid: 'r1', userId: 'u1', is_public: true }, user = null } = {}
+) {
+	vi.mocked(prisma.recipePhoto.findUnique).mockResolvedValue(
+		fake({ id, fileType, recipeUid: 'r1' })
+	)
+	vi.mocked(prisma.recipe.findUnique).mockResolvedValue(fake(recipe))
 	const url = new URL(`http://localhost/api/recipe/image/${id}${w ? `?w=${w}` : ''}`)
 	const headers = etag ? { 'if-none-match': etag } : {}
-	return GET(fake({ params: { id }, url, request: new Request(url, { headers }) }))
+	return GET(
+		fake({ params: { id }, url, request: new Request(url, { headers }), locals: { user } })
+	)
 }
 
 beforeEach(() => {
@@ -79,6 +87,28 @@ describe('GET /api/recipe/image/[id]', () => {
 		const missingFile = await serve('jpg')
 		expect(missingFile.status).toBe(204)
 		expect(missingFile.headers.get('Cache-Control')).toBe('no-store')
+	})
+
+	describe('private recipes', () => {
+		const recipe = { uid: 'r1', userId: 'owner', is_public: false }
+
+		it.each([
+			['an anonymous visitor', null],
+			['another user', { userId: 'other', isAdmin: false }]
+		])('refuses %s with 403, thumbnails included', async (_, user) => {
+			fs.writeFileSync(imagePath('p1.jpg'), 'img')
+			await expect(serve('jpg', { recipe, user })).rejects.toMatchObject({ status: 403 })
+			await expect(serve('jpg', { recipe, user, w: 400 })).rejects.toMatchObject({ status: 403 })
+		})
+
+		it.each([
+			['the owner', { userId: 'owner', isAdmin: false }],
+			['an admin', { userId: 'admin', isAdmin: true }]
+		])('serves %s', async (_, user) => {
+			fs.writeFileSync(imagePath('p1.jpg'), 'img')
+			const res = await serve('jpg', { recipe, user })
+			expect(res.status).toBe(200)
+		})
 	})
 
 	it('answers a matching If-None-Match with 304 and no body', async () => {
