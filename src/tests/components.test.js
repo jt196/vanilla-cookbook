@@ -278,18 +278,18 @@ describe('RecipeViewIngs button rows', () => {
 	it('hides the unit switch and shows the display toggles with the default settings', () => {
 		renderIngs({ showUnitButtons: false, showDisplayToggles: true })
 		expect(screen.queryByText('Metric')).not.toBeInTheDocument()
-		expect(screen.getByText('Original')).toBeInTheDocument()
+		expect(screen.getByTestId('display-toggles')).toBeInTheDocument()
 	})
 
 	it('shows the unit switch and hides the display toggles when set the other way', () => {
 		renderIngs({ showUnitButtons: true, showDisplayToggles: false })
 		expect(screen.getByText('Metric')).toBeInTheDocument()
-		expect(screen.queryByText('Original')).not.toBeInTheDocument()
+		expect(screen.queryByTestId('display-toggles')).not.toBeInTheDocument()
 	})
 
 	it('shows both rows when the settings are missing, as for logged-out visitors', () => {
 		renderIngs({})
 		expect(screen.getByText('Metric')).toBeInTheDocument()
-		expect(screen.getByText('Original')).toBeInTheDocument()
+		expect(screen.getByTestId('display-toggles')).toBeInTheDocument()
 	})
 })

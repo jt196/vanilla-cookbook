@@ -22,6 +22,8 @@
 	$effect(() => {
 		if (recipe.description) {
 			loadSanitizedDescription()
+		} else {
+			sanitisedDescription = []
 		}
 	})
 </script>

@@ -165,6 +165,15 @@ export async function recipeRatingChange(newRating, uid) {
 }
 
 /**
+ * Saves some of a recipe's text fields, for editing in place on the recipe page.
+ * @param {string} uid
+ * @param {Record<string, string | null>} fields
+ * @returns {Promise<{ success: boolean, data?: any, error?: string, code?: string | null }>}
+ */
+export const patchRecipe = (uid, fields) =>
+	asResult(`/api/recipe/${uid}`, jsonInit('PATCH', fields), 'Error saving recipe field')
+
+/**
  * Updates an existing recipe.
  * @param {FormData} formData - Recipe JSON under `recipe`, optional files under `images`.
  * @param {string} recipeId

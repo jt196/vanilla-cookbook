@@ -218,6 +218,11 @@ export default {
 		// Actions
 		editRecipe: 'Edit Recipe',
 		editImages: 'Edit Recipe Images',
+		editInPlace: 'Edit in place',
+		editingHint: 'Tap any section to change it. Changes save when you tap away.',
+		fullEditor: 'Full editor',
+		doneEditing: 'Done',
+		addField: 'Add {field}',
 		deleteRecipe: 'Delete Recipe',
 		copyRecipe: 'Copy Recipe',
 		forkRecipe: 'Fork Recipe',
@@ -254,6 +259,7 @@ export default {
 			deleteFail: 'Failed to delete recipe.',
 			updated: 'Recipe updated successfully.',
 			updateFail: 'Failed to update recipe.',
+			nameRequired: 'A recipe needs a name.',
 			saveTimeout: 'Saving the recipe timed out.',
 			createTimeout:
 				'Saving the recipe timed out. The server may still be processing a remote image. Try saving again with image download disabled.',

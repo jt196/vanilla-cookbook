@@ -22,8 +22,11 @@
 	import Carousel from '$lib/components/ui/Carousel.svelte'
 	import CarouselItem from '$lib/components/ui/CarouselItem.svelte'
 	import RecipePhotoCard from '$lib/components/recipe/RecipePhotoCard.svelte'
+	import InlineEdit from '$lib/components/recipe/InlineEdit.svelte'
+	import InfoText from '$lib/components/ui/InfoText.svelte'
+	import Button from '$lib/components/ui/Button.svelte'
 	import { sortByDate } from '$lib/utils/sorting.js'
-	import { recipeRatingChange, updatePhotos } from '$lib/utils/crud.js'
+	import { patchRecipe, recipeRatingChange, updatePhotos } from '$lib/utils/crud.js'
 	import { get } from 'svelte/store'
 	import { t } from '$lib/stores/locale.js'
 
@@ -70,6 +73,24 @@
 	let showOriginalDirections = $state(false)
 
 	let viewOnly = $derived(recipe.userId !== viewUser.userId)
+
+	// Edit in place: while on, tapping a section opens its text for editing
+	let editing = $state(false)
+
+	/**
+	 * Save some of the recipe's text fields and show the saved values.
+	 * @param {Record<string, string>} values
+	 * @returns {Promise<boolean>}
+	 */
+	async function saveFields(values) {
+		const result = await patchRecipe(recipe.uid, values)
+		if (!result.success) {
+			recipeFeedback = get(t)(result.code || 'recipe.msg.updateFail')
+			return false
+		}
+		Object.assign(recipe, result.data?.recipe ?? values)
+		return true
+	}
 
 	// Callback functions to update the state
 	function handleScaleChange(newScale) {
@@ -305,10 +326,13 @@
 	const sanitizeContent = async () => {
 		const currentInvocation = {}
 		latestInvocation = currentInvocation
+		// Read before any await so the calling $effect reruns when either changes
+		const directionsToRender = directionLines
+		const notesToRender = notesLines
 
 		const directionsResult = await Promise.all(
 			parseRecipeText(
-				directionLines,
+				directionsToRender,
 				selectedSystem,
 				measurementSystem.system,
 				convertedIngredients,
@@ -320,7 +344,7 @@
 
 		const notesResult = await Promise.all(
 			parseRecipeText(
-				notesLines,
+				notesToRender,
 				selectedSystem,
 				measurementSystem.system,
 				null,
@@ -381,6 +405,32 @@
 	})
 </script>
 
+{#snippet nutrition()}
+	<InlineEdit
+		{editing}
+		empty={!recipe.nutritional_info?.trim()}
+		addLabel={$t('recipe.addField', { field: $t('recipeForm.nutritionalInfo') })}
+		fields={[
+			{
+				key: 'nutritional_info',
+				label: $t('recipeForm.nutritionalInfo'),
+				value: recipe.nutritional_info,
+				multiline: true,
+				rows: 5
+			}
+		]}
+		onSave={saveFields}>
+		<RecipeViewNutrition
+			nutritionalInfo={recipe.nutritional_info}
+			{scale}
+			language={viewUser.language}
+			recipeUid={recipe.uid}
+			showCleanupAction={!viewOnly && aiEnabled}
+			cleanupInProgress={cleaningNutrition}
+			onCleanup={viewOnly ? null : handleCleanNutritionInView} />
+	</InlineEdit>
+{/snippet}
+
 {#if viewOnly}
 	<div class="mb-4">
 		<h3 class="text-2xl font-semibold">
@@ -400,10 +450,23 @@
 		{scale}
 		{baseServings}
 		viewerUserId={viewUser?.userId}
+		{editing}
+		onToggleEdit={viewOnly ? null : () => (editing = !editing)}
 		onRestoreScale={handleScaleChange}
 		onLogUpdated={viewOnly ? undefined : handleLogUpdated}
 		onLogDeleted={viewOnly ? undefined : handleLogDeleted} />
 </div>
+
+{#if editing}
+	<div
+		class="sticky top-0 z-20 flex flex-wrap items-center justify-between gap-2 rounded-box bg-base-200 px-4 py-2 my-2">
+		<InfoText>{$t('recipe.editingHint')}</InfoText>
+		<div class="flex gap-2">
+			<a href="/recipe/{recipe.uid}/edit" class="btn btn-ghost btn-sm">{$t('recipe.fullEditor')}</a>
+			<Button size="sm" onclick={() => (editing = false)}>{$t('recipe.doneEditing')}</Button>
+		</div>
+	</div>
+{/if}
 
 {#if isLoading}
 	<div class="flex justify-center items-center p-8">
@@ -423,6 +486,8 @@
 				{recipe}
 				{scaledServings}
 				canRate={!viewMode}
+				{editing}
+				onSaveFields={saveFields}
 				recipeRatingChanged={handleRecipeRatingChanged} />
 		</div>
 	</div>
@@ -431,28 +496,53 @@
 	<div class="flex flex-col md:flex-row gap-4 my-4">
 		<div class="w-full md:w-1/3">
 			{#if !loadingIngredients}
-				<RecipeViewIngs
-					{ingredients}
-					recipeUid={recipe.uid}
-					{sanitizedIngredients}
-					{scale}
-					{baseServings}
-					user={viewUser}
-					{measurementSystem}
-					{selectedSystem}
-					onScaleChange={handleScaleChange}
-					onSelectedSystemChange={handleSelectedSystemChange} />
-				<RecipeViewEquipment equipment={recipe.equipment} />
+				<InlineEdit
+					{editing}
+					empty={!recipe.ingredients?.trim()}
+					addLabel={$t('recipe.addField', { field: $t('recipeForm.ingredients') })}
+					fields={[
+						{
+							key: 'ingredients',
+							label: $t('recipeForm.ingredients'),
+							value: recipe.ingredients,
+							multiline: true,
+							rows: 12,
+							placeholder: $t('recipeForm.ingredientsPlaceholder')
+						}
+					]}
+					onSave={saveFields}>
+					<RecipeViewIngs
+						{ingredients}
+						recipeUid={recipe.uid}
+						{sanitizedIngredients}
+						{scale}
+						{baseServings}
+						user={viewUser}
+						{measurementSystem}
+						{selectedSystem}
+						onScaleChange={handleScaleChange}
+						onSelectedSystemChange={handleSelectedSystemChange} />
+				</InlineEdit>
+				<InlineEdit
+					{editing}
+					empty={!recipe.equipment?.trim()}
+					addLabel={$t('recipe.addField', { field: $t('recipeForm.equipment') })}
+					fields={[
+						{
+							key: 'equipment',
+							label: $t('recipeForm.equipment'),
+							value: recipe.equipment,
+							multiline: true,
+							rows: 4,
+							placeholder: $t('recipeForm.equipmentPlaceholder')
+						}
+					]}
+					onSave={saveFields}>
+					<RecipeViewEquipment equipment={recipe.equipment} />
+				</InlineEdit>
 				{#if viewUser?.displayNutrition ?? true}
 					<div class="hidden md:block">
-						<RecipeViewNutrition
-							nutritionalInfo={recipe.nutritional_info}
-							{scale}
-							language={viewUser.language}
-							recipeUid={recipe.uid}
-							showCleanupAction={!viewOnly && aiEnabled}
-							cleanupInProgress={cleaningNutrition}
-							onCleanup={viewOnly ? null : handleCleanNutritionInView} />
+						{@render nutrition()}
 					</div>
 				{/if}
 			{:else}
@@ -464,7 +554,24 @@
 		</div>
 
 		<div class="w-full md:w-2/3">
-			<RecipeViewDesc {recipe} open={showNotesDescription} />
+			<InlineEdit
+				{editing}
+				empty={!recipe.description?.trim()}
+				addLabel={$t('recipe.addField', { field: $t('recipeForm.description') })}
+				fields={[
+					{
+						key: 'description',
+						label: $t('recipeForm.description'),
+						value: recipe.description,
+						multiline: true,
+						rows: 5,
+						markdown: true,
+						placeholder: $t('recipeForm.descriptionPlaceholder')
+					}
+				]}
+				onSave={saveFields}>
+				<RecipeViewDesc {recipe} open={showNotesDescription || editing} />
+			</InlineEdit>
 			{#if recipe.directions_original}
 				<div class="flex items-center gap-2 mt-6 mb-2">
 					<span class="text-sm">{$t('recipe.summarized')}</span>
@@ -472,25 +579,52 @@
 					<span class="text-sm">{$t('recipe.original')}</span>
 				</div>
 			{/if}
-			<RecipeViewDirections {directionLines} {sanitizedDirections} {loadingIngredients} />
-			<RecipeViewNotes
-				{notesLines}
-				{sanitizedNotes}
-				logs={viewOnly ? [] : logs}
-				open={showNotesDescription} />
+			<InlineEdit
+				{editing}
+				empty={!recipe.directions?.trim()}
+				addLabel={$t('recipe.addField', { field: $t('recipeForm.directions') })}
+				fields={[
+					{
+						key: 'directions',
+						label: $t('recipeForm.directions'),
+						value: recipe.directions,
+						multiline: true,
+						rows: 14,
+						markdown: true,
+						placeholder: $t('recipeForm.directionsPlaceholder')
+					}
+				]}
+				onSave={saveFields}>
+				<RecipeViewDirections {directionLines} {sanitizedDirections} {loadingIngredients} />
+			</InlineEdit>
+			<InlineEdit
+				{editing}
+				empty={!recipe.notes?.trim()}
+				addLabel={$t('recipe.addField', { field: $t('recipeForm.notes') })}
+				fields={[
+					{
+						key: 'notes',
+						label: $t('recipeForm.notes'),
+						value: recipe.notes,
+						multiline: true,
+						rows: 5,
+						markdown: true,
+						placeholder: $t('recipeForm.notesPlaceholder')
+					}
+				]}
+				onSave={saveFields}>
+				<RecipeViewNotes
+					{notesLines}
+					{sanitizedNotes}
+					logs={viewOnly ? [] : logs}
+					open={showNotesDescription || editing} />
+			</InlineEdit>
 		</div>
 	</div>
 
 	{#if viewUser?.displayNutrition ?? true}
 		<div class="md:hidden">
-			<RecipeViewNutrition
-				nutritionalInfo={recipe.nutritional_info}
-				{scale}
-				language={viewUser.language}
-				recipeUid={recipe.uid}
-				showCleanupAction={!viewOnly && aiEnabled}
-				cleanupInProgress={cleaningNutrition}
-				onCleanup={viewOnly ? null : handleCleanNutritionInView} />
+			{@render nutrition()}
 		</div>
 	{/if}
 {/if}

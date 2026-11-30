@@ -208,7 +208,8 @@ test('fresh install admin seed, login, and page smoke tests', async ({ page }, t
 			timeout: 15000
 		})
 
-		// Click the edit recipe link (not the edit images link)
+		// Turn on edit mode, then open the full editor from its bar
+		await page.getByTestId('edit-button').click()
 		const editLink = page.locator('a[href*="/edit"]').first()
 		await expect(editLink).toBeVisible({ timeout: 5000 })
 		await editLink.click()
