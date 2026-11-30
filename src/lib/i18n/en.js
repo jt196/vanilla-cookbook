@@ -889,7 +889,6 @@ export default {
 		systemImperial: 'Imperial',
 		toggleOriginal: 'Original',
 		toggleExtra: 'Extra',
-		toggleMatch: 'Match',
 		checkMatches: 'Check matches',
 		checkMatchesCount: 'Check matches ({count})',
 		matchFlag: 'Check the weight/volume match: {name}',

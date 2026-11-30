@@ -245,7 +245,7 @@ Weight and volumes of liquid are easy enough to convert from one system to anoth
 
 - 1 cup vegetable oil => **216** *grams* vegetable oil | *Vegetable oil (216 g/cup)*
 
-That last bit isn't the extra, but the **Cup Match** - unchecked by default, I've included it so folks can feel reassured that they're not adding an incorrect match to their baking recipe.
+That last bit isn't the extra, but the **Cup Match**. It's off by default; turn it on in your recipe settings to see every match inline, or use **Check matches** (below) to review them whenever you want reassurance you're not adding an incorrect match to your baking recipe.
 
 "How do you perform this feat of conjuring"? I hear you ask!
 

@@ -31,7 +31,9 @@
 	} = $props()
 
 	let displayExtra = $state(untrack(() => user.ingExtra))
-	let displayDryMatch = $state(untrack(() => user.ingMatch))
+	// Inline "| Flour (120 g/cup)" after each line: a user setting; the Check matches
+	// dialog shows the same thing on demand
+	const displayDryMatch = $derived(!!user.ingMatch)
 	let displayOriginal = $state(untrack(() => user.ingOriginal))
 
 	let hasDefaultDensity = $derived(sanitizedIngredients.some((i) => i.usedDefaultDensity === true))
@@ -295,15 +297,6 @@
 					{$t('recipeView.toggleExtra')}
 				</Button>
 			{/if}
-			<Button
-				style={displayDryMatch ? 'standard' : 'soft'}
-				color="primary"
-				size="sm"
-				class="flex-1"
-				disabled={displayOriginal || !isVolumetricConversion}
-				onclick={() => (displayDryMatch = !displayDryMatch)}>
-				{$t('recipeView.toggleMatch')}
-			</Button>
 		</div>
 	{/if}
 </div>

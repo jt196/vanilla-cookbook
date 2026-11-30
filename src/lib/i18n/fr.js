@@ -782,7 +782,6 @@ export default {
     "systemImperial": "Impérial",
     "toggleOriginal": "Original",
     "toggleExtra": "Extra",
-    "toggleMatch": "Correspondance",
     "toggleAlternatives": "Afficher les alternatives",
     "altUnit": "unité",
     "altIngredient": "ingr."
