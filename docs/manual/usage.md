@@ -39,13 +39,25 @@ Displays info about your recipes.
 From left to right:
 
 - **Share** share recipe link
-- **Edit Recipe**
+- **Edit in place** (pencil) - turns edit mode on and off, see [Editing in Place](#editing-in-place)
 - **Manage Images**
 - **Make Recipe Public**
 - **Favourite Recipe**
 - **Mark Recipe as Cooked today**
 - **Show Cooked List** (button only visible if cooked.length > 1)
 - **Delete Recipe**
+
+### Editing in Place
+
+![Recipe edit mode](../images/recipe-edit-mode.png)
+
+Hit the pencil to switch the recipe page into edit mode. Each section gets a dashed outline, and tapping one opens its text right there: name, source, servings, times, ingredients, directions, equipment, description, notes and nutrition. Empty sections show an "Add …" placeholder so you can fill them in without leaving the page.
+
+![Editing ingredients in place](../images/recipe-edit-ingredients.png)
+
+Tapping away (or the tick) saves that section, and **Esc** (or the cross) cancels. Only the section you edited is saved. Ingredients open as their original text, so this is also the quickest way to see an ingredient line exactly as it was written.
+
+Edit mode is off until you turn it on, so tapping ingredients while you cook still just ticks them off. Press **Done** or the pencil again to leave edit mode. For everything else (categories, images, AI helpers such as Clean Ingredients), use **Full editor** in the edit bar.
 
 ### Recipe About
 
@@ -106,9 +118,13 @@ US Vol = US volumetric, e.g. cups etc.
 
 Ingredient display has been optimised for easy skimming. We remove some extra stuff, but sometimes you need to check it.
 
-- **Original** - Display original ingredient string. I have this turned off by default, but sometimes it's useful to switch it when converting between Vol <-> Weight
 - **Extra** - displays instructions etc - items that go after a comma or are in brackets, e.g. "1 potato, King Edward". I'm often not interested in these extras, but it's handy to just double check what's there.
-- **Match** - display the ingredient match when converting between Vol <-> Weight. We match up with a database of ingredients. Sometimes this fails, it's usually worth checking before you start baking a cake...
+
+To see an ingredient line as it was written, open the ingredients in [edit mode](#editing-in-place), or turn on **Display Original** in your recipe settings.
+
+#### Check Matches
+
+When converting between Vol <-> Weight, each ingredient is matched with a database of ingredient densities. Sometimes this fails, so it's worth checking before you start baking a cake. Matches that aren't certain get a warning icon, and **Check matches** under the ingredients lets you review and fix them. See [checking and fixing matches](ingredients.md#checking-and-fixing-matches).
 
 Unit symbols (for example `tsp` instead of `teaspoon`) are now controlled from the recipe display options in Settings.
 
@@ -423,8 +439,10 @@ Account and privacy settings:
 Configure how ingredients are displayed. See also [ingredients docs](./ingredients.md)
 
 - **Teaspoons instead of grams** - use these instead of weight for smaller measures
-- **Display Cup Match** - set as default
-- **Display Original** - set as default
+- **Show Unit Switch** - show the Metric / US Vol / Imperial buttons on recipes
+- **Show Display Toggles** - show the **Extra** button on recipes
+- **Display Cup Match** - show each ingredient's density match (and its confidence) inline when converting to and from US Cups
+- **Display Original** - show ingredient lines as written instead of parsed
 - **Display Extra** - set as default
 - **Selected System** - Choose your preferred measurement system
 - **Selected Language** - Choose your language for the app UI, ingredient parsing defaults, and recipe translation target
