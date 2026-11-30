@@ -20,17 +20,28 @@ describe('isPrivateAddress', () => {
 		'fd00::1',
 		'fe80::1',
 		'::ffff:127.0.0.1',
-		'::ffff:10.0.0.1'
+		'::ffff:10.0.0.1',
+		'::ffff:7f00:1',
+		'::ffff:a9fe:a9fe',
+		'0:0:0:0:0:ffff:7f00:1',
+		'64:ff9b::127.0.0.1',
+		'64:ff9b::7f00:1'
 	])('blocks %s', (ip) => {
 		expect(isPrivateAddress(ip)).toBe(true)
 	})
 
-	it.each(['93.184.216.34', '8.8.8.8', '172.15.255.255', '172.32.0.1', '2606:4700::1111'])(
-		'allows %s',
-		(ip) => {
-			expect(isPrivateAddress(ip)).toBe(false)
-		}
-	)
+	it.each([
+		'93.184.216.34',
+		'8.8.8.8',
+		'172.15.255.255',
+		'172.32.0.1',
+		'2606:4700::1111',
+		'::ffff:8.8.8.8',
+		'::ffff:808:808',
+		'64:ff9b::8.8.8.8'
+	])('allows %s', (ip) => {
+		expect(isPrivateAddress(ip)).toBe(false)
+	})
 })
 
 describe('assertPublicUrl', () => {
@@ -46,6 +57,11 @@ describe('assertPublicUrl', () => {
 	it('rejects IP literals in private ranges without a DNS lookup', async () => {
 		await expect(assertPublicUrl('http://127.0.0.1:3000/')).rejects.toThrow(/not a public/)
 		await expect(assertPublicUrl('http://[::1]/')).rejects.toThrow(/not a public/)
+		// WHATWG URL rewrites [::ffff:127.0.0.1] to [::ffff:7f00:1]
+		await expect(assertPublicUrl('http://[::ffff:127.0.0.1]/secret')).rejects.toThrow(
+			/not a public/
+		)
+		await expect(assertPublicUrl('http://[64:ff9b::7f00:1]/')).rejects.toThrow(/not a public/)
 		expect(lookup).not.toHaveBeenCalled()
 	})
 
