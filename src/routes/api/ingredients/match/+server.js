@@ -2,6 +2,7 @@ import { prisma } from '$lib/server/prisma'
 import { requireAuth, jsonSuccess, jsonError } from '$lib/server/authHelpers'
 import { searchIngredients } from '$lib/utils/converterBackend.js'
 import { normalizeMatchText } from '$lib/utils/converter.js'
+import { clearSavedMatchCache } from '$lib/server/ingredientMatches.js'
 
 /**
  * Search the ingredient density table for the match picker: `?q=brown sugar&limit=8`.
@@ -64,6 +65,7 @@ export async function PUT({ request, locals }) {
 			})
 		})
 	)
+	clearSavedMatchCache()
 	return jsonSuccess({ saved: pairs.length })
 }
 
@@ -87,5 +89,6 @@ export async function DELETE({ request, locals }) {
 	const { count } = await prisma.ingredientMatch.deleteMany({
 		where: { userId: user.userId, text }
 	})
+	clearSavedMatchCache()
 	return jsonSuccess({ deleted: count })
 }

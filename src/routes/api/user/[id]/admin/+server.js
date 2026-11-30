@@ -4,6 +4,7 @@ import { validatePassword } from '$lib/utils/security.js'
 import { requireAdmin, jsonSuccess, jsonError } from '$lib/server/authHelpers'
 import { env } from '$env/dynamic/private'
 import { isValidThemePreference } from '$lib/utils/theme'
+import { clearSavedMatchCache } from '$lib/server/ingredientMatches.js'
 
 // Fields an admin may change; anything else in the body is ignored.
 const BOOLEAN_FIELDS = [
@@ -159,6 +160,8 @@ export async function DELETE({ params, locals }) {
 
 	try {
 		await auth.deleteUser(id)
+		// Their saved matches went with them
+		clearSavedMatchCache()
 		return jsonSuccess({ message: 'User successfully deleted!', code: 'admin.users.msg.deleted' })
 	} catch (e) {
 		console.error('Error deleting user:', e)
