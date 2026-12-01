@@ -1,5 +1,4 @@
 <script>
-	import { untrack } from 'svelte'
 	import Scale from '$lib/components/ui/Scale.svelte'
 	import RecipeViewIng from '$lib/components/recipe/RecipeViewIng.svelte'
 	import IngredientMatchDialog from '$lib/components/recipe/IngredientMatchDialog.svelte'
@@ -30,7 +29,10 @@
 		baseServings = 1
 	} = $props()
 
-	let displayExtra = $state(untrack(() => user.ingExtra))
+	// Extra text ("chopped" in "1 clove garlic, chopped"): shown by default per the user
+	// setting, and each line with any has a small toggle to show or hide it
+	const displayExtra = $derived(!!user.ingExtra)
+	const showExtraToggle = $derived(user.showDisplayToggles !== false)
 	// Inline "| Flour (120 g/cup)" after each line: a user setting; the Check matches
 	// dialog shows the same thing on demand
 	const displayDryMatch = $derived(!!user.ingMatch)
@@ -183,6 +185,7 @@
 				{recipeUid}
 				{scale}
 				{displayExtra}
+				{showExtraToggle}
 				displaySymbol={user.ingSymbol}
 				{displayDryMatch}
 				{displayOriginal}
@@ -276,22 +279,6 @@
 					{$t('recipeView.systemImperial')}
 				</Button>
 			</div>
-		</div>
-	{/if}
-
-	{#if user.showDisplayToggles !== false}
-		<div class="flex flex-wrap gap-1" data-testid="display-toggles">
-			{#if sanitizedIngredients.some((item) => item.additional)}
-				<Button
-					style={displayExtra ? 'standard' : 'soft'}
-					color="primary"
-					size="sm"
-					class="flex-1"
-					disabled={displayOriginal}
-					onclick={() => (displayExtra = !displayExtra)}>
-					{$t('recipeView.toggleExtra')}
-				</Button>
-			{/if}
 		</div>
 	{/if}
 </div>
