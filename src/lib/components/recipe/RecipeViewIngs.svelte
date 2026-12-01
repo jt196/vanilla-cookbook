@@ -37,7 +37,7 @@
 	// The raw ingredient text is a setting; edit mode shows it for changing
 	const displayOriginal = $derived(!!user.ingOriginal)
 
-	let hasDefaultDensity = $derived(sanitizedIngredients.some((i) => i.usedDefaultDensity === true))
+	const hasUnknownDensity = $derived(sanitizedIngredients.some((i) => i.densityUnknown === true))
 
 	const originalSystem = $derived(measurementSystem?.system || null)
 	const isVolumetricConversion = $derived(
@@ -205,8 +205,10 @@
 		</Button>
 	{/if}
 
-	{#if hasDefaultDensity}
-		<p class="text-sm italic text-base-content/60 my-2">{$t('recipeView.defaultDensity')}</p>
+	{#if hasUnknownDensity}
+		<p class="text-sm italic text-base-content/60 my-2">
+			{canFixMatches ? $t('recipeView.densityUnknownFix') : $t('recipeView.densityUnknown')}
+		</p>
 	{/if}
 
 	{#if hasApprox || hasOptional || hasToServe || hasToTaste}

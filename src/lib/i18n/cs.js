@@ -782,7 +782,6 @@ export default {
     "equipment": "Vybavení",
     "notes": "Poznámky",
     "loading": "Načítání...",
-    "defaultDensity": "* Převedeno s použitím výchozí hustoty vody",
     "systemMetric": "Metrický",
     "systemUsVol": "US objem",
     "systemImperial": "Imperiální",

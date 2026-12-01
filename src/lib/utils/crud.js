@@ -244,8 +244,9 @@ export const searchIngredientDensities = (query) =>
 	)
 
 /**
- * Saves confirmed density matches (recipe ingredient text to ingredient table name).
- * @param {Array<{ text: string, ingredientName: string }>} matches
+ * Saves confirmed density matches: recipe ingredient text to an ingredient table name, or
+ * to a custom `gramsPerCup` when `ingredientName` is left out.
+ * @param {Array<{ text: string, ingredientName?: string, gramsPerCup?: number }>} matches
  * @returns {Promise<{ success: boolean, data?: any, error?: string, code?: string | null }>}
  */
 export const saveIngredientMatches = (matches) =>

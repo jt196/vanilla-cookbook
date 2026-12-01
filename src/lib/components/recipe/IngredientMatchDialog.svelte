@@ -4,6 +4,7 @@
 	import Button from '$lib/components/ui/Button.svelte'
 	import Badge from '$lib/components/ui/Badge.svelte'
 	import FeedbackMessage from '$lib/components/ui/FeedbackMessage.svelte'
+	import DensityPicker from '$lib/components/recipe/DensityPicker.svelte'
 	import {
 		deleteIngredientMatch,
 		saveIngredientMatches,
@@ -12,7 +13,7 @@
 	import { t } from '$lib/stores/locale.js'
 
 	/**
-	 * @typedef {{ name: string, gramsPerCup: number }} Density
+	 * @typedef {{ name: string, gramsPerCup: number, custom?: boolean }} Density
 	 * @typedef {{
 	 *   text: string,
 	 *   current: Density | null,
@@ -21,6 +22,8 @@
 	 *   choice: Density | null,
 	 *   include: boolean,
 	 *   searching: boolean,
+	 *   settingDensity: boolean,
+	 *   searched: boolean,
 	 *   query: string,
 	 *   results: Density[]
 	 * }} MatchRow
@@ -58,7 +61,11 @@
 			const current =
 				ing.matchConfidence === 'none' || !ing.dryIngredient
 					? null
-					: { name: ing.dryIngredient.name, gramsPerCup: ing.dryIngredient.gramsPerCup }
+					: {
+							name: ing.dryIngredient.name,
+							gramsPerCup: ing.dryIngredient.gramsPerCup,
+							custom: !!ing.dryIngredient.custom
+						}
 			byText[ing.matchText] = {
 				text: ing.matchText,
 				current,
@@ -67,6 +74,9 @@
 				choice: current,
 				include: !!current && ing.matchConfidence !== 'confirmed',
 				searching: !current || !!focus,
+				// Nothing known: go straight to setting a density, alongside the search
+				settingDensity: !current || !!current.custom,
+				searched: false,
 				query: ing.matchText,
 				results: []
 			}
@@ -94,6 +104,26 @@
 	async function runSearch(row) {
 		const response = await searchIngredientDensities(row.query)
 		row.results = response.success ? (response.data?.results ?? []) : []
+		row.searched = true
+	}
+
+	/**
+	 * Whether two densities are the same choice.
+	 *
+	 * @param {Density | null} a
+	 * @param {Density | null} b
+	 * @returns {boolean}
+	 */
+	const sameChoice = (a, b) =>
+		a?.name === b?.name && !!a?.custom === !!b?.custom && a?.gramsPerCup === b?.gramsPerCup
+
+	/**
+	 * @param {MatchRow} row
+	 * @param {number} gramsPerCup
+	 */
+	function setCustom(row, gramsPerCup) {
+		row.choice = { name: row.text, gramsPerCup, custom: true }
+		row.include = true
 	}
 
 	/** @param {MatchRow} row */
@@ -135,7 +165,11 @@
 		if (!toSave.length) return
 		saving = true
 		const response = await saveIngredientMatches(
-			toSave.map((row) => ({ text: row.text, ingredientName: row.choice?.name ?? '' }))
+			toSave.map((row) =>
+				row.choice?.custom
+					? { text: row.text, gramsPerCup: row.choice.gramsPerCup }
+					: { text: row.text, ingredientName: row.choice?.name ?? '' }
+			)
 		)
 		saving = false
 		if (response.success) {
@@ -168,13 +202,16 @@
 							<div class="font-semibold break-words">{row.text}</div>
 							<div class="text-sm flex flex-wrap items-center gap-1">
 								<span aria-hidden="true">→</span>
-								{#if row.choice}
+								{#if row.choice?.custom}
+									<span>{$t('ingredientMatch.customDensity')}</span>
+									<span class="opacity-60">({row.choice.gramsPerCup} g/cup)</span>
+								{:else if row.choice}
 									<span class="break-words">{row.choice.name}</span>
 									<span class="opacity-60">({row.choice.gramsPerCup} g/cup)</span>
 								{:else}
 									<span class="italic opacity-70">{$t('ingredientMatch.noMatch')}</span>
 								{/if}
-								{#if row.choice?.name === row.current?.name}
+								{#if sameChoice(row.choice, row.current)}
 									<Badge size="sm" style="soft" color={confidenceColor[row.confidence]}>
 										{$t(
 											row.confidence === 'confirmed' && !row.mine
@@ -193,6 +230,15 @@
 							{#if !row.searching}
 								<Button size="xs" style="ghost" color="primary" onclick={() => startSearch(row)}>
 									{$t('ingredientMatch.change')}
+								</Button>
+							{/if}
+							{#if !row.settingDensity}
+								<Button
+									size="xs"
+									style="ghost"
+									color="primary"
+									onclick={() => (row.settingDensity = true)}>
+									{$t('ingredientMatch.setDensity')}
 								</Button>
 							{/if}
 							{#if row.confidence === 'confirmed' && row.mine}
@@ -217,11 +263,16 @@
 								bind:value={row.query}
 								oninput={() => onQueryInput(row)} />
 							<ul class="menu menu-sm p-0 mt-1">
+								{#if row.searched && row.results.length === 0}
+									<li class="menu-disabled">
+										<span>{$t('ingredientMatch.nothingFound')}</span>
+									</li>
+								{/if}
 								{#each row.results as result (result.name)}
 									<li>
 										<button
 											type="button"
-											class:menu-active={row.choice?.name === result.name}
+											class:menu-active={!row.choice?.custom && row.choice?.name === result.name}
 											onclick={() => choose(row, result)}>
 											<span class="flex-1 text-left">{result.name}</span>
 											<span class="opacity-60">{result.gramsPerCup} g/cup</span>
@@ -229,6 +280,15 @@
 									</li>
 								{/each}
 							</ul>
+						</div>
+					{/if}
+					{#if row.settingDensity}
+						<div class="mt-2 ml-7 border-t border-base-300 pt-2">
+							<p class="text-sm font-medium mb-2">{$t('ingredientMatch.density.title')}</p>
+							<DensityPicker
+								label={row.text}
+								value={row.choice?.gramsPerCup ?? null}
+								onChange={(gramsPerCup) => setCustom(row, gramsPerCup)} />
 						</div>
 					{/if}
 				</li>

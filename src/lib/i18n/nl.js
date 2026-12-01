@@ -782,7 +782,6 @@ export default {
     "equipment": "Benodigdheden",
     "notes": "Notities",
     "loading": "Laden...",
-    "defaultDensity": "* Geconverteerd met standaard waterdichtheid",
     "systemMetric": "Metrisch",
     "systemUsVol": "VS Vol",
     "systemImperial": "Imperiaal",
