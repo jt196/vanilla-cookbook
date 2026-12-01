@@ -29,6 +29,11 @@
 	} = $props()
 
 	// Density matches worth a second look: anything but a saved or exact name match
+	const matchFlagText = $derived(
+		ingredient.densityUnknown
+			? $t('recipeView.densityUnknownFlag')
+			: $t('recipeView.matchFlag', { name: ingredient.dryIngredient?.name ?? '—' })
+	)
 	const needsMatchCheck = $derived(
 		['likely', 'guess', 'none'].includes(ingredient.matchConfidence) && !!ingredient.matchText
 	)
@@ -184,7 +189,9 @@
 							{/if}
 							{#if displayDryMatch && ingredient.dryIngredient}
 								<i>
-									| {ingredient.dryIngredient.name} ({ingredient.dryIngredient.gramsPerCup} g/cup)</i>
+									| {ingredient.dryIngredient.custom
+										? $t('ingredientMatch.customDensity')
+										: ingredient.dryIngredient.name} ({ingredient.dryIngredient.gramsPerCup} g/cup)</i>
 								{#if ingredient.matchConfidence}
 									<small class="muted">
 										· {$t(`ingredientMatch.confidence.${ingredient.matchConfidence}`)}</small>
@@ -194,12 +201,8 @@
 								<button
 									type="button"
 									class={`match-flag tooltip ${ingredient.matchConfidence === 'likely' ? 'text-warning' : 'text-error'}`}
-									data-tip={$t('recipeView.matchFlag', {
-										name: ingredient.dryIngredient?.name ?? '—'
-									})}
-									aria-label={$t('recipeView.matchFlag', {
-										name: ingredient.dryIngredient?.name ?? '—'
-									})}
+									data-tip={matchFlagText}
+									aria-label={matchFlagText}
 									onclick={(event) => {
 										event.stopPropagation()
 										onCheckMatch(ingredient.matchText)
@@ -207,7 +210,7 @@
 									<Warning width="14px" height="14px" />
 								</button>
 							{/if}
-							{#if ingredient.usedDefaultDensity === true}
+							{#if ingredient.densityUnknown}
 								*
 							{/if}
 							{#if ingredient.instructions && ingredient.instructions.length}

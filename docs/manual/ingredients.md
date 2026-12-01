@@ -263,12 +263,10 @@ Note, teaspoons/tablespoons is system agnostic, as many folks use them for small
 
 Once we have a **Measurement System**, we can work out what conversion to do. Select the system you want to use in the dropdown (or select a default in the user options), and watch Vanilla perform its magic.
 
-What we have is a big list of ingredients, and their approximate volumetric weight in grams, we can use this to run the conversion. It'll help if the ingredient is as simple as possible to run this. If it fails, it'll use the default weight, which is the cup weight of water, or 237g, you'll see an asterisk.
+What we have is a big list of ingredients, and their approximate volumetric weight in grams, we can use this to run the conversion. It'll help if the ingredient is as simple as possible to run this. If nothing matches, Vanilla doesn't guess: the amount stays as written, with an asterisk, until you match it or set a density yourself (see below).
 
-- 1 cup Madagascan weeping bee honey => **237** *grams* Madagascan weeping bee honey \*
+- 1 cup Madagascan weeping bee honey => **1** *cup* Madagascan weeping bee honey \*
 - 1 cup honey => **336** *grams* honey | *Honey (336 g/cup)*
-
-- Converted using default water density
 
 ### Per-item quantities and multipliers
 
@@ -280,13 +278,24 @@ As you can see the longer honey ingredient failed. If you want it to work better
 
 ### Checking and fixing matches
 
-When you're logged in and converting between cups and weights, any ingredient whose match isn't a sure thing gets a small warning icon next to it: amber when the match is **Likely** (e.g. "flour" matched "Flour (self-raising)"), red when it's a **Guess** or there's **No match** (water density). An ingredient whose name is exactly a database name gets no icon.
+When you're logged in and converting between cups and weights, any ingredient whose match isn't a sure thing gets a small warning icon next to it: amber when the match is **Likely** (e.g. "flour" matched "Flour (self-raising)"), red when it's a **Guess** or there's **No match** (the amount is left as written). An ingredient whose name is exactly a database name gets no icon.
 
 ![Match warning icons](../images/ingredients-match-flags.png)
 
 Tap the icon to fix that one ingredient, or use **Check matches** under the ingredient list to see every match in the recipe at once. Each row shows the match and how confident it is. Hit **Change** to search the ingredient database and pick the right one, untick anything you don't want to save, then **Save matches**.
 
 ![Check matches dialog](../images/ingredients-match-dialog.png)
+
+### Setting a density yourself
+
+If the ingredient isn't in the database at all (katsuobushi, say), hit **Set density** (it opens by itself when there's no match) and tell Vanilla how heavy a cup of it is, in whichever way suits you:
+
+- Drag the **slider** from lightest to heaviest. It tells you which familiar ingredients yours sits between, e.g. "Between Popcorn and Fresh herbs".
+- Tap a familiar ingredient it's about as heavy as: popcorn, fresh herbs, corn flakes, panko, oats, flour, sugar, oil, water, peanut butter, salt or honey.
+- Type the **g/cup** figure if you know it.
+- Weigh some: fill a teaspoon, tablespoon, cup or 100 ml level, put it on the scale, enter the grams and hit **Use**. A level tablespoon of katsuobushi at 1 g works out at 16 g/cup.
+
+Custom densities are saved and shared just like matches, and show as **Custom density** in the dialog.
 
 Saved matches apply to every recipe with that ingredient name, not just this one, and they don't change the recipe text. Matches are shared: anything one person saves helps everyone on the site (if two people disagree, the most recent save wins), but the recipe owner's saved matches come before the shared ones, and your own come first of all. "yellow onions" saved as "Onions (minced)" stays matched in every recipe that uses yellow onions. Saved matches show as **Saved**; use **Forget** to send an ingredient back to automatic matching.
 

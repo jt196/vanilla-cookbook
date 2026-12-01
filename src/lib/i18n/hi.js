@@ -782,7 +782,6 @@ export default {
     "equipment": "उपकरण",
     "notes": "टिप्पणियाँ",
     "loading": "लोड हो रहा है...",
-    "defaultDensity": "* डिफ़ॉल्ट पानी के घनत्व का उपयोग करके परिवर्तित किया गया",
     "systemMetric": "मीट्रिक",
     "systemUsVol": "यूएस वॉल्यूम",
     "systemImperial": "इंपीरियल",

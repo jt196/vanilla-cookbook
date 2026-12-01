@@ -2,6 +2,7 @@ import { prisma } from '$lib/server/prisma'
 import { requireAuth, jsonSuccess, jsonError } from '$lib/server/authHelpers'
 import { searchIngredients } from '$lib/utils/converterBackend.js'
 import { normalizeMatchText } from '$lib/utils/converter.js'
+import { isValidCustomDensity } from '$lib/utils/density.js'
 import { clearSavedMatchCache } from '$lib/server/ingredientMatches.js'
 
 /**
@@ -19,8 +20,9 @@ export async function GET({ url, locals }) {
 
 /**
  * Save the current user's confirmed density matches. Body: `{ matches: [{ text,
- * ingredientName }] }`, where `text` is the recipe's ingredient name and
- * `ingredientName` a row of the ingredient table. Re-saving a text replaces its match.
+ * ingredientName }] }` to match `text` (the recipe's ingredient name) to a row of the
+ * ingredient table, or `{ text, gramsPerCup }` for a density the user set themselves.
+ * Re-saving a text replaces its match.
  *
  * @param {import('./$types').RequestEvent} event
  * @returns {Promise<Response>} `{ saved: number }`
@@ -34,30 +36,46 @@ export async function PUT({ request, locals }) {
 		return jsonError(400, { error: 'Invalid request body' })
 	}
 	const pairs = (Array.isArray(body?.matches) ? body.matches : [])
-		.map((/** @type {any} */ match) => ({
-			text: normalizeMatchText(match?.text),
-			ingredientName: typeof match?.ingredientName === 'string' ? match.ingredientName : ''
-		}))
-		.filter((match) => match.text && match.ingredientName)
+		.map((/** @type {any} */ match) => {
+			const ingredientName = typeof match?.ingredientName === 'string' ? match.ingredientName : ''
+			return {
+				text: normalizeMatchText(match?.text),
+				ingredientName,
+				custom: !ingredientName,
+				gramsPerCup: match?.gramsPerCup
+			}
+		})
+		.filter((match) => match.text)
 	if (!pairs.length) return jsonError(400, { error: 'No matches to save' })
 
-	// Densities come from the table, never the client
-	const ingredients = await prisma.ingredient.findMany({
-		where: { name: { in: [...new Set(pairs.map((pair) => pair.ingredientName))] } },
-		select: { name: true, gramsPerCup: true }
-	})
+	const badCustom = pairs.find((pair) => pair.custom && !isValidCustomDensity(pair.gramsPerCup))
+	if (badCustom) {
+		return jsonError(400, { error: `Invalid density for ${badCustom.text}` })
+	}
+
+	// Table matches take their density from the table, never the client
+	const names = [...new Set(pairs.filter((p) => !p.custom).map((p) => p.ingredientName))]
+	const ingredients = names.length
+		? await prisma.ingredient.findMany({
+				where: { name: { in: names } },
+				select: { name: true, gramsPerCup: true }
+			})
+		: []
 	const densities = new Map(ingredients.map((row) => [row.name, row.gramsPerCup]))
-	const unknown = pairs.filter((pair) => !densities.has(pair.ingredientName))
+	const unknown = pairs.filter((pair) => !pair.custom && !densities.has(pair.ingredientName))
 	if (unknown.length) {
 		return jsonError(400, { error: `Unknown ingredient: ${unknown[0].ingredientName}` })
 	}
 
 	await prisma.$transaction(
-		pairs.map(({ text, ingredientName }) => {
-			const data = {
-				ingredientName,
-				gramsPerCup: /** @type {number} */ (densities.get(ingredientName))
-			}
+		pairs.map(({ text, ingredientName, custom, gramsPerCup }) => {
+			const data = custom
+				? { ingredientName: text, gramsPerCup: Number(gramsPerCup), isCustom: true }
+				: {
+						ingredientName,
+						gramsPerCup: /** @type {number} */ (densities.get(ingredientName)),
+						isCustom: false
+					}
 			return prisma.ingredientMatch.upsert({
 				where: { userId_text: { userId: user.userId, text } },
 				update: data,
