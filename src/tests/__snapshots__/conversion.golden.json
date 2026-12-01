@@ -390,46 +390,38 @@
   "toSystem": "americanVolumetric",
   "converted": [
    {
-    "quantity": 1.27,
-    "unit": "cup",
-    "unitPlural": "cups",
-    "symbol": "c",
+    "quantity": 300,
+    "unit": "gram",
+    "unitPlural": "grams",
+    "symbol": "g",
     "ingredient": "bloem",
-    "minQty": 1.27,
-    "maxQty": 1.27,
+    "minQty": 300,
+    "maxQty": 300,
     "additional": null,
     "originalString": "300 g bloem",
     "unitSystem": "metric",
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "bloem"
+    "matchText": "bloem",
+    "densityUnknown": true
    },
    {
-    "quantity": 0.85,
-    "unit": "cup",
-    "unitPlural": "cups",
-    "symbol": "c",
+    "quantity": 200,
+    "unit": "gram",
+    "unitPlural": "grams",
+    "symbol": "g",
     "ingredient": "suiker",
-    "minQty": 0.85,
-    "maxQty": 0.85,
+    "minQty": 200,
+    "maxQty": 200,
     "additional": null,
     "originalString": "200 g suiker",
     "unitSystem": "metric",
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "suiker"
+    "matchText": "suiker",
+    "densityUnknown": true
    },
    {
     "quantity": 0.5,
@@ -491,25 +483,21 @@
     "unitSystem": null
    },
    {
-    "quantity": 0.25,
-    "unit": "cup",
-    "unitPlural": "cups",
-    "symbol": "c",
+    "quantity": 60,
+    "unit": "gram",
+    "unitPlural": "grams",
+    "symbol": "g",
     "ingredient": "rozijnen",
-    "minQty": 0.25,
-    "maxQty": 0.25,
+    "minQty": 60,
+    "maxQty": 60,
     "additional": null,
     "originalString": "60 g rozijnen",
     "unitSystem": "metric",
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "rozijnen"
+    "matchText": "rozijnen",
+    "densityUnknown": true
    },
    {
     "quantity": 8,
@@ -548,25 +536,21 @@
     "unitSystem": null
    },
    {
-    "quantity": 0.42,
-    "unit": "cup",
-    "unitPlural": "cups",
-    "symbol": "c",
+    "quantity": 100,
+    "unit": "gram",
+    "unitPlural": "grams",
+    "symbol": "g",
     "ingredient": "paneermeel",
-    "minQty": 0.42,
-    "maxQty": 0.42,
+    "minQty": 100,
+    "maxQty": 100,
     "additional": null,
     "originalString": "100 g paneermeel",
     "unitSystem": "metric",
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "paneermeel"
+    "matchText": "paneermeel",
+    "densityUnknown": true
    },
    {
     "quantity": 2,
@@ -1102,25 +1086,21 @@
     "matchText": "kosher salt"
    },
    {
-    "quantity": 4.9,
-    "unit": "gram",
-    "unitPlural": "grams",
-    "symbol": "g",
+    "quantity": 1,
+    "unit": "teaspoon",
+    "unitPlural": "teaspoons",
+    "symbol": "tsp",
     "ingredient": "oregano",
-    "minQty": 4.9,
-    "maxQty": 4.9,
+    "minQty": 1,
+    "maxQty": 1,
     "additional": null,
     "originalString": "1 teaspoon oregano",
     "unitSystem": null,
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "oregano"
+    "matchText": "oregano",
+    "densityUnknown": true
    },
    {
     "quantity": 3.5,
@@ -1451,10 +1431,10 @@
     "usedDefaultDensity": false
    },
    {
-    "quantity": 0.2,
-    "unit": "ounce",
-    "unitPlural": "ounces",
-    "symbol": "oz",
+    "quantity": 1,
+    "unit": "teaspoon",
+    "unitPlural": "teaspoons",
+    "symbol": "tsp",
     "ingredient": "oregano",
     "minQty": 1,
     "maxQty": 1,
@@ -1465,7 +1445,7 @@
     "matchScore": 1,
     "matchConfidence": "none",
     "matchText": "oregano",
-    "usedDefaultDensity": true
+    "densityUnknown": true
    },
    {
     "quantity": 0.1,
@@ -1687,25 +1667,21 @@
     ]
    },
    {
-    "quantity": 2.5,
-    "unit": "gram",
-    "unitPlural": "grams",
-    "symbol": "g",
+    "quantity": 0.5,
+    "unit": "teaspoon",
+    "unitPlural": "teaspoons",
+    "symbol": "tsp",
     "ingredient": "paprika",
-    "minQty": 2.5,
-    "maxQty": 2.5,
+    "minQty": 0.5,
+    "maxQty": 0.5,
     "additional": null,
     "originalString": "1/2 teaspoon paprika",
     "unitSystem": null,
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "paprika"
+    "matchText": "paprika",
+    "densityUnknown": true
    },
    {
     "quantity": 1.1,
@@ -1958,10 +1934,10 @@
     ]
    },
    {
-    "quantity": 0.1,
-    "unit": "ounce",
-    "unitPlural": "ounces",
-    "symbol": "oz",
+    "quantity": 0.5,
+    "unit": "teaspoon",
+    "unitPlural": "teaspoons",
+    "symbol": "tsp",
     "ingredient": "paprika",
     "minQty": 0.5,
     "maxQty": 0.5,
@@ -1972,7 +1948,7 @@
     "matchScore": 1,
     "matchConfidence": "none",
     "matchText": "paprika",
-    "usedDefaultDensity": true
+    "densityUnknown": true
    },
    {
     "quantity": 0,
@@ -2163,25 +2139,21 @@
     "unitSystem": null
    },
    {
-    "quantity": 473.2,
-    "unit": "gram",
-    "unitPlural": "grams",
-    "symbol": "g",
+    "quantity": 2,
+    "unit": "cup",
+    "unitPlural": "cups",
+    "symbol": "c",
     "ingredient": "à c de levure",
-    "minQty": 473.2,
-    "maxQty": 473.2,
+    "minQty": 2,
+    "maxQty": 2,
     "additional": null,
     "originalString": "2 c. à c. de levure",
     "unitSystem": "americanVolumetric",
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "à c de levure"
+    "matchText": "à c de levure",
+    "densityUnknown": true
    }
   ]
  },
@@ -2287,25 +2259,21 @@
     "unitSystem": null
    },
    {
-    "quantity": 1,
-    "unit": "pound",
-    "unitPlural": "pounds",
-    "symbol": "lb",
+    "quantity": 2,
+    "unit": "cup",
+    "unitPlural": "cups",
+    "symbol": "c",
     "ingredient": "à c de levure",
-    "minQty": 1,
-    "maxQty": 1,
+    "minQty": 2,
+    "maxQty": 2,
     "additional": null,
     "originalString": "2 c. à c. de levure",
     "unitSystem": "americanVolumetric",
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "à c de levure"
+    "matchText": "à c de levure",
+    "densityUnknown": true
    }
   ]
  },
@@ -3655,28 +3623,24 @@
     ]
    },
    {
-    "quantity": 2.5,
-    "unit": "gram",
-    "unitPlural": "grams",
-    "symbol": "g",
+    "quantity": 0.5,
+    "unit": "teaspoon",
+    "unitPlural": "teaspoons",
+    "symbol": "tsp",
     "ingredient": "oregano",
-    "minQty": 2.5,
-    "maxQty": 2.5,
+    "minQty": 0.5,
+    "maxQty": 0.5,
     "additional": null,
     "originalString": "1/2 teaspoon dried oregano",
     "unitSystem": null,
     "instructions": [
      "dried"
     ],
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "oregano"
+    "matchText": "oregano",
+    "densityUnknown": true
    },
    {
     "quantity": 4.8,
@@ -3835,10 +3799,10 @@
     ]
    },
    {
-    "quantity": 0.1,
-    "unit": "ounce",
-    "unitPlural": "ounces",
-    "symbol": "oz",
+    "quantity": 0.5,
+    "unit": "teaspoon",
+    "unitPlural": "teaspoons",
+    "symbol": "tsp",
     "ingredient": "oregano",
     "minQty": 0.5,
     "maxQty": 0.5,
@@ -3852,7 +3816,7 @@
     "matchScore": 1,
     "matchConfidence": "none",
     "matchText": "oregano",
-    "usedDefaultDensity": true
+    "densityUnknown": true
    },
    {
     "quantity": 0.2,
@@ -3969,13 +3933,13 @@
     "matchText": "stone house seasoning"
    },
    {
-    "quantity": 7.4,
-    "unit": "gram",
-    "unitPlural": "grams",
-    "symbol": "g",
+    "quantity": 1.5,
+    "unit": "teaspoon",
+    "unitPlural": "teaspoons",
+    "symbol": "tsp",
     "ingredient": "oregano",
-    "minQty": 7.4,
-    "maxQty": 7.4,
+    "minQty": 1.5,
+    "maxQty": 1.5,
     "additional": null,
     "originalString": "1 1/2 teaspoons chopped fresh oregano (divided) (or 1/2 teaspoon dried oregano)",
     "unitSystem": null,
@@ -4001,15 +3965,11 @@
      "fresh",
      "divided"
     ],
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "oregano"
+    "matchText": "oregano",
+    "densityUnknown": true
    },
    {
     "quantity": 0,
@@ -4187,10 +4147,10 @@
     "usedDefaultDensity": false
    },
    {
-    "quantity": 0.3,
-    "unit": "ounce",
-    "unitPlural": "ounces",
-    "symbol": "oz",
+    "quantity": 1.5,
+    "unit": "teaspoon",
+    "unitPlural": "teaspoons",
+    "symbol": "tsp",
     "ingredient": "oregano",
     "minQty": 1.5,
     "maxQty": 1.5,
@@ -4223,7 +4183,7 @@
     "matchScore": 1,
     "matchConfidence": "none",
     "matchText": "oregano",
-    "usedDefaultDensity": true
+    "densityUnknown": true
    },
    {
     "quantity": 0,
@@ -4938,25 +4898,21 @@
     "toTaste": true
    },
    {
-    "quantity": 14.8,
-    "unit": "gram",
-    "unitPlural": "grams",
-    "symbol": "g",
+    "quantity": 1,
+    "unit": "tablespoon",
+    "unitPlural": "tablespoons",
+    "symbol": "tbs",
     "ingredient": "capers",
-    "minQty": 14.8,
-    "maxQty": 14.8,
+    "minQty": 1,
+    "maxQty": 1,
     "additional": null,
     "originalString": "1 tablespoon capers",
     "unitSystem": null,
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "capers"
+    "matchText": "capers",
+    "densityUnknown": true
    },
    {
     "quantity": 566.99,
@@ -5231,10 +5187,10 @@
     "toTaste": true
    },
    {
-    "quantity": 0.5,
-    "unit": "ounce",
-    "unitPlural": "ounces",
-    "symbol": "oz",
+    "quantity": 1,
+    "unit": "tablespoon",
+    "unitPlural": "tablespoons",
+    "symbol": "tbs",
     "ingredient": "capers",
     "minQty": 1,
     "maxQty": 1,
@@ -5245,7 +5201,7 @@
     "matchScore": 1,
     "matchConfidence": "none",
     "matchText": "capers",
-    "usedDefaultDensity": true
+    "densityUnknown": true
    },
    {
     "quantity": 1.25,
@@ -8230,28 +8186,24 @@
     "matchText": "ginger"
    },
    {
-    "quantity": 9.8,
-    "unit": "gram",
-    "unitPlural": "grams",
-    "symbol": "g",
+    "quantity": 2,
+    "unit": "teaspoon",
+    "unitPlural": "teaspoons",
+    "symbol": "tsp",
     "ingredient": "coriander",
-    "minQty": 9.8,
-    "maxQty": 9.8,
+    "minQty": 2,
+    "maxQty": 2,
     "additional": null,
     "originalString": "2 teaspoons ground coriander",
     "unitSystem": null,
     "instructions": [
      "ground"
     ],
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "coriander"
+    "matchText": "coriander",
+    "densityUnknown": true
    },
    {
     "quantity": 368.54,
@@ -8601,10 +8553,10 @@
     "usedDefaultDensity": false
    },
    {
-    "quantity": 0.3,
-    "unit": "ounce",
-    "unitPlural": "ounces",
-    "symbol": "oz",
+    "quantity": 2,
+    "unit": "teaspoon",
+    "unitPlural": "teaspoons",
+    "symbol": "tsp",
     "ingredient": "coriander",
     "minQty": 2,
     "maxQty": 2,
@@ -8618,7 +8570,7 @@
     "matchScore": 1,
     "matchConfidence": "none",
     "matchText": "coriander",
-    "usedDefaultDensity": true
+    "densityUnknown": true
    },
    {
     "quantity": 13,
@@ -9465,25 +9417,21 @@
     "matchText": "cinnamon"
    },
    {
-    "quantity": 0.1,
+    "quantity": 0.125,
     "unit": "teaspoon",
     "unitPlural": "teaspoons",
     "symbol": "tsp",
     "ingredient": "nutmeg",
-    "minQty": 0,
-    "maxQty": 0,
+    "minQty": 0.125,
+    "maxQty": 0.125,
     "additional": null,
     "originalString": "1/8 teaspoon nutmeg",
     "unitSystem": null,
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "nutmeg"
+    "matchText": "nutmeg",
+    "densityUnknown": true
    }
   ]
  },
@@ -11628,13 +11576,13 @@
   "toSystem": "americanVolumetric",
   "converted": [
    {
-    "quantity": 0.2,
-    "unit": "teaspoon",
-    "unitPlural": "teaspoons",
-    "symbol": "tsp",
+    "quantity": 1,
+    "unit": "gram",
+    "unitPlural": "grams",
+    "symbol": "g",
     "ingredient": "Aubergine",
-    "minQty": 0.2,
-    "maxQty": 0.2,
+    "minQty": 1,
+    "maxQty": 1,
     "additional": null,
     "originalString": "1 Aubergine (ca. 300 g)",
     "unitSystem": "metric",
@@ -11652,15 +11600,11 @@
       "unitSystem": "metric"
      }
     ],
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "aubergine"
+    "matchText": "aubergine",
+    "densityUnknown": true
    },
    {
     "quantity": 4,
@@ -11675,25 +11619,21 @@
     "unitSystem": null
    },
    {
-    "quantity": 0.85,
-    "unit": "cup",
-    "unitPlural": "cups",
-    "symbol": "c",
+    "quantity": 200,
+    "unit": "gram",
+    "unitPlural": "grams",
+    "symbol": "g",
     "ingredient": "Stangensellerie",
-    "minQty": 0.85,
-    "maxQty": 0.85,
+    "minQty": 200,
+    "maxQty": 200,
     "additional": null,
     "originalString": "200 g Stangensellerie",
     "unitSystem": "metric",
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "stangensellerie"
+    "matchText": "stangensellerie",
+    "densityUnknown": true
    },
    {
     "quantity": 1,
@@ -11755,25 +11695,21 @@
     "matchText": "entsteinte grüne oliven"
    },
    {
-    "quantity": 0.17,
-    "unit": "cup",
-    "unitPlural": "cups",
-    "symbol": "c",
+    "quantity": 40,
+    "unit": "gram",
+    "unitPlural": "grams",
+    "symbol": "g",
     "ingredient": "Kapernäpfel",
-    "minQty": 0.17,
-    "maxQty": 0.17,
+    "minQty": 40,
+    "maxQty": 40,
     "additional": null,
     "originalString": "40 g Kapernäpfel",
     "unitSystem": "metric",
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "kapernäpfel"
+    "matchText": "kapernäpfel",
+    "densityUnknown": true
    },
    {
     "quantity": 0,
@@ -12933,26 +12869,22 @@
     "matchText": "blueberry powder"
    },
    {
-    "quantity": 4.9,
-    "unit": "gram",
-    "unitPlural": "grams",
-    "symbol": "g",
+    "quantity": 1,
+    "unit": "teaspoon",
+    "unitPlural": "teaspoons",
+    "symbol": "tsp",
     "ingredient": "San-apart",
-    "minQty": 4.9,
-    "maxQty": 4.9,
+    "minQty": 1,
+    "maxQty": 1,
     "additional": null,
     "originalString": "1 tsp San-apart (optional)",
     "unitSystem": null,
     "optional": true,
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "san-apart"
+    "matchText": "san-apart",
+    "densityUnknown": true
    },
    {
     "quantity": 28,
@@ -13323,10 +13255,10 @@
     "usedDefaultDensity": false
    },
    {
-    "quantity": 0.2,
-    "unit": "ounce",
-    "unitPlural": "ounces",
-    "symbol": "oz",
+    "quantity": 1,
+    "unit": "teaspoon",
+    "unitPlural": "teaspoons",
+    "symbol": "tsp",
     "ingredient": "San-apart",
     "minQty": 1,
     "maxQty": 1,
@@ -13338,7 +13270,7 @@
     "matchScore": 1,
     "matchConfidence": "none",
     "matchText": "san-apart",
-    "usedDefaultDensity": true
+    "densityUnknown": true
    },
    {
     "quantity": 1,
@@ -14292,20 +14224,16 @@
     "unitPlural": "teaspoons",
     "symbol": "tsp",
     "ingredient": "Gochujang",
-    "minQty": 0.4,
-    "maxQty": 0.4,
+    "minQty": 2,
+    "maxQty": 2,
     "additional": null,
     "originalString": "2 tsps Gochujang",
     "unitSystem": null,
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "gochujang"
+    "matchText": "gochujang",
+    "densityUnknown": true
    },
    {
     "quantity": 1,
@@ -14313,20 +14241,16 @@
     "unitPlural": "teaspoons",
     "symbol": "tsp",
     "ingredient": "Furikake",
-    "minQty": 0.2,
-    "maxQty": 0.2,
+    "minQty": 1,
+    "maxQty": 1,
     "additional": null,
     "originalString": "1 tsp Furikake",
     "unitSystem": null,
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "furikake"
+    "matchText": "furikake",
+    "densityUnknown": true
    }
   ]
  },
@@ -17343,8 +17267,8 @@
     "unitPlural": "teaspoons",
     "symbol": "tsp",
     "ingredient": "thyme",
-    "minQty": 0.1,
-    "maxQty": 0.1,
+    "minQty": 0.5,
+    "maxQty": 0.5,
     "additional": null,
     "originalString": "1/2 tsp dried thyme ($0.05)",
     "unitSystem": null,
@@ -17365,15 +17289,11 @@
     "instructions": [
      "dried"
     ],
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "thyme"
+    "matchText": "thyme",
+    "densityUnknown": true
    },
    {
     "quantity": 1,
@@ -17553,28 +17473,24 @@
     "usedDefaultDensity": false
    },
    {
-    "quantity": 4.9,
-    "unit": "gram",
-    "unitPlural": "grams",
-    "symbol": "g",
+    "quantity": 1,
+    "unit": "teaspoon",
+    "unitPlural": "teaspoons",
+    "symbol": "tsp",
     "ingredient": "oregano",
-    "minQty": 4.9,
-    "maxQty": 4.9,
+    "minQty": 1,
+    "maxQty": 1,
     "additional": null,
     "originalString": "1 teaspoon dried oregano",
     "unitSystem": null,
     "instructions": [
      "dried"
     ],
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "oregano"
+    "matchText": "oregano",
+    "densityUnknown": true
    },
    {
     "quantity": 2.8,
@@ -17849,10 +17765,10 @@
     "usedDefaultDensity": false
    },
    {
-    "quantity": 0.2,
-    "unit": "ounce",
-    "unitPlural": "ounces",
-    "symbol": "oz",
+    "quantity": 1,
+    "unit": "teaspoon",
+    "unitPlural": "teaspoons",
+    "symbol": "tsp",
     "ingredient": "oregano",
     "minQty": 1,
     "maxQty": 1,
@@ -17866,7 +17782,7 @@
     "matchScore": 1,
     "matchConfidence": "none",
     "matchText": "oregano",
-    "usedDefaultDensity": true
+    "densityUnknown": true
    },
    {
     "quantity": 0.2,
@@ -18302,28 +18218,24 @@
     "matchText": "white pepper"
    },
    {
-    "quantity": 1.2,
-    "unit": "gram",
-    "unitPlural": "grams",
-    "symbol": "g",
+    "quantity": 0.25,
+    "unit": "teaspoon",
+    "unitPlural": "teaspoons",
+    "symbol": "tsp",
     "ingredient": "nutmeg",
-    "minQty": 1.2,
-    "maxQty": 1.2,
+    "minQty": 0.25,
+    "maxQty": 0.25,
     "additional": null,
     "originalString": "1/4 teaspoon ground nutmeg",
     "unitSystem": null,
     "instructions": [
      "ground"
     ],
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "nutmeg"
+    "matchText": "nutmeg",
+    "densityUnknown": true
    }
   ]
  },
@@ -18538,10 +18450,10 @@
     "usedDefaultDensity": false
    },
    {
-    "quantity": 0,
-    "unit": "ounce",
-    "unitPlural": "ounces",
-    "symbol": "oz",
+    "quantity": 0.25,
+    "unit": "teaspoon",
+    "unitPlural": "teaspoons",
+    "symbol": "tsp",
     "ingredient": "nutmeg",
     "minQty": 0.25,
     "maxQty": 0.25,
@@ -18555,7 +18467,7 @@
     "matchScore": 1,
     "matchConfidence": "none",
     "matchText": "nutmeg",
-    "usedDefaultDensity": true
+    "densityUnknown": true
    }
   ]
  },
@@ -18565,25 +18477,21 @@
   "toSystem": "americanVolumetric",
   "converted": [
    {
-    "quantity": 0.85,
-    "unit": "cup",
-    "unitPlural": "cups",
-    "symbol": "c",
+    "quantity": 200,
+    "unit": "gram",
+    "unitPlural": "grams",
+    "symbol": "g",
     "ingredient": "Spätzle",
-    "minQty": 0.85,
-    "maxQty": 0.85,
+    "minQty": 200,
+    "maxQty": 200,
     "additional": null,
     "originalString": "200 g Spätzle",
     "unitSystem": "metric",
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "spätzle"
+    "matchText": "spätzle",
+    "densityUnknown": true
    },
    {
     "quantity": 0.66,
@@ -18690,25 +18598,21 @@
     "unitSystem": null
    },
    {
-    "quantity": 0.32,
-    "unit": "cup",
-    "unitPlural": "cups",
-    "symbol": "c",
+    "quantity": 75,
+    "unit": "gram",
+    "unitPlural": "grams",
+    "symbol": "g",
     "ingredient": "Schinkenwürfel",
-    "minQty": 0.32,
-    "maxQty": 0.32,
+    "minQty": 75,
+    "maxQty": 75,
     "additional": null,
     "originalString": "75 g Schinkenwürfel",
     "unitSystem": "metric",
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "schinkenwürfel"
+    "matchText": "schinkenwürfel",
+    "densityUnknown": true
    },
    {
     "quantity": 1,
@@ -19000,25 +18904,21 @@
     "unitSystem": null
    },
    {
-    "quantity": 0.85,
-    "unit": "cup",
-    "unitPlural": "cups",
-    "symbol": "c",
+    "quantity": 200,
+    "unit": "gram",
+    "unitPlural": "grams",
+    "symbol": "g",
     "ingredient": "Hackfleisch",
-    "minQty": 0.85,
-    "maxQty": 0.85,
+    "minQty": 200,
+    "maxQty": 200,
     "additional": "gemischt",
     "originalString": "200 g Hackfleisch , gemischt",
     "unitSystem": "metric",
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "hackfleisch"
+    "matchText": "hackfleisch",
+    "densityUnknown": true
    },
    {
     "quantity": 1,
@@ -21696,13 +21596,13 @@
     "matchText": "sesame oil"
    },
    {
-    "quantity": 19.7,
-    "unit": "gram",
-    "unitPlural": "grams",
-    "symbol": "g",
+    "quantity": 4,
+    "unit": "teaspoon",
+    "unitPlural": "teaspoons",
+    "symbol": "tsp",
     "ingredient": "a href=https://cooking.nytimes.com/recipes/1022366-chile-crisp>chile </a>",
-    "minQty": 19.7,
-    "maxQty": 29.5,
+    "minQty": 4,
+    "maxQty": 6,
     "additional": "to your taste, plus more",
     "originalString": "4 to 6 teaspoons <a href=https://cooking.nytimes.com/recipes/1022366-chile-crisp>chile crisp</a> (to your taste), plus more for serving",
     "unitSystem": null,
@@ -21710,15 +21610,11 @@
     "instructions": [
      "crisp"
     ],
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "a href=https://cooking.nytimes.com/recipes/1022366-chile-crisp>chile"
+    "matchText": "a href=https://cooking.nytimes.com/recipes/1022366-chile-crisp>chile",
+    "densityUnknown": true
    },
    {
     "quantity": 2,
@@ -21906,10 +21802,10 @@
     "usedDefaultDensity": false
    },
    {
-    "quantity": 0.7,
-    "unit": "ounce",
-    "unitPlural": "ounces",
-    "symbol": "oz",
+    "quantity": 4,
+    "unit": "teaspoon",
+    "unitPlural": "teaspoons",
+    "symbol": "tsp",
     "ingredient": "a href=https://cooking.nytimes.com/recipes/1022366-chile-crisp>chile </a>",
     "minQty": 4,
     "maxQty": 6,
@@ -21924,7 +21820,7 @@
     "matchScore": 1,
     "matchConfidence": "none",
     "matchText": "a href=https://cooking.nytimes.com/recipes/1022366-chile-crisp>chile",
-    "usedDefaultDensity": true
+    "densityUnknown": true
    },
    {
     "quantity": 2,
@@ -22985,28 +22881,24 @@
     "matchText": "tomato paste"
    },
    {
-    "quantity": 4.9,
-    "unit": "gram",
-    "unitPlural": "grams",
-    "symbol": "g",
+    "quantity": 1,
+    "unit": "teaspoon",
+    "unitPlural": "teaspoons",
+    "symbol": "tsp",
     "ingredient": "oregano",
-    "minQty": 4.9,
-    "maxQty": 4.9,
+    "minQty": 1,
+    "maxQty": 1,
     "additional": null,
     "originalString": "1 tsp. dried oregano",
     "unitSystem": null,
     "instructions": [
      "dried"
     ],
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "oregano"
+    "matchText": "oregano",
+    "densityUnknown": true
    },
    {
     "quantity": 4.7,
@@ -23317,10 +23209,10 @@
     "usedDefaultDensity": false
    },
    {
-    "quantity": 0.2,
-    "unit": "ounce",
-    "unitPlural": "ounces",
-    "symbol": "oz",
+    "quantity": 1,
+    "unit": "teaspoon",
+    "unitPlural": "teaspoons",
+    "symbol": "tsp",
     "ingredient": "oregano",
     "minQty": 1,
     "maxQty": 1,
@@ -23334,7 +23226,7 @@
     "matchScore": 1,
     "matchConfidence": "none",
     "matchText": "oregano",
-    "usedDefaultDensity": true
+    "densityUnknown": true
    },
    {
     "quantity": 0.2,
@@ -23749,28 +23641,24 @@
     "usedDefaultDensity": false
    },
    {
-    "quantity": 4.9,
-    "unit": "gram",
-    "unitPlural": "grams",
-    "symbol": "g",
+    "quantity": 1,
+    "unit": "teaspoon",
+    "unitPlural": "teaspoons",
+    "symbol": "tsp",
     "ingredient": "thyme",
-    "minQty": 4.9,
-    "maxQty": 4.9,
+    "minQty": 1,
+    "maxQty": 1,
     "additional": null,
     "originalString": "1 tsp dried thyme",
     "unitSystem": null,
     "instructions": [
      "dried"
     ],
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "thyme"
+    "matchText": "thyme",
+    "densityUnknown": true
    },
    {
     "quantity": 14,
@@ -24133,10 +24021,10 @@
     "usedDefaultDensity": false
    },
    {
-    "quantity": 0.2,
-    "unit": "ounce",
-    "unitPlural": "ounces",
-    "symbol": "oz",
+    "quantity": 1,
+    "unit": "teaspoon",
+    "unitPlural": "teaspoons",
+    "symbol": "tsp",
     "ingredient": "thyme",
     "minQty": 1,
     "maxQty": 1,
@@ -24150,7 +24038,7 @@
     "matchScore": 1,
     "matchConfidence": "none",
     "matchText": "thyme",
-    "usedDefaultDensity": true
+    "densityUnknown": true
    },
    {
     "quantity": 0.5,
@@ -24579,25 +24467,21 @@
     "unitSystem": null
    },
    {
-    "quantity": 0.42,
-    "unit": "cup",
-    "unitPlural": "cups",
-    "symbol": "c",
+    "quantity": 100,
+    "unit": "gram",
+    "unitPlural": "grams",
+    "symbol": "g",
     "ingredient": "Compote de fraises",
-    "minQty": 0.42,
-    "maxQty": 0.42,
+    "minQty": 100,
+    "maxQty": 100,
     "additional": null,
     "originalString": "100 g Compote de fraises",
     "unitSystem": "metric",
-    "dryIngredient": {
-     "name": "Water (default)",
-     "gramsPerCup": 236.588
-    },
-    "usedDefaultDensity": true,
     "matchType": "fallback",
     "matchScore": 1,
     "matchConfidence": "none",
-    "matchText": "compote de fraises"
+    "matchText": "compote de fraises",
+    "densityUnknown": true
    },
    {
     "quantity": 0,

@@ -782,7 +782,6 @@ export default {
     "equipment": "Eszközök",
     "notes": "Jegyzetek",
     "loading": "Betöltés...",
-    "defaultDensity": "* Átváltva alapértelmezett vízsűrűség használatával",
     "systemMetric": "Metrikus",
     "systemUsVol": "USA űrmérték",
     "systemImperial": "Birodalmi",

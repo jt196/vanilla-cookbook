@@ -842,7 +842,6 @@ export default {
     "equipment": "Utensílios",
     "notes": "Notas",
     "loading": "Carregando...",
-    "defaultDensity": "* Convertido usando a densidade padrão da água",
     "systemMetric": "Métrico",
     "systemUsVol": "Vol. EUA",
     "systemImperial": "Imperial",

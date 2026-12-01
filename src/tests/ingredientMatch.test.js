@@ -27,6 +27,13 @@ import {
 } from '$lib/server/ingredientMatches'
 import { PUT, DELETE } from '../routes/api/ingredients/match/+server.js'
 import { fake } from './helpers/fake.js'
+import {
+	densityFromWeighing,
+	densityToSlider,
+	isValidCustomDensity,
+	nearestAnchors,
+	sliderToDensity
+} from '$lib/utils/density.js'
 
 const table = [
 	{ name: 'Flour (self-raising)', gramsPerCup: 125 },
@@ -61,6 +68,63 @@ describe('matchConfidence', () => {
 		expect(findIngredientDensity('unobtainium', fuse).matchConfidence).toBe('none')
 		// "onions" + "chopped" searched as "chopped onions"
 		expect(findIngredientDensity('onions', fuse, ['chopped']).matchConfidence).toBe('exact')
+	})
+})
+
+describe('unknown and custom densities', () => {
+	it('leaves an unknown ingredient in its own units, flagged', () => {
+		const ing = { quantity: 2, unit: 'tablespoon', ingredient: 'katsuobushi' }
+		const result = manipulateIngredient(ing, 'americanVolumetric', 'metric', fuse, 'eng')
+		expect(result.densityUnknown).toBe(true)
+		expect(result.quantity).toBe(2)
+		expect(result.unit).toBe('tablespoon')
+		expect(result.matchText).toBe('katsuobushi')
+	})
+
+	it('converts with a custom density once one is saved', () => {
+		const saved = {
+			katsuobushi: { ingredientName: 'katsuobushi', gramsPerCup: 16, custom: true }
+		}
+		const ing = { quantity: 1, unit: 'cup', ingredient: 'katsuobushi' }
+		const result = manipulateIngredient(ing, 'americanVolumetric', 'metric', fuse, 'eng', saved)
+		expect(result.densityUnknown).toBeUndefined()
+		expect(result.quantity).toBe(16)
+		expect(result.dryIngredient).toEqual({ name: 'katsuobushi', gramsPerCup: 16, custom: true })
+		expect(result.matchConfidence).toBe('confirmed')
+	})
+})
+
+describe('density helpers', () => {
+	it('maps the slider both ways on a log scale', () => {
+		expect(densityToSlider(4)).toBe(0)
+		expect(densityToSlider(400)).toBe(1000)
+		// 40 g/cup is halfway between 4 and 400 on a log scale
+		expect(densityToSlider(40)).toBe(500)
+		expect(sliderToDensity(500)).toBe(40)
+		expect(sliderToDensity(densityToSlider(237))).toBe(237)
+	})
+
+	it('works out grams per cup from weighing a measure', () => {
+		expect(densityFromWeighing(1, 'tablespoon')).toBe(16)
+		expect(densityFromWeighing(30, 'quarterCup')).toBe(120)
+		expect(densityFromWeighing(100, 'hundredMl')).toBe(237)
+		expect(densityFromWeighing(0, 'cup')).toBeNull()
+		expect(densityFromWeighing(5, 'bucket')).toBeNull()
+	})
+
+	it('names the familiar ingredients either side', () => {
+		const { lighter, heavier } = nearestAnchors(150)
+		expect(lighter?.key).toBe('flour')
+		expect(heavier?.key).toBe('sugar')
+		expect(nearestAnchors(2).lighter).toBeNull()
+		expect(nearestAnchors(500).heavier).toBeNull()
+	})
+
+	it('accepts only sensible custom densities', () => {
+		expect(isValidCustomDensity(12.5)).toBe(true)
+		expect(isValidCustomDensity(0)).toBe(false)
+		expect(isValidCustomDensity(1001)).toBe(false)
+		expect(isValidCustomDensity('12')).toBe(false)
 	})
 })
 
@@ -159,9 +223,42 @@ describe('/api/ingredients/match', () => {
 		expect(response.status).toBe(200)
 		expect(prisma.ingredientMatch.upsert).toHaveBeenCalledWith({
 			where: { userId_text: { userId: 'u1', text: 'flour' } },
-			update: { ingredientName: 'All-Purpose Flour', gramsPerCup: 120 },
-			create: { userId: 'u1', text: 'flour', ingredientName: 'All-Purpose Flour', gramsPerCup: 120 }
+			update: { ingredientName: 'All-Purpose Flour', gramsPerCup: 120, isCustom: false },
+			create: {
+				userId: 'u1',
+				text: 'flour',
+				ingredientName: 'All-Purpose Flour',
+				gramsPerCup: 120,
+				isCustom: false
+			}
 		})
+	})
+
+	it('saves a custom density without touching the table', async () => {
+		const response = await call(PUT, 'PUT', {
+			matches: [{ text: 'Katsuobushi', gramsPerCup: 12.5 }]
+		})
+		expect(response.status).toBe(200)
+		expect(prisma.ingredient.findMany).not.toHaveBeenCalled()
+		expect(prisma.ingredientMatch.upsert).toHaveBeenCalledWith({
+			where: { userId_text: { userId: 'u1', text: 'katsuobushi' } },
+			update: { ingredientName: 'katsuobushi', gramsPerCup: 12.5, isCustom: true },
+			create: {
+				userId: 'u1',
+				text: 'katsuobushi',
+				ingredientName: 'katsuobushi',
+				gramsPerCup: 12.5,
+				isCustom: true
+			}
+		})
+	})
+
+	it('rejects impossible custom densities', async () => {
+		for (const gramsPerCup of [0, -5, 5000, 'heavy', null]) {
+			const response = await call(PUT, 'PUT', { matches: [{ text: 'katsuobushi', gramsPerCup }] })
+			expect(response.status).toBe(400)
+		}
+		expect(prisma.ingredientMatch.upsert).not.toHaveBeenCalled()
 	})
 
 	it('rejects ingredients that are not in the table', async () => {

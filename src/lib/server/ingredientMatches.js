@@ -62,7 +62,8 @@ export async function loadSavedMatches(userIds, viewerId = null) {
 		matches[row.text] = {
 			ingredientName: row.ingredientName,
 			gramsPerCup: row.gramsPerCup,
-			mine: !!viewerId && row.userId === viewerId
+			mine: !!viewerId && row.userId === viewerId,
+			custom: row.isCustom
 		}
 	}
 	rows.forEach(apply)

@@ -498,16 +498,19 @@ describe('manipulateIngredient function', () => {
 		expect(parseFloat(result.quantity)).toBeCloseTo(200, 0) // 1 cup × 200 g/cup = 200g
 	})
 
-	it('should fall back to water density when ingredient is not found', () => {
+	it('should keep the original amount when ingredient is not found', () => {
 		const ingredient = {
 			quantity: 1,
 			unit: 'cup',
-			ingredient: 'xyzabc unknown' // Not in mock database, no word will match
+			ingredient: 'xyzabc unknown'
 		}
 		const result = manipulateIngredient(ingredient, 'americanVolumetric', 'metric', mockFuse, 'eng')
-		expect(result.usedDefaultDensity).toBe(true)
+		// No density known: no water guess, the amount stays as written and is flagged
+		expect(result.densityUnknown).toBe(true)
 		expect(result.matchType).toBe('fallback')
-		expect(parseFloat(result.quantity)).toBeCloseTo(236.6, 0) // Water density: 236.588 g/cup
+		expect(result.matchConfidence).toBe('none')
+		expect(result.quantity).toBe(1)
+		expect(result.unit).toBe('cup')
 	})
 
 	it('should convert americanVolumetric cups to imperial ounces', () => {
@@ -683,17 +686,19 @@ describe('manipulateIngredient function', () => {
 		expect(['exact', 'word']).toContain(result.matchType) // Could be exact or word match
 	})
 
-	it('should fall back to water density when no words match', () => {
+	it('should keep the original amount when no words match', () => {
 		const ingredient = {
 			quantity: 1,
 			unit: 'cup',
 			ingredient: 'mysterious unknown ingredient'
 		}
 		const result = manipulateIngredient(ingredient, 'americanVolumetric', 'metric', mockFuse, 'eng')
-
-		expect(result.usedDefaultDensity).toBe(true)
+		// No density known: no water guess, the amount stays as written and is flagged
+		expect(result.densityUnknown).toBe(true)
 		expect(result.matchType).toBe('fallback')
-		expect(parseFloat(result.quantity)).toBeCloseTo(236.6, 0) // Water density
+		expect(result.matchConfidence).toBe('none')
+		expect(result.quantity).toBe(1)
+		expect(result.unit).toBe('cup')
 	})
 
 	it('should provide match metadata for exact matches', () => {

@@ -158,6 +158,7 @@ export function cachedSearch(fuse, query) {
  * @property {string} ingredientName - Name of the confirmed Ingredient row
  * @property {number} gramsPerCup - Its density, snapshotted when the match was saved
  * @property {boolean} [mine] - Saved by the viewer (so they can forget it), not by someone else
+ * @property {boolean} [custom] - A density the user set themselves, not a row of the table
  */
 
 /**
@@ -227,7 +228,11 @@ function findIngredientDensity(ingredient, fuse, instructions = [], savedMatches
 	const saved = savedMatches?.[matchText]
 	if (saved) {
 		return {
-			ingredient: { name: saved.ingredientName, gramsPerCup: saved.gramsPerCup },
+			ingredient: {
+				name: saved.ingredientName,
+				gramsPerCup: saved.gramsPerCup,
+				...(saved.custom && { custom: true })
+			},
 			usedDefaultDensity: false,
 			matchType: 'confirmed',
 			matchScore: 0,
@@ -839,6 +844,16 @@ export const manipulateIngredient = (
 		// Look up ingredient density (with water as fallback and multi-word support)
 		// Pass instructions for improved matching (e.g., "sliced onions" might match "onions, sliced")
 		matchResult = findIngredientDensity(ingredient, fuse, instructions, savedMatches)
+
+		// No known density: keep the original amount rather than guess with water's, and
+		// flag it so the user can pick a match or set a density
+		if (matchResult.matchType === 'fallback') {
+			return {
+				...normalizeIngredient({ ...ingredientObj }, {}, lang),
+				...matchMetadata(matchResult),
+				densityUnknown: true
+			}
+		}
 		const dryIngredient = matchResult.ingredient
 		const usedDefaultDensity = matchResult.usedDefaultDensity
 

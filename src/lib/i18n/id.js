@@ -782,7 +782,6 @@ export default {
     "equipment": "Peralatan",
     "notes": "Catatan",
     "loading": "Memuat...",
-    "defaultDensity": "* Dikonversi menggunakan densitas air standar",
     "systemMetric": "Metrik",
     "systemUsVol": "Vol AS",
     "systemImperial": "Imperial",

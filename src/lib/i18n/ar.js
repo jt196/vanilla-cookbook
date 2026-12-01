@@ -782,7 +782,6 @@ export default {
     "equipment": "المعدات",
     "notes": "ملاحظات",
     "loading": "جارٍ التحميل...",
-    "defaultDensity": "* تم التحويل باستخدام كثافة الماء الافتراضية",
     "systemMetric": "متري",
     "systemUsVol": "حجم أمريكي",
     "systemImperial": "إمبراطوري",

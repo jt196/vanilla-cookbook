@@ -782,7 +782,6 @@ export default {
     "equipment": "Инвентарь",
     "notes": "Примечания",
     "loading": "Загрузка...",
-    "defaultDensity": "* Конвертировано с использованием стандартной плотности воды",
     "systemMetric": "Метрическая",
     "systemUsVol": "Объём США",
     "systemImperial": "Имперская",

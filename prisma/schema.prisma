@@ -247,6 +247,8 @@ model IngredientMatch {
   text           String
   ingredientName String
   gramsPerCup    Float
+  /// A density the user set (ingredientName is then their own ingredient text)
+  isCustom       Boolean  @default(false)
   createdAt      DateTime @default(now())
   updatedAt      DateTime @updatedAt
 
