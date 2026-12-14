@@ -24,11 +24,25 @@
     "ingredient": "thincountry bread",
     "minQty": 2,
     "maxQty": 2,
-    "additional": "or two handfuls good, coarse breadcrumbs",
+    "additional": "coarse breadcrumbs",
     "originalString": "2 thin slices country bread, or two handfuls good, homemade coarse breadcrumbs",
     "unitSystem": null,
     "instructions": [
      "homemade"
+    ],
+    "alternatives": [
+     {
+      "quantity": 2,
+      "unit": "handful",
+      "unitPlural": "handfuls",
+      "symbol": null,
+      "ingredient": "good",
+      "additional": null,
+      "minQty": 2,
+      "maxQty": 2,
+      "originalString": "two handfuls good",
+      "unitSystem": null
+     }
     ]
    },
    {
@@ -73,13 +87,29 @@
     "ingredient": "pecorino cheese",
     "minQty": 28.5,
     "maxQty": 28.5,
-    "additional": "or handful, plus additional",
+    "additional": "plus additional",
     "originalString": "1/4 cup (or small handful) grated pecorino cheese, plus additional for garnish",
     "unitSystem": "americanVolumetric",
     "toServe": true,
+    "alternatives": [
+     {
+      "quantity": null,
+      "unit": null,
+      "unitPlural": null,
+      "symbol": null,
+      "ingredient": "small handful",
+      "additional": null,
+      "instructions": [
+       "small"
+      ],
+      "minQty": null,
+      "maxQty": null,
+      "originalString": "small handful",
+      "unitSystem": null
+     }
+    ],
     "instructions": [
-     "grated",
-     "small"
+     "grated"
     ],
     "dryIngredient": {
      "id": 693,
@@ -134,12 +164,24 @@
       "unit": "cup",
       "unitPlural": "cups",
       "symbol": "c",
-      "ingredient": "50 ml",
+      "ingredient": null,
       "additional": null,
       "minQty": 0.25,
       "maxQty": 0.25,
-      "originalString": "scant 1/4 cup or ~50ml",
+      "originalString": "1/4 cup",
       "unitSystem": "americanVolumetric"
+     },
+     {
+      "quantity": 50,
+      "unit": "milliliter",
+      "unitPlural": "milliliters",
+      "symbol": "ml",
+      "ingredient": null,
+      "additional": null,
+      "minQty": 50,
+      "maxQty": 50,
+      "originalString": "50ml",
+      "unitSystem": "metric"
      }
     ],
     "instructions": [
@@ -224,11 +266,25 @@
     "ingredient": "thincountry bread",
     "minQty": 2,
     "maxQty": 2,
-    "additional": "or two handfuls good, coarse breadcrumbs",
+    "additional": "coarse breadcrumbs",
     "originalString": "2 thin slices country bread, or two handfuls good, homemade coarse breadcrumbs",
     "unitSystem": null,
     "instructions": [
      "homemade"
+    ],
+    "alternatives": [
+     {
+      "quantity": 2,
+      "unit": "handful",
+      "unitPlural": "handfuls",
+      "symbol": null,
+      "ingredient": "good",
+      "additional": null,
+      "minQty": 2,
+      "maxQty": 2,
+      "originalString": "two handfuls good",
+      "unitSystem": null
+     }
     ]
    },
    {
@@ -268,13 +324,29 @@
     "ingredient": "pecorino cheese",
     "minQty": 1,
     "maxQty": 1,
-    "additional": "or handful, plus additional",
+    "additional": "plus additional",
     "originalString": "1/4 cup (or small handful) grated pecorino cheese, plus additional for garnish",
     "unitSystem": "americanVolumetric",
     "toServe": true,
+    "alternatives": [
+     {
+      "quantity": null,
+      "unit": null,
+      "unitPlural": null,
+      "symbol": null,
+      "ingredient": "small handful",
+      "additional": null,
+      "instructions": [
+       "small"
+      ],
+      "minQty": null,
+      "maxQty": null,
+      "originalString": "small handful",
+      "unitSystem": null
+     }
+    ],
     "instructions": [
-     "grated",
-     "small"
+     "grated"
     ],
     "dryIngredient": {
      "id": 693,
@@ -324,12 +396,24 @@
       "unit": "cup",
       "unitPlural": "cups",
       "symbol": "c",
-      "ingredient": "50 ml",
+      "ingredient": null,
       "additional": null,
       "minQty": 0.25,
       "maxQty": 0.25,
-      "originalString": "scant 1/4 cup or ~50ml",
+      "originalString": "1/4 cup",
       "unitSystem": "americanVolumetric"
+     },
+     {
+      "quantity": 50,
+      "unit": "milliliter",
+      "unitPlural": "milliliters",
+      "symbol": "ml",
+      "ingredient": null,
+      "additional": null,
+      "minQty": 50,
+      "maxQty": 50,
+      "originalString": "50ml",
+      "unitSystem": "metric"
      }
     ],
     "instructions": [
@@ -3956,7 +4040,7 @@
       ],
       "minQty": 0.5,
       "maxQty": 0.5,
-      "originalString": "or 1/2 teaspoon dried oregano",
+      "originalString": "1/2 teaspoon dried oregano",
       "unitSystem": null
      }
     ],
@@ -4170,7 +4254,7 @@
       ],
       "minQty": 0.5,
       "maxQty": 0.5,
-      "originalString": "or 1/2 teaspoon dried oregano",
+      "originalString": "1/2 teaspoon dried oregano",
       "unitSystem": null
      }
     ],
@@ -6355,7 +6439,7 @@
     "ingredient": "carrots",
     "minQty": 142,
     "maxQty": 142,
-    "additional": "or 1 cup matchstick cut carrots",
+    "additional": null,
     "originalString": "1 cup shredded carrots (or 1 cup matchstick cut carrots)",
     "unitSystem": "americanVolumetric",
     "alternatives": [
@@ -6365,9 +6449,10 @@
       "unitPlural": "cups",
       "symbol": "c",
       "ingredient": "matchstick cut carrots",
+      "additional": null,
       "minQty": 1,
       "maxQty": 1,
-      "originalString": "1 cup matchstick cut carrots)",
+      "originalString": "1 cup matchstick cut carrots",
       "unitSystem": "americanVolumetric"
      }
     ],
@@ -6761,7 +6846,7 @@
     "ingredient": "carrots",
     "minQty": 5,
     "maxQty": 5,
-    "additional": "or 1 cup matchstick cut carrots",
+    "additional": null,
     "originalString": "1 cup shredded carrots (or 1 cup matchstick cut carrots)",
     "unitSystem": "americanVolumetric",
     "alternatives": [
@@ -6771,9 +6856,10 @@
       "unitPlural": "cups",
       "symbol": "c",
       "ingredient": "matchstick cut carrots",
+      "additional": null,
       "minQty": 1,
       "maxQty": 1,
-      "originalString": "1 cup matchstick cut carrots)",
+      "originalString": "1 cup matchstick cut carrots",
       "unitSystem": "americanVolumetric"
      }
     ],
@@ -8093,6 +8179,12 @@
     "additional": null,
     "originalString": "1 medium/large sweet Vidalia or yellow onion, diced small",
     "unitSystem": null,
+    "instructions": [
+     "medium",
+     "large",
+     "diced",
+     "small"
+    ],
     "alternatives": [
      {
       "quantity": null,
@@ -8100,17 +8192,12 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "yellow onion",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "yellow onion",
       "unitSystem": null
      }
-    ],
-    "instructions": [
-     "medium",
-     "large",
-     "diced",
-     "small"
     ]
    },
    {
@@ -8156,23 +8243,26 @@
     "additional": null,
     "originalString": "2 to 3 teaspoons ground ginger or 1 tablespoon fresh ginger, finely chopped",
     "unitSystem": null,
+    "instructions": [
+     "ground",
+     "finely chopped"
+    ],
     "alternatives": [
      {
       "quantity": 1,
       "unit": "tablespoon",
       "unitPlural": "tablespoons",
       "symbol": "tbs",
-      "ingredient": null,
+      "ingredient": "fresh ginger",
+      "additional": null,
       "minQty": 1,
       "maxQty": 1,
-      "originalString": "1 tablespoon ginger",
+      "originalString": "1 tablespoon fresh ginger",
+      "instructions": [
+       "fresh"
+      ],
       "unitSystem": null
      }
-    ],
-    "instructions": [
-     "ground",
-     "fresh",
-     "finely chopped"
     ],
     "dryIngredient": {
      "id": 2027,
@@ -8424,11 +8514,37 @@
     "ingredient": "rice",
     "minQty": 0,
     "maxQty": 0,
-    "additional": "quinoa, or naan",
+    "additional": null,
     "originalString": "rice, quinoa, or naan, optional for serving",
     "unitSystem": null,
     "optional": true,
-    "toServe": true
+    "toServe": true,
+    "alternatives": [
+     {
+      "quantity": null,
+      "unit": null,
+      "unitPlural": null,
+      "symbol": null,
+      "ingredient": "quinoa",
+      "additional": null,
+      "minQty": null,
+      "maxQty": null,
+      "originalString": "quinoa",
+      "unitSystem": null
+     },
+     {
+      "quantity": null,
+      "unit": null,
+      "unitPlural": null,
+      "symbol": null,
+      "ingredient": "naan",
+      "additional": null,
+      "minQty": null,
+      "maxQty": null,
+      "originalString": "naan",
+      "unitSystem": null
+     }
+    ]
    }
   ]
  },
@@ -8465,6 +8581,12 @@
     "additional": null,
     "originalString": "1 medium/large sweet Vidalia or yellow onion, diced small",
     "unitSystem": null,
+    "instructions": [
+     "medium",
+     "large",
+     "diced",
+     "small"
+    ],
     "alternatives": [
      {
       "quantity": null,
@@ -8472,17 +8594,12 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "yellow onion",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "yellow onion",
       "unitSystem": null
      }
-    ],
-    "instructions": [
-     "medium",
-     "large",
-     "diced",
-     "small"
     ]
    },
    {
@@ -8528,23 +8645,26 @@
     "additional": null,
     "originalString": "2 to 3 teaspoons ground ginger or 1 tablespoon fresh ginger, finely chopped",
     "unitSystem": null,
+    "instructions": [
+     "ground",
+     "finely chopped"
+    ],
     "alternatives": [
      {
       "quantity": 1,
       "unit": "tablespoon",
       "unitPlural": "tablespoons",
       "symbol": "tbs",
-      "ingredient": null,
+      "ingredient": "fresh ginger",
+      "additional": null,
       "minQty": 1,
       "maxQty": 1,
-      "originalString": "1 tablespoon ginger",
+      "originalString": "1 tablespoon fresh ginger",
+      "instructions": [
+       "fresh"
+      ],
       "unitSystem": null
      }
-    ],
-    "instructions": [
-     "ground",
-     "fresh",
-     "finely chopped"
     ],
     "matchType": "exact",
     "matchScore": 0.007568328950209746,
@@ -8766,11 +8886,37 @@
     "ingredient": "rice",
     "minQty": 0,
     "maxQty": 0,
-    "additional": "quinoa, or naan",
+    "additional": null,
     "originalString": "rice, quinoa, or naan, optional for serving",
     "unitSystem": null,
     "optional": true,
-    "toServe": true
+    "toServe": true,
+    "alternatives": [
+     {
+      "quantity": null,
+      "unit": null,
+      "unitPlural": null,
+      "symbol": null,
+      "ingredient": "quinoa",
+      "additional": null,
+      "minQty": null,
+      "maxQty": null,
+      "originalString": "quinoa",
+      "unitSystem": null
+     },
+     {
+      "quantity": null,
+      "unit": null,
+      "unitPlural": null,
+      "symbol": null,
+      "ingredient": "naan",
+      "additional": null,
+      "minQty": null,
+      "maxQty": null,
+      "originalString": "naan",
+      "unitSystem": null
+     }
+    ]
    }
   ]
  },
@@ -9458,6 +9604,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "rigatoni",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "rigatoni",
@@ -9674,6 +9821,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "rigatoni",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "rigatoni",
@@ -10565,6 +10713,9 @@
     "additional": "cut into slices",
     "originalString": "1 ciabatta or sourdough loaf, cut into thin slices",
     "unitSystem": null,
+    "instructions": [
+     "thin"
+    ],
     "alternatives": [
      {
       "quantity": null,
@@ -10572,14 +10723,12 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "sourdough loaf",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "sourdough loaf",
       "unitSystem": null
      }
-    ],
-    "instructions": [
-     "thin"
     ]
    },
    {
@@ -11207,6 +11356,9 @@
     "additional": "cut into slices",
     "originalString": "1 ciabatta or sourdough loaf, cut into thin slices",
     "unitSystem": null,
+    "instructions": [
+     "thin"
+    ],
     "alternatives": [
      {
       "quantity": null,
@@ -11214,14 +11366,12 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "sourdough loaf",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "sourdough loaf",
       "unitSystem": null
      }
-    ],
-    "instructions": [
-     "thin"
     ]
    },
    {
@@ -12083,14 +12233,15 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "curd creamed cottage cheese",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
-      "originalString": "curd creamed cottage cheese",
+      "originalString": "small curd creamed cottage cheese",
+      "instructions": [
+       "small"
+      ],
       "unitSystem": null
      }
-    ],
-    "instructions": [
-     "small"
     ],
     "dryIngredient": {
      "id": 3554,
@@ -12323,14 +12474,15 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "curd creamed cottage cheese",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
-      "originalString": "curd creamed cottage cheese",
+      "originalString": "small curd creamed cottage cheese",
+      "instructions": [
+       "small"
+      ],
       "unitSystem": null
      }
-    ],
-    "instructions": [
-     "small"
     ],
     "dryIngredient": {
      "id": 3554,
@@ -12709,7 +12861,7 @@
       "additional": null,
       "minQty": 2,
       "maxQty": 2,
-      "originalString": "or 2 tsp more baking powder",
+      "originalString": "2 tsp more baking powder",
       "unitSystem": null
      }
     ],
@@ -13115,7 +13267,7 @@
       "additional": null,
       "minQty": 2,
       "maxQty": 2,
-      "originalString": "or 2 tsp more baking powder",
+      "originalString": "2 tsp more baking powder",
       "unitSystem": null
      }
     ],
@@ -13416,6 +13568,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "preserves",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "preserves",
@@ -13566,6 +13719,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "preserves",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "preserves",
@@ -13717,6 +13871,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "preserves",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "preserves",
@@ -14340,7 +14495,7 @@
       "additional": null,
       "minQty": 3,
       "maxQty": 4,
-      "originalString": "or 3 to 4 keffir lime leaves",
+      "originalString": "3 to 4 keffir lime leaves",
       "unitSystem": null
      }
     ],
@@ -14377,7 +14532,7 @@
     "unit": null,
     "unitPlural": null,
     "symbol": null,
-    "ingredient": "vegetable",
+    "ingredient": "vegetable oil",
     "minQty": 0,
     "maxQty": 0,
     "additional": null,
@@ -14390,6 +14545,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "canola oil",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "canola oil",
@@ -14646,7 +14802,7 @@
       "additional": null,
       "minQty": 3,
       "maxQty": 4,
-      "originalString": "or 3 to 4 keffir lime leaves",
+      "originalString": "3 to 4 keffir lime leaves",
       "unitSystem": null
      }
     ],
@@ -14683,7 +14839,7 @@
     "unit": null,
     "unitPlural": null,
     "symbol": null,
-    "ingredient": "vegetable",
+    "ingredient": "vegetable oil",
     "minQty": 0,
     "maxQty": 0,
     "additional": null,
@@ -14696,6 +14852,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "canola oil",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "canola oil",
@@ -15669,7 +15826,7 @@
       "additional": null,
       "minQty": 3,
       "maxQty": 4,
-      "originalString": "or 3 to 4 keffir lime leaves",
+      "originalString": "3 to 4 keffir lime leaves",
       "unitSystem": null
      }
     ],
@@ -15706,7 +15863,7 @@
     "unit": null,
     "unitPlural": null,
     "symbol": null,
-    "ingredient": "vegetable",
+    "ingredient": "vegetable oil",
     "minQty": 0,
     "maxQty": 0,
     "additional": null,
@@ -15719,6 +15876,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "canola oil",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "canola oil",
@@ -15975,7 +16133,7 @@
       "additional": null,
       "minQty": 3,
       "maxQty": 4,
-      "originalString": "or 3 to 4 keffir lime leaves",
+      "originalString": "3 to 4 keffir lime leaves",
       "unitSystem": null
      }
     ],
@@ -16012,7 +16170,7 @@
     "unit": null,
     "unitPlural": null,
     "symbol": null,
-    "ingredient": "vegetable",
+    "ingredient": "vegetable oil",
     "minQty": 0,
     "maxQty": 0,
     "additional": null,
@@ -16025,6 +16183,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "canola oil",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "canola oil",
@@ -16263,23 +16422,10 @@
     "ingredient": "one lemon",
     "minQty": null,
     "maxQty": null,
-    "additional": null,
+    "additional": "( 2 tablespoons)",
     "originalString": "juice of one lemon ((about 2 tablespoons))",
     "unitSystem": null,
-    "alternatives": [
-     {
-      "quantity": 0,
-      "unit": "tablespoon",
-      "unitPlural": "tablespoons",
-      "symbol": "tbs",
-      "ingredient": "2 tablespoons",
-      "additional": null,
-      "minQty": 0,
-      "maxQty": 0,
-      "originalString": "(about 2 tablespoons)",
-      "unitSystem": null
-     }
-    ],
+    "approx": true,
     "instructions": [
      "juice of"
     ],
@@ -16379,9 +16525,23 @@
     "ingredient": "pumpkin seeds",
     "minQty": 72,
     "maxQty": 72,
-    "additional": "or another seed/nut",
+    "additional": null,
     "originalString": "1/2 cup pumpkin seeds (or another seed/nut)",
     "unitSystem": "americanVolumetric",
+    "alternatives": [
+     {
+      "quantity": null,
+      "unit": null,
+      "unitPlural": null,
+      "symbol": null,
+      "ingredient": "another seed/nut",
+      "additional": null,
+      "minQty": null,
+      "maxQty": null,
+      "originalString": "another seed/nut",
+      "unitSystem": null
+     }
+    ],
     "dryIngredient": {
      "id": 3323,
      "name": "Pumpkin seeds, NFS",
@@ -16489,23 +16649,10 @@
     "ingredient": "one lemon",
     "minQty": 0,
     "maxQty": 0,
-    "additional": null,
+    "additional": "( 2 tablespoons)",
     "originalString": "juice of one lemon ((about 2 tablespoons))",
     "unitSystem": null,
-    "alternatives": [
-     {
-      "quantity": 0,
-      "unit": "tablespoon",
-      "unitPlural": "tablespoons",
-      "symbol": "tbs",
-      "ingredient": "2 tablespoons",
-      "additional": null,
-      "minQty": 0,
-      "maxQty": 0,
-      "originalString": "(about 2 tablespoons)",
-      "unitSystem": null
-     }
-    ],
+    "approx": true,
     "instructions": [
      "juice of"
     ]
@@ -16594,9 +16741,23 @@
     "ingredient": "pumpkin seeds",
     "minQty": 2.5,
     "maxQty": 2.5,
-    "additional": "or another seed/nut",
+    "additional": null,
     "originalString": "1/2 cup pumpkin seeds (or another seed/nut)",
     "unitSystem": "americanVolumetric",
+    "alternatives": [
+     {
+      "quantity": null,
+      "unit": null,
+      "unitPlural": null,
+      "symbol": null,
+      "ingredient": "another seed/nut",
+      "additional": null,
+      "minQty": null,
+      "maxQty": null,
+      "originalString": "another seed/nut",
+      "unitSystem": null
+     }
+    ],
     "dryIngredient": {
      "id": 3323,
      "name": "Pumpkin seeds, NFS",
@@ -21489,6 +21650,10 @@
     "additional": null,
     "originalString": "10 ounces dried thick rice or wheat noodles",
     "unitSystem": "imperial",
+    "instructions": [
+     "dried",
+     "thick"
+    ],
     "alternatives": [
      {
       "quantity": null,
@@ -21496,15 +21661,12 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "wheat noodles",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "wheat noodles",
       "unitSystem": null
      }
-    ],
-    "instructions": [
-     "dried",
-     "thick"
     ],
     "usedDefaultDensity": false
    },
@@ -21536,13 +21698,13 @@
     "usedDefaultDensity": false
    },
    {
-    "quantity": 22.5,
+    "quantity": 63,
     "unit": "gram",
     "unitPlural": "grams",
     "symbol": "g",
-    "ingredient": "Chinese",
-    "minQty": 22.5,
-    "maxQty": 22.5,
+    "ingredient": "Chinese sesame paste",
+    "minQty": 63,
+    "maxQty": 63,
     "additional": null,
     "originalString": "1/4 cup Chinese or Japanese sesame paste or tahini",
     "unitSystem": "americanVolumetric",
@@ -21552,23 +21714,37 @@
       "unit": null,
       "unitPlural": null,
       "symbol": null,
-      "ingredient": "Japanese sesame paste or tahini",
+      "ingredient": "Japanese sesame paste",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
-      "originalString": "Japanese sesame paste or tahini",
+      "originalString": "Japanese sesame paste",
+      "unitSystem": null
+     },
+     {
+      "quantity": null,
+      "unit": null,
+      "unitPlural": null,
+      "symbol": null,
+      "ingredient": "tahini",
+      "additional": null,
+      "minQty": null,
+      "maxQty": null,
+      "originalString": "tahini",
       "unitSystem": null
      }
     ],
     "dryIngredient": {
-     "id": 497,
-     "name": "Cabbage, Chinese, raw",
-     "gramsPerCup": 90
+     "id": 3639,
+     "name": "Sesame chicken",
+     "gramsPerCup": 252
     },
     "usedDefaultDensity": false,
-    "matchType": "exact",
-    "matchScore": 0.24922862871281862,
-    "matchConfidence": "likely",
-    "matchText": "chinese"
+    "matchType": "word",
+    "matchedWord": "sesame",
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "chinese sesame paste"
    },
    {
     "quantity": 18.6,
@@ -21700,6 +21876,10 @@
     "additional": null,
     "originalString": "10 ounces dried thick rice or wheat noodles",
     "unitSystem": "imperial",
+    "instructions": [
+     "dried",
+     "thick"
+    ],
     "alternatives": [
      {
       "quantity": null,
@@ -21707,15 +21887,12 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "wheat noodles",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "wheat noodles",
       "unitSystem": null
      }
-    ],
-    "instructions": [
-     "dried",
-     "thick"
     ],
     "usedDefaultDensity": false
    },
@@ -21747,13 +21924,13 @@
     "usedDefaultDensity": false
    },
    {
-    "quantity": 0.8,
+    "quantity": 2.2,
     "unit": "ounce",
     "unitPlural": "ounces",
     "symbol": "oz",
-    "ingredient": "Chinese",
-    "minQty": 0.8,
-    "maxQty": 0.8,
+    "ingredient": "Chinese sesame paste",
+    "minQty": 2.2,
+    "maxQty": 2.2,
     "additional": null,
     "originalString": "1/4 cup Chinese or Japanese sesame paste or tahini",
     "unitSystem": "americanVolumetric",
@@ -21763,23 +21940,37 @@
       "unit": null,
       "unitPlural": null,
       "symbol": null,
-      "ingredient": "Japanese sesame paste or tahini",
+      "ingredient": "Japanese sesame paste",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
-      "originalString": "Japanese sesame paste or tahini",
+      "originalString": "Japanese sesame paste",
+      "unitSystem": null
+     },
+     {
+      "quantity": null,
+      "unit": null,
+      "unitPlural": null,
+      "symbol": null,
+      "ingredient": "tahini",
+      "additional": null,
+      "minQty": null,
+      "maxQty": null,
+      "originalString": "tahini",
       "unitSystem": null
      }
     ],
     "dryIngredient": {
-     "id": 497,
-     "name": "Cabbage, Chinese, raw",
-     "gramsPerCup": 90
+     "id": 3639,
+     "name": "Sesame chicken",
+     "gramsPerCup": 252
     },
     "usedDefaultDensity": false,
-    "matchType": "exact",
-    "matchScore": 0.24922862871281862,
-    "matchConfidence": "likely",
-    "matchText": "chinese"
+    "matchType": "word",
+    "matchedWord": "sesame",
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "chinese sesame paste"
    },
    {
     "quantity": 0.7,
@@ -21979,7 +22170,7 @@
     "unit": "gram",
     "unitPlural": "grams",
     "symbol": "g",
-    "ingredient": "Rice Vinegar *",
+    "ingredient": "Rice Vinegar",
     "minQty": 1,
     "maxQty": 1,
     "additional": null,
@@ -21992,6 +22183,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "Vinegar of your choice",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "Vinegar of your choice",
@@ -22024,16 +22216,20 @@
     "unitSystem": null
    },
    {
-    "quantity": 4.92,
-    "unit": "gram",
-    "unitPlural": "grams",
-    "symbol": "g",
+    "quantity": 1,
+    "unit": null,
+    "unitPlural": null,
+    "symbol": null,
     "ingredient": "clove Garlic *",
     "minQty": 1,
     "maxQty": 1,
     "additional": "you can use both",
     "originalString": "1 small clove Garlic *grated, OR 1/4 teaspoon grated Ginger, you can use both",
     "unitSystem": null,
+    "instructions": [
+     "small",
+     "grated"
+    ],
     "alternatives": [
      {
       "quantity": 0.25,
@@ -22042,18 +22238,14 @@
       "symbol": "tsp",
       "ingredient": "Ginger",
       "additional": null,
+      "minQty": 0.25,
+      "maxQty": 0.25,
+      "originalString": "1/4 teaspoon grated Ginger",
       "instructions": [
        "grated"
       ],
-      "minQty": 0.25,
-      "maxQty": 0.25,
-      "originalString": "OR 1/4 teaspoon grated Ginger",
       "unitSystem": null
      }
-    ],
-    "instructions": [
-     "small",
-     "grated"
     ]
    },
    {
@@ -22191,7 +22383,7 @@
     "unit": "tablespoon",
     "unitPlural": "tablespoons",
     "symbol": "tbs",
-    "ingredient": "Rice Vinegar *",
+    "ingredient": "Rice Vinegar",
     "minQty": 0.1,
     "maxQty": 0.1,
     "additional": null,
@@ -22204,6 +22396,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "Vinegar of your choice",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "Vinegar of your choice",
@@ -22267,16 +22460,20 @@
     "matchText": "sesame oil"
    },
    {
-    "quantity": 2.1,
-    "unit": "teaspoon",
-    "unitPlural": "teaspoons",
-    "symbol": "tsp",
+    "quantity": 1,
+    "unit": null,
+    "unitPlural": null,
+    "symbol": null,
     "ingredient": "clove Garlic *",
-    "minQty": 0.4,
-    "maxQty": 0.4,
+    "minQty": 1,
+    "maxQty": 1,
     "additional": "you can use both",
     "originalString": "1 small clove Garlic *grated, OR 1/4 teaspoon grated Ginger, you can use both",
     "unitSystem": null,
+    "instructions": [
+     "small",
+     "grated"
+    ],
     "alternatives": [
      {
       "quantity": 0.25,
@@ -22285,29 +22482,15 @@
       "symbol": "tsp",
       "ingredient": "Ginger",
       "additional": null,
+      "minQty": 0.25,
+      "maxQty": 0.25,
+      "originalString": "1/4 teaspoon grated Ginger",
       "instructions": [
        "grated"
       ],
-      "minQty": 0.25,
-      "maxQty": 0.25,
-      "originalString": "OR 1/4 teaspoon grated Ginger",
       "unitSystem": null
      }
-    ],
-    "instructions": [
-     "small",
-     "grated"
-    ],
-    "dryIngredient": {
-     "id": 2012,
-     "name": "Garlic Cloves",
-     "gramsPerCup": 113
-    },
-    "usedDefaultDensity": false,
-    "matchType": "fuzzy",
-    "matchScore": 0.5,
-    "matchConfidence": "guess",
-    "matchText": "clove garlic"
+    ]
    },
    {
     "quantity": 0,
@@ -22424,7 +22607,7 @@
     "unit": "ounce",
     "unitPlural": "ounces",
     "symbol": "oz",
-    "ingredient": "Rice Vinegar *",
+    "ingredient": "Rice Vinegar",
     "minQty": 1,
     "maxQty": 1,
     "additional": null,
@@ -22437,6 +22620,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "Vinegar of your choice",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "Vinegar of your choice",
@@ -22469,16 +22653,20 @@
     "unitSystem": null
    },
    {
-    "quantity": 0.2,
-    "unit": "ounce",
-    "unitPlural": "ounces",
-    "symbol": "oz",
+    "quantity": 1,
+    "unit": null,
+    "unitPlural": null,
+    "symbol": null,
     "ingredient": "clove Garlic *",
     "minQty": 1,
     "maxQty": 1,
     "additional": "you can use both",
     "originalString": "1 small clove Garlic *grated, OR 1/4 teaspoon grated Ginger, you can use both",
     "unitSystem": null,
+    "instructions": [
+     "small",
+     "grated"
+    ],
     "alternatives": [
      {
       "quantity": 0.25,
@@ -22487,18 +22675,14 @@
       "symbol": "tsp",
       "ingredient": "Ginger",
       "additional": null,
+      "minQty": 0.25,
+      "maxQty": 0.25,
+      "originalString": "1/4 teaspoon grated Ginger",
       "instructions": [
        "grated"
       ],
-      "minQty": 0.25,
-      "maxQty": 0.25,
-      "originalString": "OR 1/4 teaspoon grated Ginger",
       "unitSystem": null
      }
-    ],
-    "instructions": [
-     "small",
-     "grated"
     ]
    },
    {
@@ -23629,6 +23813,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "round beef",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "round beef",
@@ -23799,6 +23984,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "other non-iodized salt",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "other non-iodized salt",
@@ -24009,6 +24195,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "round beef",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "round beef",
@@ -24174,6 +24361,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "other non-iodized salt",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "other non-iodized salt",

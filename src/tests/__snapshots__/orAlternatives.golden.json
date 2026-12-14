@@ -1,0 +1,7968 @@
+{
+ "(NOT LISTED: Coconut or Olive Oil for sautéing)": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "NOT LISTED: Coconut or Olive Oil for sautéing",
+  "alternatives": []
+ },
+ "**OPTIONAL GARNISHES (CHOOSE ONE OR NONE)**": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "OPTIONAL GARNISHES **",
+  "alternatives": []
+ },
+ "**Perfect whole lettuce or radicchio leaves**": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Perfect lettuce",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "radicchio leaves**"
+   }
+  ]
+ },
+ "- 125 ml vegetable oil (or any neutral oil)": {
+  "quantity": 125,
+  "unit": "milliliter",
+  "ingredient": "vegetable oil",
+  "alternatives": []
+ },
+ "0.5 kg ground pork (or around 1 lb)": {
+  "quantity": 0.5,
+  "unit": "kilogram",
+  "ingredient": "pork",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "pound",
+    "ingredient": null
+   }
+  ]
+ },
+ "1 1/2 cups M&M's or a mixture of M&M's and chocolate chips, divided": {
+  "quantity": 1.5,
+  "unit": "cup",
+  "ingredient": "M&M's",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "mixture ofM's and chocolate chips"
+   }
+  ]
+ },
+ "1 1/2 cups kosher salt or sea salt": {
+  "quantity": 1.5,
+  "unit": "cup",
+  "ingredient": "kosher salt",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "sea salt"
+   }
+  ]
+ },
+ "1 1/2 cups mustard oil (Indian grocery store) or 1 1/2 cups vegetable oil": {
+  "quantity": 1.5,
+  "unit": "cup",
+  "ingredient": "mustard oil",
+  "alternatives": [
+   {
+    "quantity": 1.5,
+    "unit": "cup",
+    "ingredient": "vegetable oil"
+   }
+  ]
+ },
+ "1 1/2 cups, vegetable oil, safflower oil, or canola oil": {
+  "quantity": 1.5,
+  "unit": "cup",
+  "ingredient": "vegetable oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "safflower oil"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "canola oil"
+   }
+  ]
+ },
+ "1 1/2 lb chicken breasts, frozen or thawed": {
+  "quantity": 1.5,
+  "unit": "pound",
+  "ingredient": "chicken breasts",
+  "alternatives": []
+ },
+ "1 1/2 lbs boneless, skinless chicken thighs or chicken breasts* (I used half thighs and half breasts)": {
+  "quantity": 1.5,
+  "unit": "pound",
+  "ingredient": "boneless",
+  "alternatives": []
+ },
+ "1 1/2 pounds chicken (breast or thigh meat) cut into bite-sized pieces": {
+  "quantity": 1.5,
+  "unit": "pound",
+  "ingredient": "chicken cut into bite-sized pieces",
+  "alternatives": []
+ },
+ "1 1/2 pounds lamb leg (or beef, see note), trimmed of gristle, sliced into 1/4-inch thick pieces, approximately 1-inch by 2-inches": {
+  "quantity": 1.5,
+  "unit": "pound",
+  "ingredient": "lamb leg",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "inch",
+    "ingredient": "imately by 2-inches"
+   }
+  ]
+ },
+ "1 1/2 pounds russet potatoes (cooked in their jackets, peeled, and mashed or ground)": {
+  "quantity": 1.5,
+  "unit": "pound",
+  "ingredient": "russet potatoes",
+  "alternatives": []
+ },
+ "1 1/2 tablespoons tamarind pulp or 1 1/2 tablespoons tamarind paste": {
+  "quantity": 1.5,
+  "unit": "tablespoon",
+  "ingredient": "tamarind pulp",
+  "alternatives": [
+   {
+    "quantity": 1.5,
+    "unit": "tablespoon",
+    "ingredient": "tamarind paste"
+   }
+  ]
+ },
+ "1 1/2 teaspoons vegetable shortening or unsalted butter": {
+  "quantity": 1.5,
+  "unit": "teaspoon",
+  "ingredient": "vegetable shortening",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "butter"
+   }
+  ]
+ },
+ "1 1/4 cups Half and Half, or milk": {
+  "quantity": 1.25,
+  "unit": "cup",
+  "ingredient": "Half and Half",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "milk"
+   }
+  ]
+ },
+ "1 14-oz can storebought pizza sauce or homemade marinara sauce": {
+  "quantity": 14,
+  "unit": "ounce",
+  "ingredient": "storebought pizza sauce",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "marinara sauce"
+   }
+  ]
+ },
+ "1 3 kg stewing hen (breasts removed, or 2 small chickens, broken down into quarters or halves)": {
+  "quantity": 3,
+  "unit": "kilogram",
+  "ingredient": "stewing hen",
+  "alternatives": [
+   {
+    "quantity": 2,
+    "unit": null,
+    "ingredient": "chickens"
+   }
+  ]
+ },
+ "1 3-inch cinnamon or cassia stick": {
+  "quantity": 1,
+  "unit": "stick",
+  "ingredient": "cinnamon",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "cassia"
+   }
+  ]
+ },
+ "1 English muffin or two slices bread of your choice": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "English muffin",
+  "alternatives": [
+   {
+    "quantity": 2,
+    "unit": "slice",
+    "ingredient": "bread of your choice"
+   }
+  ]
+ },
+ "1 Serrano or jalapeño chili, stemmed and halved, divided": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "Serrano chili",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "jalapeño chili"
+   }
+  ]
+ },
+ "1 T fresh thyme picked, chopped (or 1/2 TB dried)": {
+  "quantity": 1,
+  "unit": "teaspoon",
+  "ingredient": "thyme picked",
+  "alternatives": [
+   {
+    "quantity": 0.5,
+    "unit": null,
+    "ingredient": "TB"
+   }
+  ]
+ },
+ "1 Tbsp coconut or olive oil": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "coconut oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "olive oil"
+   }
+  ]
+ },
+ "1 Tbsp coconut sugar (or sub organic brown sugar, muscovado, or organic cane sugar)": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "coconut sugar",
+  "alternatives": []
+ },
+ "1 Tbsp garam masala (can't find it? You can skip and add more curry powder, or try adding the other spices I mentioned in the blog post that you may have)": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "garam masala",
+  "alternatives": []
+ },
+ "1 Tbsp of grated onion or green onion": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "onion",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "green onion"
+   }
+  ]
+ },
+ "1 Tbsp pickled red ginger (beni shoga or kizami beni shoga) (optional)": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "pickled red ginger",
+  "alternatives": []
+ },
+ "1 Tbsp. ghee or coconut oil (omit or decrease if the lamb is well-marbled and fatty)": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "ghee",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "coconut oil"
+   }
+  ]
+ },
+ "1 Turkish or 1/2 California bay leaf": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "Turkish",
+  "alternatives": [
+   {
+    "quantity": 0.5,
+    "unit": null,
+    "ingredient": "California bay leaf"
+   }
+  ]
+ },
+ "1 bunch curly or lacinato kale, tough stems removed, leaves roughly chopped (about 3/4 pound; 340g)": {
+  "quantity": 1,
+  "unit": "bunch",
+  "ingredient": "curly kale",
+  "alternatives": [
+   {
+    "quantity": 0.75,
+    "unit": "pound",
+    "ingredient": "g"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "lacinato kale"
+   }
+  ]
+ },
+ "1 bunch garlic chives or 2 bunches scallions, green parts only, very thinly sliced": {
+  "quantity": 1,
+  "unit": "bunch",
+  "ingredient": "garlic chives",
+  "alternatives": [
+   {
+    "quantity": 2,
+    "unit": "bunch",
+    "ingredient": "scallions"
+   }
+  ]
+ },
+ "1 bunch komatsuna (or spinach)": {
+  "quantity": 1,
+  "unit": "bunch",
+  "ingredient": "komatsuna",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "spinach"
+   }
+  ]
+ },
+ "1 cassia bark stick or cinnamon stick": {
+  "quantity": 1,
+  "unit": "stick",
+  "ingredient": "cassia bark",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "cinnamon"
+   }
+  ]
+ },
+ "1 cauliflower, weighing about 1.5 kilograms trimmed and cut into florets or same amount of broccoli or broccoli rabe aggressively trimmed of tough stems and imperfect leaves": {
+  "quantity": 1,
+  "unit": "kilogram",
+  "ingredient": "cauliflower",
+  "alternatives": []
+ },
+ "1 chili negro or ancho chili, or 2-3 Tbs. chili powder": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "chili negro",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "ancho chili"
+   },
+   {
+    "quantity": 2,
+    "unit": "tablespoon",
+    "ingredient": "chili powder"
+   }
+  ]
+ },
+ "1 cinnamon stick, broken into three or four pieces": {
+  "quantity": 1,
+  "unit": "stick",
+  "ingredient": "cinnamon",
+  "alternatives": []
+ },
+ "1 cup Kosher or pickling salt": {
+  "quantity": 1,
+  "unit": "cup",
+  "ingredient": "Kosher salt",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "pickling salt"
+   }
+  ]
+ },
+ "1 cup avocado, vegetable, canola or peanut oil – divided": {
+  "quantity": 1,
+  "unit": "cup",
+  "ingredient": "avocado oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable oil"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "canola oil"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "peanut oil"
+   }
+  ]
+ },
+ "1 cup basic salsa verde or your favorite salsa": {
+  "quantity": 1,
+  "unit": "cup",
+  "ingredient": "basic salsa verde",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "your favorite salsa"
+   }
+  ]
+ },
+ "1 cup chicken broth or water": {
+  "quantity": 1,
+  "unit": "cup",
+  "ingredient": "chicken broth",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "water"
+   }
+  ]
+ },
+ "1 cup crumbled queso fresco or feta": {
+  "quantity": 1,
+  "unit": "cup",
+  "ingredient": "queso fresco",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "feta"
+   }
+  ]
+ },
+ "1 cup dashi or water, cold or at room temperature": {
+  "quantity": 1,
+  "unit": "cup",
+  "ingredient": "dashi",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "water"
+   }
+  ]
+ },
+ "1 cup duck fat or butter": {
+  "quantity": 1,
+  "unit": "cup",
+  "ingredient": "duck fat",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "butter"
+   }
+  ]
+ },
+ "1 cup granola (or other cereal)": {
+  "quantity": 1,
+  "unit": "cup",
+  "ingredient": "granola",
+  "alternatives": []
+ },
+ "1 cup leftover vegetables (i.e., cabbage, kale, peas, cooked swede, cooked carrots, and/or cooked Brussels sprouts; finely chopped)": {
+  "quantity": 1,
+  "unit": "cup",
+  "ingredient": "vegetables",
+  "alternatives": []
+ },
+ "1 cup potato starch or corn starch": {
+  "quantity": 1,
+  "unit": "cup",
+  "ingredient": "potato starch",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "corn starch"
+   }
+  ]
+ },
+ "1 cup semi-sweet chocolate chips, chopped chocolate candies, or a small bar of good dark chocolate, chopped into chunks": {
+  "quantity": 1,
+  "unit": "cup",
+  "ingredient": "semi-sweet chocolate chips",
+  "alternatives": []
+ },
+ "1 cup stone-ground or regular grits": {
+  "quantity": 1,
+  "unit": "cup",
+  "ingredient": "stone-ground grits",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "regular grits"
+   }
+  ]
+ },
+ "1 cup walnuts (or pecans), barely chopped": {
+  "quantity": 1,
+  "unit": "cup",
+  "ingredient": "walnuts",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "pecans"
+   }
+  ]
+ },
+ "1 dried chilli, or 1/2 tsp chilli flakes": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "chilli",
+  "alternatives": [
+   {
+    "quantity": 0.5,
+    "unit": "teaspoon",
+    "ingredient": "chilli flakes"
+   }
+  ]
+ },
+ "1 full chicken (giblets included, or 4 bone-in thighs)": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "full chicken",
+  "alternatives": [
+   {
+    "quantity": 4,
+    "unit": null,
+    "ingredient": "bone-in thighs"
+   }
+  ]
+ },
+ "1 g baked soda or powdered kansui (more info on baked soda here)": {
+  "quantity": 1,
+  "unit": "gram",
+  "ingredient": "soda",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "powdered kansui"
+   }
+  ]
+ },
+ "1 g black pepper (or around 20 grinds from a pepper mill)": {
+  "quantity": 1,
+  "unit": "gram",
+  "ingredient": "black pepper",
+  "alternatives": [
+   {
+    "quantity": 20,
+    "unit": null,
+    "ingredient": "grinds from a pepper mill"
+   }
+  ]
+ },
+ "1 garlic clove, finely grated or pounded with a pinch of salt": {
+  "quantity": 1,
+  "unit": "clove",
+  "ingredient": "garlic",
+  "alternatives": []
+ },
+ "1 green chili (slit or chopped, deseeded if required)": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "green chili",
+  "alternatives": []
+ },
+ "1 green onion/scallion (or Tokyo negi) (1 scallion = 3\" Tokyo negi)": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "green onion/scallion",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Tokyo negi"
+   },
+   {
+    "quantity": 1,
+    "unit": null,
+    "ingredient": "scallion = 3 Tokyo negi"
+   }
+  ]
+ },
+ "1 jalapeño or 2 serrano chiles, stemmed and roughly chopped": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "jalapeño",
+  "alternatives": [
+   {
+    "quantity": 2,
+    "unit": null,
+    "ingredient": "serrano chiles"
+   }
+  ]
+ },
+ "1 jalapeño or serrano": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "jalapeño",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "serrano"
+   }
+  ]
+ },
+ "1 kg beef (shank, oxtail, boneless rib, chunk or sirloin tip - see notes)": {
+  "quantity": 1,
+  "unit": "kilogram",
+  "ingredient": "beef",
+  "alternatives": []
+ },
+ "1 large clove of garlic or two small, pressed": {
+  "quantity": 1,
+  "unit": "clove",
+  "ingredient": "garlic",
+  "alternatives": [
+   {
+    "quantity": 2,
+    "unit": null,
+    "ingredient": "garlic"
+   }
+  ]
+ },
+ "1 large or 2 smaller parsnips, diced": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "parsnips",
+  "alternatives": [
+   {
+    "quantity": 2,
+    "unit": null,
+    "ingredient": "smaller parsnips"
+   }
+  ]
+ },
+ "1 lb beef or lamb (finely chopped)": {
+  "quantity": 1,
+  "unit": "pound",
+  "ingredient": "beef",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "lamb"
+   }
+  ]
+ },
+ "1 lb fresh or fresh or dried white noodles (they can really be any thickness, as long as they are wheat-based noodles rather than rice noodles, and have a nice chew when cooked)": {
+  "quantity": 1,
+  "unit": "pound",
+  "ingredient": "white noodles",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "fresh white noodles"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "dried white noodles"
+   }
+  ]
+ },
+ "1 leek or onion, finely chopped": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "leek",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "onion"
+   }
+  ]
+ },
+ "1 level teaspoon cornflour (optional - for a thicker texture or when using an ice cream maker with a bowl that has to be frozen in advance)": {
+  "quantity": 1,
+  "unit": "teaspoon",
+  "ingredient": "levelcornflour",
+  "alternatives": []
+ },
+ "1 liter Cherry Coke (or Dr. Pepper)": {
+  "quantity": 1,
+  "unit": "liter",
+  "ingredient": "Cherry Coke",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Pepper"
+   }
+  ]
+ },
+ "1 litre hot stock of your choice (beef, chicken, or of course vegetable if you are vegetarian)": {
+  "quantity": 1,
+  "unit": "liter",
+  "ingredient": "stock of your choice",
+  "alternatives": []
+ },
+ "1 medium dae-pa (large green onion - or 2 green onions, chopped)": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "dae-pa",
+  "alternatives": [
+   {
+    "quantity": 2,
+    "unit": null,
+    "ingredient": "green onions"
+   }
+  ]
+ },
+ "1 medium organic or free-range chicken, about 1.5kg": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "organic chicken",
+  "alternatives": [
+   {
+    "quantity": 1.5,
+    "unit": "kilogram",
+    "ingredient": "about 1.5kg"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "free-range chicken"
+   }
+  ]
+ },
+ "1 medium shallot (or 2 scallions), minced": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "shallot",
+  "alternatives": [
+   {
+    "quantity": 2,
+    "unit": null,
+    "ingredient": "scallions"
+   }
+  ]
+ },
+ "1 medium yellow onion or large leek, finely diced (about 8 ounces; 225g)": {
+  "quantity": 1,
+  "unit": "ounce",
+  "ingredient": "yellow onion",
+  "alternatives": [
+   {
+    "quantity": 8,
+    "unit": "ounce",
+    "ingredient": "g"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "leek"
+   }
+  ]
+ },
+ "1 or 2 whole pheasants, skin-on or skinless": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "pheasants",
+  "alternatives": []
+ },
+ "1 piece very hot dried chile or 1 teaspoon red pepper flakes (optional)": {
+  "quantity": 1,
+  "unit": "piece",
+  "ingredient": "very chile",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "teaspoon",
+    "ingredient": "red pepper flakes"
+   }
+  ]
+ },
+ "1 pinch of togarashi or cayenne": {
+  "quantity": 1,
+  "unit": "pinch",
+  "ingredient": "togarashi",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "cayenne"
+   }
+  ]
+ },
+ "1 pinch salt, or to taste (Optional)": {
+  "quantity": 1,
+  "unit": "pinch",
+  "ingredient": "salt",
+  "alternatives": []
+ },
+ "1 plum or paste tomato": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "plum tomato",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "paste tomato"
+   }
+  ]
+ },
+ "1 pound boneless beef brisket, chuck or cross-rib roast in one piece": {
+  "quantity": 1,
+  "unit": "pound",
+  "ingredient": "boneless beef brisket",
+  "alternatives": []
+ },
+ "1 pound carrots (scrubbed or peeled // chopped // 1 pound yields ~4 cups)": {
+  "quantity": 1,
+  "unit": "pound",
+  "ingredient": "carrots",
+  "alternatives": []
+ },
+ "1 pound dry rice noodles (2 ounces per person) (or 1 1/2 – 2 lbs fresh rice noodles from the refrigerated section of the Asian market).": {
+  "quantity": 0.5,
+  "unit": "pound",
+  "ingredient": "rice noodles",
+  "alternatives": [
+   {
+    "quantity": 2,
+    "unit": "ounce",
+    "ingredient": "per person"
+   }
+  ]
+ },
+ "1 pound fresh or dried white noodles (they can really be any thickness, as long as they are wheat-based noodles rather than rice noodles, and have a nice chew when cooked)": {
+  "quantity": 1,
+  "unit": "pound",
+  "ingredient": "white noodles",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "dried white noodles"
+   }
+  ]
+ },
+ "1 pound fresh or frozen udon noodles": {
+  "quantity": 1,
+  "unit": "pound",
+  "ingredient": "udon noodles",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "frozen udon noodles"
+   }
+  ]
+ },
+ "1 pound linguine or spaghetti": {
+  "quantity": 1,
+  "unit": "pound",
+  "ingredient": "linguine",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "spaghetti"
+   }
+  ]
+ },
+ "1 pound orecchiette, penne, linguine, bucatini, or spaghetti": {
+  "quantity": 1,
+  "unit": "pound",
+  "ingredient": "orecchiette",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "penne"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "linguine"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "bucatini"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "spaghetti"
+   }
+  ]
+ },
+ "1 pound raw large shrimp (raw, peeled -or sub more chicken or veggies )": {
+  "quantity": 1,
+  "unit": "pound",
+  "ingredient": "shrimp",
+  "alternatives": []
+ },
+ "1 pound ripe fresh tomatoes (4 medium round tomatoes or 6 medium plum tomatoes)": {
+  "quantity": 1,
+  "unit": "pound",
+  "ingredient": "tomatoes",
+  "alternatives": [
+   {
+    "quantity": 4,
+    "unit": null,
+    "ingredient": "round tomatoes"
+   },
+   {
+    "quantity": 6,
+    "unit": null,
+    "ingredient": "plum tomatoes"
+   }
+  ]
+ },
+ "1 pound silken tofu (or medium tofu, or 2 cups tofu pudding, chilled)": {
+  "quantity": 1,
+  "unit": "pound",
+  "ingredient": "silken tofu",
+  "alternatives": [
+   {
+    "quantity": 2,
+    "unit": "cup",
+    "ingredient": "tofu pudding"
+   }
+  ]
+ },
+ "1 pound steak (Sirloin, Rib eye, NY strip or your favorite cut)": {
+  "quantity": 1,
+  "unit": "pound",
+  "ingredient": "steak",
+  "alternatives": []
+ },
+ "1 quart (1L) homemade or store-bought low-sodium chicken stock": {
+  "quantity": 1,
+  "unit": "quart",
+  "ingredient": "low-sodium chicken stock",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "liter",
+    "ingredient": "L"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "store-bought low-sodium chicken stock"
+   }
+  ]
+ },
+ "1 quart chicken or turkey broth": {
+  "quantity": 1,
+  "unit": "quart",
+  "ingredient": "chicken broth",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "turkey broth"
+   }
+  ]
+ },
+ "1 quart water or homemade vegetable stock (see note)": {
+  "quantity": 1,
+  "unit": "quart",
+  "ingredient": "water",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable stock"
+   }
+  ]
+ },
+ "1 recipe for Laksa Paste – Or one-two (7-ounce) jars of store-bought Laksa Paste – ( I like this brand- see notes)": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "recipe for Laksa Paste",
+  "alternatives": [
+   {
+    "quantity": 3,
+    "unit": "ounce",
+    "ingredient": "jars of Laksa Paste"
+   }
+  ]
+ },
+ "1 salted salmon (or ½ fillet of salmon and pinch of salt)": {
+  "quantity": 1,
+  "unit": "pinch",
+  "ingredient": "salmon",
+  "alternatives": [
+   {
+    "quantity": 0.5,
+    "unit": "pinch",
+    "ingredient": "fillet of salmon andof salt"
+   }
+  ]
+ },
+ "1 serving portion of fresh frozen udon or dry udon noodles": {
+  "quantity": 1,
+  "unit": "serving",
+  "ingredient": "portion of udon",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "udon noodles"
+   }
+  ]
+ },
+ "1 slice of cheese or a tiny pile of grated or crumbled cheese": {
+  "quantity": 1,
+  "unit": "slice",
+  "ingredient": "cheese",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "tiny pile of"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "crumbled cheese"
+   }
+  ]
+ },
+ "1 slice prosciutto or pancetta (vegetarians & vegans: this can be omitted)": {
+  "quantity": 1,
+  "unit": "slice",
+  "ingredient": "prosciutto",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "pancetta"
+   }
+  ]
+ },
+ "1 small cantaloupe or Charentais melon": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "cantaloupe",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Charentais melon"
+   }
+  ]
+ },
+ "1 small red chilli, crumbled, or red chilli flakes": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "red chilli",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "red chilli flakes"
+   }
+  ]
+ },
+ "1 small white or yellow onion, thinly sliced": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "white onion",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "yellow onion"
+   }
+  ]
+ },
+ "1 spoonful of sliced scallions, chives, crumbled bacon, or whatever else you want in your eggs": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "spoonful of scallions",
+  "alternatives": []
+ },
+ "1 stick - or - 8 Tablespoons - unsalted butter softened": {
+  "quantity": 1,
+  "unit": "stick",
+  "ingredient": "butter",
+  "alternatives": [
+   {
+    "quantity": 8,
+    "unit": "tablespoon",
+    "ingredient": "unsalted softened butter"
+   }
+  ]
+ },
+ "1 stick cassia bark (or cinnamon)": {
+  "quantity": 1,
+  "unit": "stick",
+  "ingredient": "cassia bark",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "cinnamon"
+   }
+  ]
+ },
+ "1 stick of cassia or cinnamon": {
+  "quantity": 1,
+  "unit": "stick",
+  "ingredient": "cassia",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "cinnamon"
+   }
+  ]
+ },
+ "1 store-bought rotisserie chicken, meat pulled and shredded lightly OR 2 generous cups shredded chicken meat": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "rotisserie chicken",
+  "alternatives": [
+   {
+    "quantity": 2,
+    "unit": "cup",
+    "ingredient": "generous chicken meat"
+   }
+  ]
+ },
+ "1 sunflower or vegetable oil - for frying": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "sunflower oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable oil"
+   }
+  ]
+ },
+ "1 tablespoon (15ml) canola oil or other neutral oil": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "canola oil",
+  "alternatives": [
+   {
+    "quantity": 15,
+    "unit": "milliliter",
+    "ingredient": null
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "other neutral oil"
+   }
+  ]
+ },
+ "1 tablespoon (15ml) vegetable oil or lard": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "vegetable oil",
+  "alternatives": [
+   {
+    "quantity": 15,
+    "unit": "milliliter",
+    "ingredient": null
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "lard"
+   }
+  ]
+ },
+ "1 tablespoon (20 g) honey (sugar or maple syrup can be substituted)": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "honey",
+  "alternatives": [
+   {
+    "quantity": 20,
+    "unit": "gram",
+    "ingredient": null
+   }
+  ]
+ },
+ "1 tablespoon (or more or less) gochu-garu (Korean hot pepper flakes)": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "gochu-garu",
+  "alternatives": []
+ },
+ "1 tablespoon Butter or Melt": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "Butter",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Melt"
+   }
+  ]
+ },
+ "1 tablespoon achiote powder or paste": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "achiote powder",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "paste"
+   }
+  ]
+ },
+ "1 tablespoon almond butter or peanut butter": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "almond butter",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "peanut butter"
+   }
+  ]
+ },
+ "1 tablespoon balsamic vinegar or lemon juice": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "balsamic vinegar",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "lemon juice"
+   }
+  ]
+ },
+ "1 tablespoon bourbon OR": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "bourbon",
+  "alternatives": []
+ },
+ "1 tablespoon brown sugar or palm sugar": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "brown sugar",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "palm sugar"
+   }
+  ]
+ },
+ "1 tablespoon coriander seed, toasted and ground (or as needed)": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "coriander seed",
+  "alternatives": []
+ },
+ "1 tablespoon dark rum or 1 teaspoon pure vanilla extract": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "dark rum",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "teaspoon",
+    "ingredient": "pure vanilla extract"
+   }
+  ]
+ },
+ "1 tablespoon fresh lemon juice, or more to taste": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "lemon juice",
+  "alternatives": []
+ },
+ "1 tablespoon fresh thyme or 1 teaspoon dried thyme, chopped": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "thyme",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "teaspoon",
+    "ingredient": "dried thyme"
+   }
+  ]
+ },
+ "1 tablespoon ghee or oil or butter": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "ghee",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "oil"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "butter"
+   }
+  ]
+ },
+ "1 tablespoon ground arrowroot or cornflour (cornstarch)": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "arrowroot",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "cornflour"
+   }
+  ]
+ },
+ "1 tablespoon kosher salt, or more to taste": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "kosher salt",
+  "alternatives": []
+ },
+ "1 tablespoon lard (or vegetable oil)": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "lard",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable oil"
+   }
+  ]
+ },
+ "1 tablespoon lemon juice or vinegar": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "lemon juice",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vinegar"
+   }
+  ]
+ },
+ "1 tablespoon minced rue or 2 tablespoons parsley": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "rue",
+  "alternatives": [
+   {
+    "quantity": 2,
+    "unit": "tablespoon",
+    "ingredient": "parsley"
+   }
+  ]
+ },
+ "1 tablespoon of ghee or coconut oil": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "ghee",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "coconut oil"
+   }
+  ]
+ },
+ "1 tablespoon oil or ghee": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "ghee"
+   }
+  ]
+ },
+ "1 tablespoon peppercorn, toasted and ground (or as needed)": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "peppercorn",
+  "alternatives": []
+ },
+ "1 tablespoon red wine or sherry vinegar": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "red wine",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "sherry vinegar"
+   }
+  ]
+ },
+ "1 tablespoon saeujeot (salted fermented shrimp - or fish sauce, or 1-2 teaspoons salt to taste)": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "saeujeot",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "teaspoon",
+    "ingredient": "salt"
+   }
+  ]
+ },
+ "1 tablespoon shrimp paste (or shrimp sauce) optional": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "shrimp paste",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "shrimp sauce"
+   }
+  ]
+ },
+ "1 tablespoon sugar or 1\" chunk of rock sugar": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "sugar",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": null,
+    "ingredient": "chunk of rock sugar"
+   }
+  ]
+ },
+ "1 tablespoon sugar, or more to taste": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "sugar",
+  "alternatives": []
+ },
+ "1 tbsp crispy garlic (store-bought) or Addictive Crunchy Topping": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "garlic",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Addictive Crunchy Topping"
+   }
+  ]
+ },
+ "1 tbsp duck fat, goose fat or butter": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "duck fat",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "goose fat"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "butter"
+   }
+  ]
+ },
+ "1 tbsp golden caster sugar - or superfine sugar": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "golden caster sugar",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "superfine sugar"
+   }
+  ]
+ },
+ "1 tbsp kosher or cooking salt (NOT table salt) (Note 2)": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "kosher salt",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "cooking salt"
+   }
+  ]
+ },
+ "1 teaspoon Ground Cinnamon choose this or cocoa, not both": {
+  "quantity": 1,
+  "unit": "teaspoon",
+  "ingredient": "Cinnamon choose this",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "cocoa"
+   }
+  ]
+ },
+ "1 teaspoon cinnamon powder, or 1 cinnamon stick": {
+  "quantity": 1,
+  "unit": "teaspoon",
+  "ingredient": "cinnamon powder",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "stick",
+    "ingredient": "cinnamon"
+   }
+  ]
+ },
+ "1 teaspoon coarse salt (kosher or sea)": {
+  "quantity": 1,
+  "unit": "teaspoon",
+  "ingredient": "coarse salt",
+  "alternatives": []
+ },
+ "1 teaspoon coconut sugar or brown sugar, to taste": {
+  "quantity": 1,
+  "unit": "teaspoon",
+  "ingredient": "coconut sugar",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "brown sugar"
+   }
+  ]
+ },
+ "1 teaspoon dried epazote or oregano (preferably Mexican), crumbled": {
+  "quantity": 1,
+  "unit": "teaspoon",
+  "ingredient": "epazote",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "oregano"
+   }
+  ]
+ },
+ "1 teaspoon granulated sugar, or to taste": {
+  "quantity": 1,
+  "unit": "teaspoon",
+  "ingredient": "granulated sugar",
+  "alternatives": []
+ },
+ "1 teaspoon italian spices (for example, basil or oregano)": {
+  "quantity": 1,
+  "unit": "teaspoon",
+  "ingredient": "italian spices",
+  "alternatives": []
+ },
+ "1 teaspoon kosher salt (such as Diamond Crystal) or 1/2 teaspoon coarse kosher salt (such as Morton’s)": {
+  "quantity": 1,
+  "unit": "teaspoon",
+  "ingredient": "kosher salt",
+  "alternatives": [
+   {
+    "quantity": 0.5,
+    "unit": "teaspoon",
+    "ingredient": "coarse kosher salt"
+   }
+  ]
+ },
+ "1 teaspoon kosher salt, or more to taste": {
+  "quantity": 1,
+  "unit": "teaspoon",
+  "ingredient": "kosher salt",
+  "alternatives": []
+ },
+ "1 teaspoon minced fresh thyme or ½ teaspoon dried": {
+  "quantity": 1,
+  "unit": "teaspoon",
+  "ingredient": "thyme",
+  "alternatives": [
+   {
+    "quantity": 0.5,
+    "unit": "teaspoon",
+    "ingredient": "dried thyme"
+   }
+  ]
+ },
+ "1 teaspoon red currant jelly, or any other jelly of your choice": {
+  "quantity": 1,
+  "unit": "teaspoon",
+  "ingredient": "red currant jelly",
+  "alternatives": []
+ },
+ "1 teaspoon salt, or to taste": {
+  "quantity": 1,
+  "unit": "teaspoon",
+  "ingredient": "salt",
+  "alternatives": []
+ },
+ "1 to 2 medium cloves garlic, pressed or minced on a Microplane grater (about 1 to 2 teaspoons)": {
+  "quantity": 1,
+  "unit": "clove",
+  "ingredient": "garlic",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "teaspoon",
+    "ingredient": "about 1 to 2 teaspoons"
+   }
+  ]
+ },
+ "1 to 2 tablespoons (14g to 28g) milk, cream, or buttermilk; enough to thin to desired consistency": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "milk",
+  "alternatives": [
+   {
+    "quantity": 14,
+    "unit": "gram",
+    "ingredient": "to 28 g"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "cream"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "buttermilk; enough to to desired consistency"
+   }
+  ]
+ },
+ "1 to 2 tablespoons raw pine nuts or chopped raw walnuts, almonds, or pecans (optional)": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "pine nuts",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "walnuts"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "almonds"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "pecans"
+   }
+  ]
+ },
+ "1 to 2 teaspoons butter or oil": {
+  "quantity": 1,
+  "unit": "teaspoon",
+  "ingredient": "butter",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "oil"
+   }
+  ]
+ },
+ "1 to 2 teaspoons dried or fresh thyme": {
+  "quantity": 1,
+  "unit": "teaspoon",
+  "ingredient": "thyme",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "fresh thyme"
+   }
+  ]
+ },
+ "1 tsp chicken stock (or sugar)": {
+  "quantity": 1,
+  "unit": "teaspoon",
+  "ingredient": "chicken stock",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "sugar"
+   }
+  ]
+ },
+ "1 tsp ginger (ground or minced)": {
+  "quantity": 1,
+  "unit": "teaspoon",
+  "ingredient": "ginger",
+  "alternatives": []
+ },
+ "1 tsp grilling or hamburger seasoning mix": {
+  "quantity": 1,
+  "unit": "teaspoon",
+  "ingredient": "grilling seasoning mix",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "hamburger seasoning mix"
+   }
+  ]
+ },
+ "1 tsp lemon/orange extract (or bit of juice + zest)": {
+  "quantity": 1,
+  "unit": "teaspoon",
+  "ingredient": "lemon/orange extract",
+  "alternatives": []
+ },
+ "1 tsp rice vinegar, optional - add this if your Kimchi is not aged enough or if you want extra tanginess": {
+  "quantity": 1,
+  "unit": "teaspoon",
+  "ingredient": "rice vinegar",
+  "alternatives": []
+ },
+ "1 tsp. coarse salt (or more to taste)": {
+  "quantity": 1,
+  "unit": "teaspoon",
+  "ingredient": "coarse salt",
+  "alternatives": []
+ },
+ "1 whole chicken (large 2kg, or 2 small whole chickens)": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "chicken",
+  "alternatives": [
+   {
+    "quantity": 2,
+    "unit": null,
+    "ingredient": "chickens"
+   }
+  ]
+ },
+ "1 whole fresh or dried bird’s eye chili (minced/crushed // or sub 1/4 tsp red pepper flake)": {
+  "quantity": 1,
+  "unit": "teaspoon",
+  "ingredient": "birdeye chili",
+  "alternatives": [
+   {
+    "quantity": 0.25,
+    "unit": "teaspoon",
+    "ingredient": "red pepper flake"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "dried birdeye chili"
+   }
+  ]
+ },
+ "1 whole stewing chicken or 3 lbs chicken bones": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "stewing chicken",
+  "alternatives": [
+   {
+    "quantity": 3,
+    "unit": "pound",
+    "ingredient": "chicken bones"
+   }
+  ]
+ },
+ "1 x 2 inch piece of ginger, grated or finely diced": {
+  "quantity": 2,
+  "unit": "piece",
+  "ingredient": "ginger",
+  "alternatives": []
+ },
+ "1 ½ cup raw nuts and/or seeds (I used 1 cup pecans and ½ cup pepitas)": {
+  "quantity": 1.5,
+  "unit": "cup",
+  "ingredient": "nuts",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "cup",
+    "ingredient": "I used pecans and 1/2 cup pepitas"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "seeds"
+   }
+  ]
+ },
+ "1 ½ lbs. cubed lamb stew meat (may substitute chicken or beef)": {
+  "quantity": 1.5,
+  "unit": "pound",
+  "ingredient": "lamb stew meat",
+  "alternatives": []
+ },
+ "1 ⁄2 cup evaporated cane sugar (or other sweetener to taste)": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "evaporated cane sugar",
+  "alternatives": []
+ },
+ "1-1.5 cups flour (bread or all purpose)": {
+  "quantity": 1,
+  "unit": "cup",
+  "ingredient": "flour",
+  "alternatives": []
+ },
+ "1-2 hot red chilies or any hot red pepper, fresh or dried": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "red chilies",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "any red pepper"
+   }
+  ]
+ },
+ "1-pound loaf day-old country or sourdough bread": {
+  "quantity": 1,
+  "unit": "pound",
+  "ingredient": "loaf day-old country",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "sourdough bread"
+   }
+  ]
+ },
+ "1.1 lb salmon fillet (½ inch thickness; I've used both firmer Sockeye or fatter Atlantic salmon for this recipe)": {
+  "quantity": 1.1,
+  "unit": "pound",
+  "ingredient": "salmon fillet",
+  "alternatives": []
+ },
+ "1.2 g baked soda or powdered kansui (more info on baked soda here)": {
+  "quantity": 1.2,
+  "unit": "gram",
+  "ingredient": "soda",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "powdered kansui"
+   }
+  ]
+ },
+ "1.25-1.5 litres of hot homemade chicken stock or hot water - you might want to add less or more depending on how soupy you like your dahl": {
+  "quantity": 25,
+  "unit": "liter",
+  "ingredient": "chicken stock",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "water"
+   }
+  ]
+ },
+ "1.2g baked soda, or powdered kansui (if using powdered kansui, use .5 g sodium carbonate, and .7 g potassium carbonate)": {
+  "quantity": 1.2,
+  "unit": "gram",
+  "ingredient": "soda",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "powdered kansui"
+   }
+  ]
+ },
+ "1.4 kg whole chicken, cut into pieces or chicken wings / drumsticks / boneless chicken thigh": {
+  "quantity": 1.4,
+  "unit": "kilogram",
+  "ingredient": "chicken",
+  "alternatives": [
+   {
+    "quantity": 1.4,
+    "unit": "kilogram",
+    "ingredient": "drumsticks"
+   },
+   {
+    "quantity": 1.4,
+    "unit": "kilogram",
+    "ingredient": "boneless chicken thigh"
+   }
+  ]
+ },
+ "1.5 Tbsp of Red Pepper or tomato paste": {
+  "quantity": 1.5,
+  "unit": "tablespoon",
+  "ingredient": "Red Pepper",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "tomato paste"
+   }
+  ]
+ },
+ "1.5 lb chicken backs, bones, thighs, or wings": {
+  "quantity": 1.5,
+  "unit": "pound",
+  "ingredient": "chicken backs",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "bones"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "thighs"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "wings"
+   }
+  ]
+ },
+ "1.5 tablespoons Sichuan peppercorns (powdered or finely ground, reserving 0.25 teaspoon for garnish at the end)": {
+  "quantity": 1.5,
+  "unit": "tablespoon",
+  "ingredient": "Sichuan peppercorns",
+  "alternatives": []
+ },
+ "1.5 tsp light soy sauce (or all purpose, not dark soy sauce Note 5)": {
+  "quantity": 1.5,
+  "unit": "teaspoon",
+  "ingredient": "light soy sauce",
+  "alternatives": []
+ },
+ "1/2 block of tofu, cubed (silken, medium, or firm, according to preference)": {
+  "quantity": 0.5,
+  "unit": "block",
+  "ingredient": "tofu",
+  "alternatives": []
+ },
+ "1/2 cup (115g) kosher or cooking salt (NOT table salt) (Note 2)": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "kosher salt",
+  "alternatives": [
+   {
+    "quantity": 115,
+    "unit": "gram",
+    "ingredient": null
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "cooking salt"
+   }
+  ]
+ },
+ "1/2 cup Pecorino (or Parm)": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "Pecorino",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Parm"
+   }
+  ]
+ },
+ "1/2 cup Vietnamese fish sauce (Ricker recommends Phu Quoc or Three Crabs brand)": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "Vietnamese fish sauce",
+  "alternatives": []
+ },
+ "1/2 cup bamboo shoots (strips or sliced)": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "bamboo shoots",
+  "alternatives": []
+ },
+ "1/2 cup canned low-sodium chicken broth or homemade stock": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "canned low-sodium chicken broth",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "stock"
+   }
+  ]
+ },
+ "1/2 cup cashews or other nuts": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "cashews",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "other nuts"
+   }
+  ]
+ },
+ "1/2 cup chopped pecans or other nuts, optional": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "pecans",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "other nuts"
+   }
+  ]
+ },
+ "1/2 cup crushed salted pretzel pieces (or other salty snack food)": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "pretzel pieces",
+  "alternatives": []
+ },
+ "1/2 cup green bell pepper (chopped, or a combination of red and green)": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "green bell pepper",
+  "alternatives": []
+ },
+ "1/2 cup homemade or store-bought low-sodium chicken stock": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "low-sodium chicken stock",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "store-bought low-sodium chicken stock"
+   }
+  ]
+ },
+ "1/2 cup pine nuts or peanuts, toasted": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "pine nuts",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "peanuts"
+   }
+  ]
+ },
+ "1/2 cup red pepper flakes for mild version or Thai chili flakes for spicy version": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "red pepper flakes for mild version",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Thai chili flakes for spicy version"
+   }
+  ]
+ },
+ "1/2 lb ground pork, beef, chicken or crumbled tofu": {
+  "quantity": 0.5,
+  "unit": "pound",
+  "ingredient": "pork",
+  "alternatives": []
+ },
+ "1/2 pound dried pinto or black beans": {
+  "quantity": 0.5,
+  "unit": "pound",
+  "ingredient": "pinto beans",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "black beans"
+   }
+  ]
+ },
+ "1/2 pound ground pork (or pork sausage)": {
+  "quantity": 0.5,
+  "unit": "pound",
+  "ingredient": "pork",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "pork sausage"
+   }
+  ]
+ },
+ "1/2 red or green bell pepper , cored, seeded, and finely chopped": {
+  "quantity": 0.5,
+  "unit": null,
+  "ingredient": "red bell pepper",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "green bell pepper"
+   }
+  ]
+ },
+ "1/2 tablespoon oil or butter": {
+  "quantity": 0.5,
+  "unit": "tablespoon",
+  "ingredient": "oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "butter"
+   }
+  ]
+ },
+ "1/2 teaspoon almond extract, or other flavor of your choice": {
+  "quantity": 0.5,
+  "unit": "teaspoon",
+  "ingredient": "almond extract",
+  "alternatives": []
+ },
+ "1/2 teaspoon cayenne pepper (or a dash of Tabasco sauce)": {
+  "quantity": 0.5,
+  "unit": "teaspoon",
+  "ingredient": "cayenne pepper",
+  "alternatives": []
+ },
+ "1/2 teaspoon coarse salt (sea or kosher), or to taste": {
+  "quantity": 0.5,
+  "unit": "teaspoon",
+  "ingredient": "coarse salt",
+  "alternatives": []
+ },
+ "1/2 teaspoon cracked black peppercorns, or to taste": {
+  "quantity": 0.5,
+  "unit": "teaspoon",
+  "ingredient": "black peppercorns",
+  "alternatives": []
+ },
+ "1/2 teaspoon instant espresso powder (or two tablespoons freshly-brewed espresso)": {
+  "quantity": 0.5,
+  "unit": "teaspoon",
+  "ingredient": "instant espresso powder",
+  "alternatives": []
+ },
+ "1/2 teaspoon salt (or more to taste)": {
+  "quantity": 0.5,
+  "unit": "teaspoon",
+  "ingredient": "salt",
+  "alternatives": []
+ },
+ "1/2 teaspoon salt (or to taste)": {
+  "quantity": 0.5,
+  "unit": "teaspoon",
+  "ingredient": "salt",
+  "alternatives": []
+ },
+ "1/2 tsp kosher or cooking salt , to taste (Note 2)": {
+  "quantity": 0.5,
+  "unit": "teaspoon",
+  "ingredient": "kosher salt",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "cooking salt"
+   }
+  ]
+ },
+ "1/2 tsp monosodium glutamate, OR": {
+  "quantity": 0.5,
+  "unit": "teaspoon",
+  "ingredient": "monosodium glutamate",
+  "alternatives": []
+ },
+ "1/2 tsp salt (or more)": {
+  "quantity": 0.5,
+  "unit": "teaspoon",
+  "ingredient": "salt",
+  "alternatives": []
+ },
+ "1/3 cup (or more) fresh lemon juice": {
+  "quantity": 0.333,
+  "unit": "cup",
+  "ingredient": "lemon juice",
+  "alternatives": []
+ },
+ "1/3 cup cherry juice - or other fruit juice": {
+  "quantity": 0.333,
+  "unit": "cup",
+  "ingredient": "cherry juice",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "other fruit juice"
+   }
+  ]
+ },
+ "1/3 cup creamy or crunchy salted natural peanut butter (use less for a less intense PB flavor)": {
+  "quantity": 0.333,
+  "unit": "cup",
+  "ingredient": "creamy peanut butter",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "crunchy natural peanut butter"
+   }
+  ]
+ },
+ "1/3 cup melted butter, unsalted or salted": {
+  "quantity": 0.333,
+  "unit": "cup",
+  "ingredient": "butter",
+  "alternatives": []
+ },
+ "1/3 cup mild honey (such as wildflower or alfalfa)": {
+  "quantity": 0.333,
+  "unit": "cup",
+  "ingredient": "mild honey",
+  "alternatives": []
+ },
+ "1/3 cup milk (2% or whole milk)": {
+  "quantity": 0.333,
+  "unit": "cup",
+  "ingredient": "milk",
+  "alternatives": []
+ },
+ "1/3 cup olive oil (or avocado, or grapeseed oil)": {
+  "quantity": 0.333,
+  "unit": "cup",
+  "ingredient": "olive oil",
+  "alternatives": []
+ },
+ "1/3 cup pecans or walnuts": {
+  "quantity": 0.333,
+  "unit": "cup",
+  "ingredient": "pecans",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "walnuts"
+   }
+  ]
+ },
+ "1/4 Rennet Tablet, OR": {
+  "quantity": 0.25,
+  "unit": null,
+  "ingredient": "Rennet Tablet",
+  "alternatives": []
+ },
+ "1/4 cup coarsely chopped fresh herbs, such as parsley, basil, oregano, dill, and/or cilantro": {
+  "quantity": 0.25,
+  "unit": "cup",
+  "ingredient": "herbs",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "cilantro"
+   }
+  ]
+ },
+ "1/4 cup fresh Italian (flat-leaf) parsley or fresh cilantro, finely chopped": {
+  "quantity": 0.25,
+  "unit": "cup",
+  "ingredient": "Italian parsley",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "cilantro"
+   }
+  ]
+ },
+ "1/4 cup hot chicken or veggie broth": {
+  "quantity": 0.25,
+  "unit": "cup",
+  "ingredient": "chicken broth",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "veggie broth"
+   }
+  ]
+ },
+ "1/4 cup lard, duck fat or vegetable oil": {
+  "quantity": 0.25,
+  "unit": "cup",
+  "ingredient": "lard",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "duck fat"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable oil"
+   }
+  ]
+ },
+ "1/4 cup maple syrup (or agave nectar)": {
+  "quantity": 0.25,
+  "unit": "cup",
+  "ingredient": "maple syrup",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "agave nectar"
+   }
+  ]
+ },
+ "1/4 cup mirin or sake + 1 tablespoon sugar": {
+  "quantity": 0.25,
+  "unit": "cup",
+  "ingredient": "mirin",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "sake + sugar"
+   }
+  ]
+ },
+ "1/4 cup of Liquid Smoke (either Hickory or Mesquite is fine)": {
+  "quantity": 0.25,
+  "unit": "cup",
+  "ingredient": "Liquid Smoke",
+  "alternatives": []
+ },
+ "1/4 cup pumpkin or squash seeds (pepitas)": {
+  "quantity": 0.25,
+  "unit": "cup",
+  "ingredient": "pumpkin seeds",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "squash seeds"
+   }
+  ]
+ },
+ "1/4 teaspoon (or more) ground cumin": {
+  "quantity": 0.25,
+  "unit": "teaspoon",
+  "ingredient": "cumin",
+  "alternatives": []
+ },
+ "1/4 teaspoon Cutting Edge Cultures - or ½ cup of kefir whey": {
+  "quantity": 0.25,
+  "unit": "teaspoon",
+  "ingredient": "Cutting Edge Cultures",
+  "alternatives": [
+   {
+    "quantity": 0.5,
+    "unit": "cup",
+    "ingredient": "kefir whey"
+   }
+  ]
+ },
+ "1/4 teaspoon cayenne pepper, or to taste": {
+  "quantity": 0.25,
+  "unit": "teaspoon",
+  "ingredient": "cayenne pepper",
+  "alternatives": []
+ },
+ "1/4 teaspoon kosher or sea salt": {
+  "quantity": 0.25,
+  "unit": "teaspoon",
+  "ingredient": "kosher salt",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "sea salt"
+   }
+  ]
+ },
+ "1/4 teaspoon red pepper flakes OR": {
+  "quantity": 0.25,
+  "unit": "teaspoon",
+  "ingredient": "red pepper flakes",
+  "alternatives": []
+ },
+ "1/4 tsp chili powder (or more, to taste)": {
+  "quantity": 0.25,
+  "unit": "teaspoon",
+  "ingredient": "chili powder",
+  "alternatives": []
+ },
+ "1/8 teaspoon ground cayenne, or to taste": {
+  "quantity": 0.125,
+  "unit": "teaspoon",
+  "ingredient": "cayenne",
+  "alternatives": []
+ },
+ "10 ounces raw unsalted cashews (Almonds, pecans or mixed nuts are good substitutes.)": {
+  "quantity": 10,
+  "unit": "ounce",
+  "ingredient": "cashews",
+  "alternatives": []
+ },
+ "10-15 cloves garlic (or a full head - quartered)": {
+  "quantity": 10,
+  "unit": "clove",
+  "ingredient": "garlic",
+  "alternatives": []
+ },
+ "100 g (½ cup) golden caster sugar - or superfine sugar": {
+  "quantity": 100,
+  "unit": "gram",
+  "ingredient": "golden caster sugar",
+  "alternatives": [
+   {
+    "quantity": 0.5,
+    "unit": "cup",
+    "ingredient": null
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "superfine sugar"
+   }
+  ]
+ },
+ "100 g Mature Cheddar cheese (grated - or to taste)": {
+  "quantity": 100,
+  "unit": "gram",
+  "ingredient": "Mature Cheddar cheese",
+  "alternatives": []
+ },
+ "100g Vietnamese mint, finely chopped (or normal mint)": {
+  "quantity": 100,
+  "unit": "gram",
+  "ingredient": "Vietnamese mint",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "normal mint"
+   }
+  ]
+ },
+ "100g linguine or Iranian reshteh noodles": {
+  "quantity": 100,
+  "unit": "gram",
+  "ingredient": "linguine",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Iranian reshteh noodles"
+   }
+  ]
+ },
+ "100g milk,  whole or lowfat - very slightly warmed": {
+  "quantity": 100,
+  "unit": "gram",
+  "ingredient": "milk",
+  "alternatives": []
+ },
+ "100g sultanas or raisins": {
+  "quantity": 100,
+  "unit": "gram",
+  "ingredient": "sultanas",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "raisins"
+   }
+  ]
+ },
+ "115g golden syrup, or clear honey": {
+  "quantity": 115,
+  "unit": "gram",
+  "ingredient": "golden syrup",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "clear honey"
+   }
+  ]
+ },
+ "115g maple syrup or honey": {
+  "quantity": 115,
+  "unit": "gram",
+  "ingredient": "maple syrup",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "honey"
+   }
+  ]
+ },
+ "12 ounces (340g) cooked linguiça or other garlicky pork sausage, cut into 1/4- to 1/2-inch slices (see note)": {
+  "quantity": 12,
+  "unit": "ounce",
+  "ingredient": "linguiça",
+  "alternatives": [
+   {
+    "quantity": 340,
+    "unit": "gram",
+    "ingredient": null
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "other garlicky pork sausage"
+   }
+  ]
+ },
+ "12 ounces Beef Broth (or fresh water)": {
+  "quantity": 12,
+  "unit": "ounce",
+  "ingredient": "Beef Broth",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "water"
+   }
+  ]
+ },
+ "12 ounces cherry or grape tomatoes, halved or quartered if large": {
+  "quantity": 12,
+  "unit": "ounce",
+  "ingredient": "cherry tomatoes",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "grape tomatoes"
+   }
+  ]
+ },
+ "12 ounces dried narrow rice sticks or pad Thai-style noodles": {
+  "quantity": 12,
+  "unit": "ounce",
+  "ingredient": "narrow rice sticks",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "pad Thai-style noodles"
+   }
+  ]
+ },
+ "120g Taleggio, or similar semi-soft cheese": {
+  "quantity": 120,
+  "unit": "gram",
+  "ingredient": "Taleggio",
+  "alternatives": []
+ },
+ "125 g polenta (or fine cornmeal)": {
+  "quantity": 125,
+  "unit": "gram",
+  "ingredient": "polenta",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "fine cornmeal"
+   }
+  ]
+ },
+ "125 millilitres tia maria or other coffee liqueur": {
+  "quantity": 125,
+  "unit": "milliliter",
+  "ingredient": "tia maria",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "other coffee liqueur"
+   }
+  ]
+ },
+ "125 ml heavy or sour cream": {
+  "quantity": 125,
+  "unit": "milliliter",
+  "ingredient": "heavy cream",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "sour cream"
+   }
+  ]
+ },
+ "14 g beeswax, grated or pastilles": {
+  "quantity": 14,
+  "unit": "gram",
+  "ingredient": "beeswax",
+  "alternatives": []
+ },
+ "14 g shea or mango butter": {
+  "quantity": 14,
+  "unit": "gram",
+  "ingredient": "shea butter",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "mango butter"
+   }
+  ]
+ },
+ "14 g tahini or nerigoma": {
+  "quantity": 14,
+  "unit": "gram",
+  "ingredient": "tahini",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "nerigoma"
+   }
+  ]
+ },
+ "140 g onion (pureed in a food processor, or grated finely (around one half of an onion))": {
+  "quantity": 140,
+  "unit": "gram",
+  "ingredient": "onion",
+  "alternatives": []
+ },
+ "145 grams brown sugar (I use dark here; either light or dark work)": {
+  "quantity": 145,
+  "unit": "gram",
+  "ingredient": "brown sugar",
+  "alternatives": []
+ },
+ "14g Baker's Special Dry Milk or nonfat dry milk": {
+  "quantity": 14,
+  "unit": "gram",
+  "ingredient": "Baker's Special Milk",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "nonfat milk"
+   }
+  ]
+ },
+ "14g olive oil or vegetable oil": {
+  "quantity": 14,
+  "unit": "gram",
+  "ingredient": "olive oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable oil"
+   }
+  ]
+ },
+ "15 g fine sea salt or table salt": {
+  "quantity": 15,
+  "unit": "gram",
+  "ingredient": "fine sea salt",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "table salt"
+   }
+  ]
+ },
+ "15-20 cooked Brussels sprouts, sliced, or leftover boiled cabbage, shredded": {
+  "quantity": 15,
+  "unit": null,
+  "ingredient": "Brussels sprouts",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "cabbage"
+   }
+  ]
+ },
+ "150 ml yoghurt, crème fraîche, or sour cream": {
+  "quantity": 150,
+  "unit": "milliliter",
+  "ingredient": "yoghurt",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "crème fraîche"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "sour cream"
+   }
+  ]
+ },
+ "150g ground chuck or sirloin": {
+  "quantity": 150,
+  "unit": "gram",
+  "ingredient": "chuck",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "sirloin"
+   }
+  ]
+ },
+ "150g jaggery (or soft dark brown sugar, see notes below)": {
+  "quantity": 150,
+  "unit": "gram",
+  "ingredient": "jaggery",
+  "alternatives": []
+ },
+ "150g pineapple (fresh, canned or frozen)": {
+  "quantity": 150,
+  "unit": "gram",
+  "ingredient": "pineapple",
+  "alternatives": []
+ },
+ "156g sourdough starter, ripe (fed) or discard": {
+  "quantity": 156,
+  "unit": "gram",
+  "ingredient": "sourdough starter",
+  "alternatives": []
+ },
+ "157 milliliters (147 grams) NESTLÉ® CARNATION® Evaporated Milk (or substitute with equal amount Lactose-Free or Almond Cooking Milk)": {
+  "quantity": 157,
+  "unit": "milliliter",
+  "ingredient": "NESTLÉ® CARNATION® Evaporated Milk",
+  "alternatives": [
+   {
+    "quantity": 147,
+    "unit": "gram",
+    "ingredient": null
+   }
+  ]
+ },
+ "15g baking soda OR": {
+  "quantity": 15,
+  "unit": "gram",
+  "ingredient": "baking soda",
+  "alternatives": []
+ },
+ "15ml lard, or vegetable oil": {
+  "quantity": 15,
+  "unit": "milliliter",
+  "ingredient": "lard",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable oil"
+   }
+  ]
+ },
+ "16 ounces dry navy or pinto beans": {
+  "quantity": 16,
+  "unit": "ounce",
+  "ingredient": "navy beans",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "pinto beans"
+   }
+  ]
+ },
+ "160g (5.5oz, or 1 rounded cup) flour": {
+  "quantity": 160,
+  "unit": "gram",
+  "ingredient": "flour",
+  "alternatives": [
+   {
+    "quantity": 5.5,
+    "unit": "ounce",
+    "ingredient": null
+   },
+   {
+    "quantity": 1,
+    "unit": "cup",
+    "ingredient": "rounded"
+   }
+  ]
+ },
+ "170 grams semisweet or bittersweet chocolate chunks or chips": {
+  "quantity": 170,
+  "unit": "gram",
+  "ingredient": "semisweet chocolate chunks",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "bittersweet chocolate chunks"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "chips"
+   }
+  ]
+ },
+ "175 grams filtered or mineral water": {
+  "quantity": 175,
+  "unit": "gram",
+  "ingredient": "filtered",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "mineral water"
+   }
+  ]
+ },
+ "18 grams Diamond Crystal Kosher salt or 1 tablespoon fine sea salt": {
+  "quantity": 18,
+  "unit": "gram",
+  "ingredient": "Diamond Crystal Kosher salt",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "tablespoon",
+    "ingredient": "fine sea salt"
+   }
+  ]
+ },
+ "180 g tezukuri or mugi miso (I use Yamabuki Tezukuri)": {
+  "quantity": 180,
+  "unit": "gram",
+  "ingredient": "tezukuri",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "mugi miso"
+   }
+  ]
+ },
+ "18g malted milk powder or non-diastatic malt powder": {
+  "quantity": 18,
+  "unit": "gram",
+  "ingredient": "malted milk powder",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "non-diastatic malt powder"
+   }
+  ]
+ },
+ "1g Cumin or caraway": {
+  "quantity": 1,
+  "unit": "gram",
+  "ingredient": "Cumin",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "caraway"
+   }
+  ]
+ },
+ "1g egg white powder OR": {
+  "quantity": 1,
+  "unit": "gram",
+  "ingredient": "egg white powder",
+  "alternatives": []
+ },
+ "1kg (1lb 4oz) cherries, fresh or frozen, pitted (see intro)": {
+  "quantity": 1,
+  "unit": "kilogram",
+  "ingredient": "cherries",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "pound",
+    "ingredient": "oz"
+   }
+  ]
+ },
+ "1l vodka (or neutral spirit)": {
+  "quantity": 1,
+  "unit": "liter",
+  "ingredient": "vodka",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "neutral spirit"
+   }
+  ]
+ },
+ "1tbsp shaoxing wine, dry sherry or rice wine": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "shaoxing wine",
+  "alternatives": []
+ },
+ "1   tablespoon minced fresh oregano or 1 teaspoon dried": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "oregano",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "teaspoon",
+    "ingredient": "dried oregano"
+   }
+  ]
+ },
+ "1¼ cups neutral oil (like vegetable or canola)": {
+  "quantity": 1.25,
+  "unit": "cup",
+  "ingredient": "neutral oil",
+  "alternatives": []
+ },
+ "1½ lb. boneless lamb shoulder or beef chuck roast, cut into 2\" pieces, patted dry": {
+  "quantity": 1.5,
+  "unit": "pound",
+  "ingredient": "boneless lamb shoulder",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "beef chuck roast"
+   }
+  ]
+ },
+ "1½ lb. ripe or canned tomatoes, peeled, seeded and chopped (i just used canned diced and pureed the whole lot)": {
+  "quantity": 1.5,
+  "unit": "pound",
+  "ingredient": "canned tomatoes",
+  "alternatives": []
+ },
+ "1¾ teaspoons instant or rapid-rise yeast": {
+  "quantity": 1.75,
+  "unit": "teaspoon",
+  "ingredient": "instant yeast",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "rapid-rise yeast"
+   }
+  ]
+ },
+ "1⁄2 teaspoon ground cumin, or to taste": {
+  "quantity": 0.5,
+  "unit": "teaspoon",
+  "ingredient": "cumin",
+  "alternatives": []
+ },
+ "1⅓ cups raw couscous, or quinoa or 3 cups cooked": {
+  "quantity": 1.333,
+  "unit": "cup",
+  "ingredient": "couscous",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "quinoa"
+   },
+   {
+    "quantity": 3,
+    "unit": "cup",
+    "ingredient": "cooked couscous"
+   }
+  ]
+ },
+ "2 (1-lb) Muscovy or Moulard duck breast halves with skin": {
+  "quantity": 2,
+  "unit": "pound",
+  "ingredient": "Muscovy",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "pound",
+    "ingredient": null
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Moulard duck breast halves with skin"
+   }
+  ]
+ },
+ "2 1/2 cups chicken or vegetable stock": {
+  "quantity": 2.5,
+  "unit": "cup",
+  "ingredient": "chicken stock",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable stock"
+   }
+  ]
+ },
+ "2 1/2 cups chicken stock, or as needed": {
+  "quantity": 2.5,
+  "unit": "cup",
+  "ingredient": "chicken stock",
+  "alternatives": []
+ },
+ "2 1/2 teaspoons instant yeast (rapid-rise or bread machine yeast)": {
+  "quantity": 2.5,
+  "unit": "teaspoon",
+  "ingredient": "instant yeast",
+  "alternatives": []
+ },
+ "2 1/4 cups ice-cold water -- or more as needed": {
+  "quantity": 2.25,
+  "unit": "cup",
+  "ingredient": "water",
+  "alternatives": []
+ },
+ "2 1/4 teaspoons active dry yeast or instant yeast": {
+  "quantity": 2.25,
+  "unit": "teaspoon",
+  "ingredient": "active yeast",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "instant yeast"
+   }
+  ]
+ },
+ "2 Tbsp gluten-free tamari (or soy sauce if not GF)": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "gluten-free tamari",
+  "alternatives": []
+ },
+ "2 Tbsp salted creamy peanut (or almond, cashew, or sunbutter)": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "creamy peanut",
+  "alternatives": []
+ },
+ "2 Tbsp. mustard powder, garlic powder, finely grated Parmesan, or dried herbs (optional)": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "mustard powder",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "garlic powder"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Parmesan"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "herbs"
+   }
+  ]
+ },
+ "2 branches of fresh marjoram or 1 1/2 teaspoons dried": {
+  "quantity": 2,
+  "unit": null,
+  "ingredient": "branches of marjoram",
+  "alternatives": [
+   {
+    "quantity": 1.5,
+    "unit": "teaspoon",
+    "ingredient": "dried branches of marjoram"
+   }
+  ]
+ },
+ "2 corn-on-the-cobs OR": {
+  "quantity": 2,
+  "unit": null,
+  "ingredient": "corn-on-the-cobs",
+  "alternatives": []
+ },
+ "2 cups (475 ml) dry white or red wine": {
+  "quantity": 2,
+  "unit": "cup",
+  "ingredient": "white wine",
+  "alternatives": [
+   {
+    "quantity": 475,
+    "unit": "milliliter",
+    "ingredient": null
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "red wine"
+   }
+  ]
+ },
+ "2 cups (about 8 ounces) grated Gruyere or 1 1/4 cups (about 5 ounces) grated pecorino Romano": {
+  "quantity": 2,
+  "unit": "cup",
+  "ingredient": "Gruyere",
+  "alternatives": [
+   {
+    "quantity": 8,
+    "unit": "ounce",
+    "ingredient": "about 8 ounces"
+   },
+   {
+    "quantity": 1.25,
+    "unit": "cup",
+    "ingredient": "pecorino Romano"
+   }
+  ]
+ },
+ "2 cups chicken stock (or vegetable stock)": {
+  "quantity": 2,
+  "unit": "cup",
+  "ingredient": "chicken stock",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable stock"
+   }
+  ]
+ },
+ "2 cups green onion, finely chopped or scallion": {
+  "quantity": 2,
+  "unit": "cup",
+  "ingredient": "green onion",
+  "alternatives": []
+ },
+ "2 cups high-proof rye, or more as needed": {
+  "quantity": 2,
+  "unit": "cup",
+  "ingredient": "high-proof rye",
+  "alternatives": []
+ },
+ "2 cups light stock, chicken or vegetable or game": {
+  "quantity": 2,
+  "unit": "cup",
+  "ingredient": "light stock",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "chicken"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "game"
+   }
+  ]
+ },
+ "2 cups milk, or more": {
+  "quantity": 2,
+  "unit": "cup",
+  "ingredient": "milk",
+  "alternatives": []
+ },
+ "2 cups of anchovy stock (or chicken or beef broth)": {
+  "quantity": 2,
+  "unit": "cup",
+  "ingredient": "anchovy stock",
+  "alternatives": []
+ },
+ "2 cups pearled farro (or semi-pearled)": {
+  "quantity": 2,
+  "unit": "cup",
+  "ingredient": "pearled farro",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "semi-pearled"
+   }
+  ]
+ },
+ "2 cups piima milk (page 83) or kefir (page 86)": {
+  "quantity": 2,
+  "unit": "cup",
+  "ingredient": "piima milk",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "kefir"
+   }
+  ]
+ },
+ "2 cups shredded fresh smoked mozzarella or smoked sharp white cheddar (about 3/4 pound)": {
+  "quantity": 2,
+  "unit": "cup",
+  "ingredient": "smoked mozzarella",
+  "alternatives": [
+   {
+    "quantity": 0.75,
+    "unit": "pound",
+    "ingredient": "about 3"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "smoked sharp white cheddar"
+   }
+  ]
+ },
+ "2 cups water or chicken broth": {
+  "quantity": 2,
+  "unit": "cup",
+  "ingredient": "water",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "chicken broth"
+   }
+  ]
+ },
+ "2 cups water or milk": {
+  "quantity": 2,
+  "unit": "cup",
+  "ingredient": "water",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "milk"
+   }
+  ]
+ },
+ "2 cups white wine or vermouth": {
+  "quantity": 2,
+  "unit": "cup",
+  "ingredient": "white wine",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vermouth"
+   }
+  ]
+ },
+ "2 cups wood chips or chunks (preferably hickory or cherry), soaked for 1 hour in water to cover, then drained Vertical chicken roaster (optional)": {
+  "quantity": 2,
+  "unit": "cup",
+  "ingredient": "wood chips",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "chunks"
+   }
+  ]
+ },
+ "2 dried chipotles or chipotles in adobo": {
+  "quantity": 2,
+  "unit": null,
+  "ingredient": "chipotles",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "chipotles in adobo"
+   }
+  ]
+ },
+ "2 eggs (soft boiled or pan-fried)": {
+  "quantity": 2,
+  "unit": null,
+  "ingredient": "eggs",
+  "alternatives": []
+ },
+ "2 eschallots (roughly sliced - or 1 brown onion, roughly sliced)": {
+  "quantity": 2,
+  "unit": null,
+  "ingredient": "eschallots",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": null,
+    "ingredient": "brown onion"
+   }
+  ]
+ },
+ "2 eschallots, or 1/2 small onion, roughly chopped": {
+  "quantity": 2,
+  "unit": null,
+  "ingredient": "eschallots",
+  "alternatives": [
+   {
+    "quantity": 0.5,
+    "unit": null,
+    "ingredient": "onion"
+   }
+  ]
+ },
+ "2 g peppermint essential oil or other essential oils of choice": {
+  "quantity": 2,
+  "unit": "gram",
+  "ingredient": "peppermint essential oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "other essential oils of choice"
+   }
+  ]
+ },
+ "2 g tobanjan (or Chinese doubanjiang)": {
+  "quantity": 2,
+  "unit": "gram",
+  "ingredient": "tobanjan",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Chinese doubanjiang"
+   }
+  ]
+ },
+ "2 grams instant or “rapid rise” yeast": {
+  "quantity": 2,
+  "unit": "gram",
+  "ingredient": "instant yeast",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "rapid rise” yeast"
+   }
+  ]
+ },
+ "2 heaped tablespoons sun-dried tomato purée , or 6 sun-dried tomatoes blitzed in a blender": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "heapedsun-dried tomato purée",
+  "alternatives": [
+   {
+    "quantity": 6,
+    "unit": null,
+    "ingredient": "sun-dried tomatoes blitzed in a blender"
+   }
+  ]
+ },
+ "2 heaping spoonfuls of natto, or to taste": {
+  "quantity": 2,
+  "unit": null,
+  "ingredient": "heaping spoonfuls of natto",
+  "alternatives": []
+ },
+ "2 kg washed apple ( they don’t need peeling or coring just cut into eighths or quarters depending on the size of the apple, making sure that you cut out any bruised or damaged bits of the apples as you go, so it’s 2kg weight of prepared apple in total.)": {
+  "quantity": 2,
+  "unit": "kilogram",
+  "ingredient": "washed apple",
+  "alternatives": []
+ },
+ "2 large limes or lemons - juice the first and save the second and cut into wedges for serving": {
+  "quantity": 2,
+  "unit": null,
+  "ingredient": "limes",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "lemons"
+   }
+  ]
+ },
+ "2 large sausages (fat ones such as botifarra, or good-quality Toulouse sausages, cut into chunky pieces)": {
+  "quantity": 2,
+  "unit": null,
+  "ingredient": "sausages",
+  "alternatives": []
+ },
+ "2 lb fresh pork hock or pork bones": {
+  "quantity": 2,
+  "unit": "pound",
+  "ingredient": "pork hock",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "pork bones"
+   }
+  ]
+ },
+ "2 litres ham stock, or 1 ham bone or 150g chopped streaky bacon and 2 litres chicken stock (or water)": {
+  "quantity": 2,
+  "unit": "liter",
+  "ingredient": "ham stock",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": null,
+    "ingredient": "ham bone"
+   },
+   {
+    "quantity": 150,
+    "unit": "gram",
+    "ingredient": "streaky bacon and 2 litres chicken stock"
+   }
+  ]
+ },
+ "2 litres of Apple Juice (NOTE: you can halve this or even just reduce to 2 cups. I just like to use the full bottle so ALL the meat gets infused)": {
+  "quantity": 2,
+  "unit": "liter",
+  "ingredient": "Apple Juice",
+  "alternatives": []
+ },
+ "2 onions, OR": {
+  "quantity": 2,
+  "unit": null,
+  "ingredient": "onions",
+  "alternatives": []
+ },
+ "2 ounces (60g) feta or Cotija cheese, finely crumbled": {
+  "quantity": 2,
+  "unit": "ounce",
+  "ingredient": "feta",
+  "alternatives": [
+   {
+    "quantity": 60,
+    "unit": "gram",
+    "ingredient": null
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Cotija cheese"
+   }
+  ]
+ },
+ "2 oz Chinese preserved mustard green, chopped (You can omit this or substitute with any pickled mustard green or kimchi – after washing)": {
+  "quantity": 2,
+  "unit": "ounce",
+  "ingredient": "Chinese p mustard green",
+  "alternatives": []
+ },
+ "2 portions fresh egg noodles or spaghetti": {
+  "quantity": 2,
+  "unit": "serving",
+  "ingredient": "egg noodles",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "spaghetti"
+   }
+  ]
+ },
+ "2 pounds boneless blade-end loin or sirloin pork roast": {
+  "quantity": 2,
+  "unit": "pound",
+  "ingredient": "boneless blade-end loin",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "sirloin pork roast"
+   }
+  ]
+ },
+ "2 pounds chicken wing tips, bones or chicken feet": {
+  "quantity": 2,
+  "unit": "pound",
+  "ingredient": "chicken wing tips",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "bones"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "chicken feet"
+   }
+  ]
+ },
+ "2 pounds chicken wings or drumsticks": {
+  "quantity": 2,
+  "unit": "pound",
+  "ingredient": "chicken wings",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "drumsticks"
+   }
+  ]
+ },
+ "2 pounds dried or fresh pasta, preferably pappardelle, tagliatelle, or penne": {
+  "quantity": 2,
+  "unit": "pound",
+  "ingredient": "pasta",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "fresh pasta"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "penne"
+   }
+  ]
+ },
+ "2 pounds of napa cabbage (or chard)": {
+  "quantity": 2,
+  "unit": "pound",
+  "ingredient": "napa cabbage",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "chard"
+   }
+  ]
+ },
+ "2 quarts duck or vegetable stock": {
+  "quantity": 2,
+  "unit": "quart",
+  "ingredient": "duck stock",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable stock"
+   }
+  ]
+ },
+ "2 small cinnamon sticks, crushed or broken into pieces": {
+  "quantity": 2,
+  "unit": "stick",
+  "ingredient": "cinnamon",
+  "alternatives": []
+ },
+ "2 small or 1 large cucumber, peeled unless garden fresh, seeded, and diced": {
+  "quantity": 2,
+  "unit": null,
+  "ingredient": "cucumber",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": null,
+    "ingredient": "cucumber"
+   }
+  ]
+ },
+ "2 sprigs fresh epazote or oregano (see note)": {
+  "quantity": 2,
+  "unit": null,
+  "ingredient": "sprigs epazote",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "oregano"
+   }
+  ]
+ },
+ "2 sprigs mitsuba (Japanese parsley - trefoil, or ⅛ scallion, cut into small pieces)": {
+  "quantity": 2,
+  "unit": null,
+  "ingredient": "sprigs mitsuba",
+  "alternatives": [
+   {
+    "quantity": 0.125,
+    "unit": null,
+    "ingredient": "scallion"
+   }
+  ]
+ },
+ "2 tablespoons (30 ml) Vietnamese or Thai fish sauce, such as Red Boat": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "Vietnamese fish sauce",
+  "alternatives": [
+   {
+    "quantity": 30,
+    "unit": "milliliter",
+    "ingredient": null
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Thai fish sauce"
+   }
+  ]
+ },
+ "2 tablespoons All-Purpose Barbecue Rub (see Step 2, below - or your favorite commercial rub)": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "All-Purpose Barbecue Rub",
+  "alternatives": []
+ },
+ "2 tablespoons Chinese rice wine (preferably Shaoxing) or medium-dry Sherry": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "Chinese rice wine",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "medium-dry Sherry"
+   }
+  ]
+ },
+ "2 tablespoons Japanese or Korean soy sauce": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "Japanese soy sauce",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Korean soy sauce"
+   }
+  ]
+ },
+ "2 tablespoons bacon drippings (or oil)": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "bacon drippings",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "oil"
+   }
+  ]
+ },
+ "2 tablespoons brown sugar, or more to taste": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "brown sugar",
+  "alternatives": []
+ },
+ "2 tablespoons butter, ghee, coconut oil, lard, beef tallow, chicken fat or duck fat": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "butter",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "ghee"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "coconut oil"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "lard"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "beef tallow"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "chicken fat"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "duck fat"
+   }
+  ]
+ },
+ "2 tablespoons canola or vegetable oil": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "canola oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable oil"
+   }
+  ]
+ },
+ "2 tablespoons chopped cilantro or chives": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "cilantro",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "chives"
+   }
+  ]
+ },
+ "2 tablespoons chopped scallion or finely diced shallot": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "scallion",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "shallot"
+   }
+  ]
+ },
+ "2 tablespoons coarse salt, poppy seeds, or sesame seeds , (optional)": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "coarse salt",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "poppy seeds"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "sesame seeds"
+   }
+  ]
+ },
+ "2 tablespoons lemon (or yuzu) juice": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "lemon juice",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "yuzu"
+   }
+  ]
+ },
+ "2 tablespoons maltose or honey": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "maltose",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "honey"
+   }
+  ]
+ },
+ "2 tablespoons neutral oil, such as canola or peanut": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "neutral oil",
+  "alternatives": []
+ },
+ "2 tablespoons of sugar (or use sugar, honey, maple syrup or stevia extract to taste)": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "sugar",
+  "alternatives": []
+ },
+ "2 tablespoons olive oil, or more if needed": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "olive oil",
+  "alternatives": []
+ },
+ "2 tablespoons rock sugar or raw sugar, plus more to taste": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "rock sugar",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "sugar"
+   }
+  ]
+ },
+ "2 tablespoons tamari or dark soy sauce": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "tamari",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "dark soy sauce"
+   }
+  ]
+ },
+ "2 tablespoons virgin coconut oil or extra-virgin olive oil": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "virgin coconut oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "extra-virgin olive oil"
+   }
+  ]
+ },
+ "2 tablespoons wine vinegar or to taste": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "wine vinegar",
+  "alternatives": []
+ },
+ "2 tbs sugar or as required": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "sugar",
+  "alternatives": []
+ },
+ "2 tbsp Korean chilli powder (mild or hot, as you prefer)": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "Korean chilli powder",
+  "alternatives": []
+ },
+ "2 tbsp Korean or Japanese mayonnaise, to serve": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "Korean mayonnaise",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Japanese mayonnaise"
+   }
+  ]
+ },
+ "2 tbsp Yibin yacai or Tianjin preserved vegetable, rinsed and squeezed dry": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "Yibin yacai",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Tianjin p vegetable"
+   }
+  ]
+ },
+ "2 tbsp honey or mul yut": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "honey",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "mul yut"
+   }
+  ]
+ },
+ "2 tbsp lime juice (or other tart citrus juice)": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "lime juice",
+  "alternatives": []
+ },
+ "2 tbsp of ale, or beer": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "ale",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "beer"
+   }
+  ]
+ },
+ "2 tbsp oil, or dripping": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "dripping"
+   }
+  ]
+ },
+ "2 tbsp palm sugar ground/shaved from block (or approx 1tbsp brown sugar)": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "palm sugar /shaved from block",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "tablespoon",
+    "ingredient": "brown sugar"
+   }
+  ]
+ },
+ "2 tbsp rendered chicken fat (or other oil)": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "rendered chicken fat",
+  "alternatives": []
+ },
+ "2 tbsp sweet bean sauce or hoisin sauce": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "sweet bean sauce",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "hoisin sauce"
+   }
+  ]
+ },
+ "2 tbsp tahini (preferred made with toasted sesame seeds) or peanut butter https://amzn.to/332nJVk": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "tahini",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "peanut butter https://amzn.to/nJVk"
+   }
+  ]
+ },
+ "2 tbsp. demerara or light brown sugar": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "demerara sugar",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "light brown sugar"
+   }
+  ]
+ },
+ "2 teaspoons (8g) Diamond Crystal kosher salt; for table salt, use about half as much by volume or the same weight": {
+  "quantity": 2,
+  "unit": "teaspoon",
+  "ingredient": "Diamond Crystal kosher salt; for table salt",
+  "alternatives": [
+   {
+    "quantity": 8,
+    "unit": "gram",
+    "ingredient": null
+   }
+  ]
+ },
+ "2 teaspoons (8g) Diamond Crystal kosher salt; for table salt, use about half as much by volume or the same weight (plus more for sprinkling, if desired)": {
+  "quantity": 2,
+  "unit": "teaspoon",
+  "ingredient": "Diamond Crystal kosher salt; for table salt",
+  "alternatives": [
+   {
+    "quantity": 8,
+    "unit": "gram",
+    "ingredient": null
+   }
+  ]
+ },
+ "2 teaspoons Diamond Crystal kosher salt or 1 teaspoon table salt (4g)": {
+  "quantity": 2,
+  "unit": "teaspoon",
+  "ingredient": "Diamond Crystal kosher salt",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "teaspoon",
+    "ingredient": "table salt"
+   }
+  ]
+ },
+ "2 teaspoons King Arthur Pure Vanilla Extract or vanilla bean paste": {
+  "quantity": 2,
+  "unit": "teaspoon",
+  "ingredient": "King Arthur Pure Vanilla Extract",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vanilla bean paste"
+   }
+  ]
+ },
+ "2 teaspoons black or plain sesame seeds, plus more for garnish": {
+  "quantity": 2,
+  "unit": "teaspoon",
+  "ingredient": "black seeds",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "plain sesame seeds"
+   }
+  ]
+ },
+ "2 teaspoons brown (or white) sugar": {
+  "quantity": 2,
+  "unit": "teaspoon",
+  "ingredient": "brown sugar",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "white"
+   }
+  ]
+ },
+ "2 teaspoons kosher salt (or more or less to your taste)": {
+  "quantity": 2,
+  "unit": "teaspoon",
+  "ingredient": "kosher salt",
+  "alternatives": []
+ },
+ "2 teaspoons lard (or vegetable shortening, at room temperature)": {
+  "quantity": 2,
+  "unit": "teaspoon",
+  "ingredient": "lard",
+  "alternatives": []
+ },
+ "2 teaspoons molasses (optional; if you're not getting good skin, try reducing or eliminating this)": {
+  "quantity": 2,
+  "unit": "teaspoon",
+  "ingredient": "molasses",
+  "alternatives": []
+ },
+ "2 teaspoons salt (or to taste)": {
+  "quantity": 2,
+  "unit": "teaspoon",
+  "ingredient": "salt",
+  "alternatives": []
+ },
+ "2 to 3 tablespoons fresh lime or lemon juice to taste": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "lime juice",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "lemon juice"
+   }
+  ]
+ },
+ "2 to 3 teaspoon kosher salt, or to taste": {
+  "quantity": 2,
+  "unit": "teaspoon",
+  "ingredient": "kosher salt",
+  "alternatives": []
+ },
+ "2 to 3 tsp. dried dill (or 2 to 3 Tbs. freshly minced)": {
+  "quantity": 2,
+  "unit": "teaspoon",
+  "ingredient": "dill",
+  "alternatives": [
+   {
+    "quantity": 2,
+    "unit": "tablespoon",
+    "ingredient": "3 Tbs. freshly minced"
+   }
+  ]
+ },
+ "2 tsp Lao Gan Ma or FlyByJing chilli crisp oil, or to taste": {
+  "quantity": 2,
+  "unit": "teaspoon",
+  "ingredient": "Lao Gan Ma",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "FlyByJing chilli oil"
+   }
+  ]
+ },
+ "2 tsp lemon juice (or to taste)": {
+  "quantity": 2,
+  "unit": "teaspoon",
+  "ingredient": "lemon juice",
+  "alternatives": []
+ },
+ "2 tsp of Sugar or Honey": {
+  "quantity": 2,
+  "unit": "teaspoon",
+  "ingredient": "Sugar",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Honey"
+   }
+  ]
+ },
+ "2 tsp orange flower water or lemon juice": {
+  "quantity": 2,
+  "unit": "teaspoon",
+  "ingredient": "orange flower water",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "lemon juice"
+   }
+  ]
+ },
+ "2 tsp. fat (goose or bacon, melted)": {
+  "quantity": 2,
+  "unit": "teaspoon",
+  "ingredient": "fat",
+  "alternatives": []
+ },
+ "2 whole fresh bay leaves (or 3 whole dried bay leaves)": {
+  "quantity": 2,
+  "unit": null,
+  "ingredient": "bay leaves",
+  "alternatives": [
+   {
+    "quantity": 3,
+    "unit": null,
+    "ingredient": null
+   }
+  ]
+ },
+ "2 whole pasilla or guajillo chilies, seeds and stems removed": {
+  "quantity": 2,
+  "unit": null,
+  "ingredient": "pasilla",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "guajillo chilies"
+   }
+  ]
+ },
+ "2 x 250 g pack of microwavable jasmine or long-grain rice": {
+  "quantity": 500,
+  "unit": "pack",
+  "ingredient": "250 g of microwavable jasmine",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "long-grain rice"
+   }
+  ]
+ },
+ "2 ¼ cups tapioca flour, or more as needed": {
+  "quantity": 2.25,
+  "unit": "cup",
+  "ingredient": "tapioca flour",
+  "alternatives": []
+ },
+ "2 ½ Tbsp mulyeot or ssalyeot Korean corn syrup or rice syrup*": {
+  "quantity": 2.5,
+  "unit": "tablespoon",
+  "ingredient": "mulyeot",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "ssalyeot Korean corn syrup"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "rice syrup*"
+   }
+  ]
+ },
+ "2-3 lemons, juice from OR": {
+  "quantity": 2,
+  "unit": null,
+  "ingredient": "lemons",
+  "alternatives": []
+ },
+ "2-3 tablespoons lemon juice (lime juice or white vinegar)": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "lemon juice",
+  "alternatives": []
+ },
+ "2-4 eggs, large - fried or sunny-side up": {
+  "quantity": 2,
+  "unit": null,
+  "ingredient": "eggs",
+  "alternatives": []
+ },
+ "2-4 tbsp Korean chilli powder (gochugaru) or chilli flakes (or blend the 2)": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "Korean chilli powder",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "chilli flakes"
+   }
+  ]
+ },
+ "2.6kg preserving or granulated sugar": {
+  "quantity": 2.6,
+  "unit": "kilogram",
+  "ingredient": "preserving",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "granulated sugar"
+   }
+  ]
+ },
+ "2/3 cup barbecue sauce store-bought or homemade": {
+  "quantity": 0.667,
+  "unit": "cup",
+  "ingredient": "barbecue sauce",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "homemade barbecue sauce"
+   }
+  ]
+ },
+ "2/3 cup chicken broth (or water)": {
+  "quantity": 0.667,
+  "unit": "cup",
+  "ingredient": "chicken broth",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "water"
+   }
+  ]
+ },
+ "20 dried chillies, boiled, then soaked overnight. (or a mix of dry and fresh)": {
+  "quantity": 20,
+  "unit": null,
+  "ingredient": "chillies",
+  "alternatives": []
+ },
+ "200 g smoked pollack or haddock fillet": {
+  "quantity": 200,
+  "unit": "gram",
+  "ingredient": "smoked pollack",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "haddock fillet"
+   }
+  ]
+ },
+ "200 grams finely ground unseasoned bulk sausage meat, as lean as possible OR": {
+  "quantity": 200,
+  "unit": "gram",
+  "ingredient": "bulk sausage meat",
+  "alternatives": []
+ },
+ "200 grams of Guanciale or Pancetta": {
+  "quantity": 200,
+  "unit": "gram",
+  "ingredient": "Guanciale",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Pancetta"
+   }
+  ]
+ },
+ "200g (approx) (7oz) fresh hand-cut noodles or dried thick wheat noodles (2 nests)": {
+  "quantity": 200,
+  "unit": "gram",
+  "ingredient": "hand-cut noodles",
+  "alternatives": [
+   {
+    "quantity": 7,
+    "unit": "ounce",
+    "ingredient": null
+   },
+   {
+    "quantity": 2,
+    "unit": null,
+    "ingredient": "nests"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "wheat noodles"
+   }
+  ]
+ },
+ "225 gram or (8 oz.) can of Whole Peeled Tomatoes With Juice": {
+  "quantity": 225,
+  "unit": "can",
+  "ingredient": "can of Tomatoes With Juice",
+  "alternatives": [
+   {
+    "quantity": 8,
+    "unit": "ounce",
+    "ingredient": "oz."
+   }
+  ]
+ },
+ "225 tofu (grilled or pan-fried, cut into tiny cubes)": {
+  "quantity": 225,
+  "unit": null,
+  "ingredient": "tofu",
+  "alternatives": []
+ },
+ "225g fresh chorizo, or ground pork": {
+  "quantity": 225,
+  "unit": "gram",
+  "ingredient": "chorizo",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "pork"
+   }
+  ]
+ },
+ "225g green or red tomatoes": {
+  "quantity": 225,
+  "unit": "gram",
+  "ingredient": "green tomatoes",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "red tomatoes"
+   }
+  ]
+ },
+ "225g/8oz arborio or risotto rice": {
+  "quantity": 225,
+  "unit": "gram",
+  "ingredient": "arborio",
+  "alternatives": [
+   {
+    "quantity": 8,
+    "unit": "ounce",
+    "ingredient": null
+   },
+   {
+    "quantity": 8,
+    "unit": "ounce",
+    "ingredient": null
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "risotto rice"
+   }
+  ]
+ },
+ "240ml dashi, or the equivalent in Hondashi": {
+  "quantity": 240,
+  "unit": "milliliter",
+  "ingredient": "dashi",
+  "alternatives": []
+ },
+ "25 g ground sesame (either tahini or nerigoma)": {
+  "quantity": 25,
+  "unit": "gram",
+  "ingredient": "sesame",
+  "alternatives": []
+ },
+ "25 g light-brown sugar or maple syrup": {
+  "quantity": 25,
+  "unit": "gram",
+  "ingredient": "light-brown sugar",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "maple syrup"
+   }
+  ]
+ },
+ "25 grated pecorino or parmesan cheese, plus more for garnish": {
+  "quantity": 25,
+  "unit": null,
+  "ingredient": "pecorino",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "parmesan cheese"
+   }
+  ]
+ },
+ "250 ml canola oil (or grape seed oil)": {
+  "quantity": 250,
+  "unit": "milliliter",
+  "ingredient": "canola oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "grape seed oil"
+   }
+  ]
+ },
+ "250ml or 1 cup soured cream": {
+  "quantity": 250,
+  "unit": "milliliter",
+  "ingredient": "soured cream",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "cup",
+    "ingredient": "soured cream"
+   }
+  ]
+ },
+ "255 grams blueberries (fresh or frozen, [updated to note] no need to thaw (I used wild blueberries, hence the tiny size))": {
+  "quantity": 255,
+  "unit": "gram",
+  "ingredient": "blueberries",
+  "alternatives": []
+ },
+ "255 grams salted butter, (cold or room temperature if you're using a handheld mixer, cut into ½-inch pieces)": {
+  "quantity": 255,
+  "unit": "gram",
+  "ingredient": "butter",
+  "alternatives": []
+ },
+ "25g table sugar (or x2 - Higher figure is original qty but quite sweet)": {
+  "quantity": 25,
+  "unit": "gram",
+  "ingredient": "table sugar",
+  "alternatives": []
+ },
+ "25g/1oz palm sugar or caster sugar, plus extra, to taste": {
+  "quantity": 25,
+  "unit": "gram",
+  "ingredient": "palm sugar",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "ounce",
+    "ingredient": null
+   },
+   {
+    "quantity": 1,
+    "unit": "ounce",
+    "ingredient": null
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "caster sugar"
+   }
+  ]
+ },
+ "260g whole milk or buttermilk, at room temperature OR": {
+  "quantity": 260,
+  "unit": "gram",
+  "ingredient": "milk",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "buttermilk"
+   }
+  ]
+ },
+ "275g fresh egg noodles, OR": {
+  "quantity": 275,
+  "unit": "gram",
+  "ingredient": "egg noodles",
+  "alternatives": []
+ },
+ "28 grams butter or margarine": {
+  "quantity": 28,
+  "unit": "gram",
+  "ingredient": "butter",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "margarine"
+   }
+  ]
+ },
+ "280 grams stone-milled buckwheat flour from Anson Mills or Cold Mountain": {
+  "quantity": 280,
+  "unit": "gram",
+  "ingredient": "stone-milled buckwheat flour from Anson Mills",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Mountain"
+   }
+  ]
+ },
+ "284 g Japanese eggplants (2-3 eggplants; each eggplant is usually 5 oz or 142 g; Using a glob eggplant? See the instruction.)": {
+  "quantity": 2,
+  "unit": "gram",
+  "ingredient": "Japanese eggplants",
+  "alternatives": []
+ },
+ "285g cheddar (grated, or 450g if making smothered version - see note)": {
+  "quantity": 285,
+  "unit": "gram",
+  "ingredient": "cheddar",
+  "alternatives": []
+ },
+ "2kg potatoes (peeled and cut into quarters, sixths, or eighths, depending on size)": {
+  "quantity": 2,
+  "unit": "kilogram",
+  "ingredient": "potatoes",
+  "alternatives": []
+ },
+ "2kg red onions or regular onions": {
+  "quantity": 2,
+  "unit": "kilogram",
+  "ingredient": "red onions",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "regular onions"
+   }
+  ]
+ },
+ "2¼ teaspoons instant or rapid-rise yeast": {
+  "quantity": 2.25,
+  "unit": "teaspoon",
+  "ingredient": "instant yeast",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "rapid-rise yeast"
+   }
+  ]
+ },
+ "2½- to 3-inch section leek, white or pale green part, halved lengthwise and cut crosswise into ⅛- to ¼-inch-thick half-rounds (½ cup)": {
+  "quantity": 2.5,
+  "unit": "inch",
+  "ingredient": "to 3 section leek",
+  "alternatives": [
+   {
+    "quantity": 0.5,
+    "unit": "cup",
+    "ingredient": null
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "white part"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "pale green part"
+   }
+  ]
+ },
+ "2–4 tablespoons cold water, or more if needed": {
+  "quantity": 2,
+  "unit": "tablespoon",
+  "ingredient": "water",
+  "alternatives": []
+ },
+ "3 1/2 cups chicken broth (or beef broth)": {
+  "quantity": 3.5,
+  "unit": "cup",
+  "ingredient": "chicken broth",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "beef broth"
+   }
+  ]
+ },
+ "3 C chicken or vegetable broth": {
+  "quantity": 3,
+  "unit": "cup",
+  "ingredient": "chicken broth",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable broth"
+   }
+  ]
+ },
+ "3 Tbs. corn or peanut oil (I used vegetable or canola)": {
+  "quantity": 3,
+  "unit": "tablespoon",
+  "ingredient": "corn oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "peanut oil"
+   }
+  ]
+ },
+ "3 Tbsp katsuobushi (dried bonito flakes) (or 1 small package of katsuobushi)": {
+  "quantity": 3,
+  "unit": "tablespoon",
+  "ingredient": "katsuobushi",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "pack",
+    "ingredient": null
+   }
+  ]
+ },
+ "3 cloves garlic, peeled and crushed with the side of a cleaver or minced": {
+  "quantity": 3,
+  "unit": "clove",
+  "ingredient": "garlic",
+  "alternatives": []
+ },
+ "3 cups bread flour or all-purpose flour, plus more for the work surface": {
+  "quantity": 3,
+  "unit": "cup",
+  "ingredient": "bread flour",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "all-purpose flour"
+   }
+  ]
+ },
+ "3 cups bread flour, divided, or as needed": {
+  "quantity": 3,
+  "unit": "cup",
+  "ingredient": "bread flour",
+  "alternatives": []
+ },
+ "3 cups oyster mushroom, cut or tear large ones into bite-sized pieces": {
+  "quantity": 3,
+  "unit": "cup",
+  "ingredient": "oyster mushroom",
+  "alternatives": []
+ },
+ "3 large or 4 medium super-ripe bananas": {
+  "quantity": 3,
+  "unit": null,
+  "ingredient": "super-ripe bananas",
+  "alternatives": [
+   {
+    "quantity": 4,
+    "unit": null,
+    "ingredient": "super-ripe bananas"
+   }
+  ]
+ },
+ "3 or 4 pieces of dried kombu kelp (optional)": {
+  "quantity": 3,
+  "unit": null,
+  "ingredient": "pieces of kombu kelp",
+  "alternatives": []
+ },
+ "3 or 4 slices Quick-Pickled Cucumbers": {
+  "quantity": 3,
+  "unit": "slice",
+  "ingredient": "Quick-Pickled Cucumbers",
+  "alternatives": []
+ },
+ "3 ounces fatty ground pork or chicken thigh, roughly chopped to loosen": {
+  "quantity": 3,
+  "unit": "ounce",
+  "ingredient": "fatty pork",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "chicken thigh"
+   }
+  ]
+ },
+ "3 ounces or ½ cup sugar (100 grams)": {
+  "quantity": 3,
+  "unit": "ounce",
+  "ingredient": "sugar",
+  "alternatives": [
+   {
+    "quantity": 0.5,
+    "unit": "cup",
+    "ingredient": "sugar"
+   }
+  ]
+ },
+ "3 pounds beef knuckle, marrow or other soup bones": {
+  "quantity": 3,
+  "unit": "pound",
+  "ingredient": "beef knuckle",
+  "alternatives": []
+ },
+ "3 pounds duck or goose legs or wings": {
+  "quantity": 3,
+  "unit": "pound",
+  "ingredient": "duck legs",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "goose legs"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "wings"
+   }
+  ]
+ },
+ "3 pounds first-cut brisket (or flat-cut), trimmed of fat": {
+  "quantity": 3,
+  "unit": "pound",
+  "ingredient": "first-cut brisket",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "flat-cut"
+   }
+  ]
+ },
+ "3 pounds yellow or mixed onions, sliced 1/8 inch thick (1.4kg; about 4 to 5 large onions) (see note)": {
+  "quantity": 3,
+  "unit": "pound",
+  "ingredient": "yellow",
+  "alternatives": [
+   {
+    "quantity": 1.4,
+    "unit": "kilogram",
+    "ingredient": "4 to 5 onions"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "onions"
+   }
+  ]
+ },
+ "3 small banana shallots, OR": {
+  "quantity": 3,
+  "unit": null,
+  "ingredient": "banana shallots",
+  "alternatives": []
+ },
+ "3 small corn tortillas, or 1 large, slightly charred": {
+  "quantity": 3,
+  "unit": null,
+  "ingredient": "corn tortillas",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": null,
+    "ingredient": "corn tortillas"
+   }
+  ]
+ },
+ "3 sprig mitsuba (Japanese parsley - for garnish; or use green onion)": {
+  "quantity": 3,
+  "unit": null,
+  "ingredient": "sprig mitsuba",
+  "alternatives": []
+ },
+ "3 tablespoons brown (or white) sugar": {
+  "quantity": 3,
+  "unit": "tablespoon",
+  "ingredient": "brown sugar",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "white"
+   }
+  ]
+ },
+ "3 tablespoons ground arrowroot (or cornflour)": {
+  "quantity": 3,
+  "unit": "tablespoon",
+  "ingredient": "arrowroot",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "cornflour"
+   }
+  ]
+ },
+ "3 tablespoons peanut, olive or vegetable oil": {
+  "quantity": 3,
+  "unit": "tablespoon",
+  "ingredient": "peanut oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "olive oil"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable oil"
+   }
+  ]
+ },
+ "3 tablespoons rice wine vinegar (or 1 tablespoon apple cider vinegar and a pinch of sugar)": {
+  "quantity": 3,
+  "unit": "tablespoon",
+  "ingredient": "rice wine vinegar",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "tablespoon",
+    "ingredient": "apple cider vinegar and a pinch of sugar"
+   }
+  ]
+ },
+ "3 tablespoons vegetable oil ( like peanut oil or coconut oil)": {
+  "quantity": 3,
+  "unit": "tablespoon",
+  "ingredient": "vegetable oil",
+  "alternatives": []
+ },
+ "3 tbsp ghee or vegetable oil": {
+  "quantity": 3,
+  "unit": "tablespoon",
+  "ingredient": "ghee",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable oil"
+   }
+  ]
+ },
+ "3 tbsp golden syrup OR": {
+  "quantity": 3,
+  "unit": "tablespoon",
+  "ingredient": "golden syrup",
+  "alternatives": []
+ },
+ "3 tbsp unsweetened almond milk or water": {
+  "quantity": 3,
+  "unit": "tablespoon",
+  "ingredient": "almond milk",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "water"
+   }
+  ]
+ },
+ "3 tbsp vegetable or canola oil": {
+  "quantity": 3,
+  "unit": "tablespoon",
+  "ingredient": "vegetable oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "canola oil"
+   }
+  ]
+ },
+ "3 teaspoons salt - or to taste": {
+  "quantity": 3,
+  "unit": "teaspoon",
+  "ingredient": "salt",
+  "alternatives": []
+ },
+ "3.5kg whole salmon OR": {
+  "quantity": 3.5,
+  "unit": "kilogram",
+  "ingredient": "salmon",
+  "alternatives": []
+ },
+ "3/4 cup small cubes fresh or frozen mango": {
+  "quantity": 0.75,
+  "unit": "cup",
+  "ingredient": "cubes",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "mango"
+   }
+  ]
+ },
+ "3/4 cups oats instant or old fashioned": {
+  "quantity": 0.75,
+  "unit": "cup",
+  "ingredient": "oats instant",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "old fashioned"
+   }
+  ]
+ },
+ "30 ml baijiu (or a vodka that's over 100 proof)": {
+  "quantity": 30,
+  "unit": "milliliter",
+  "ingredient": "baijiu",
+  "alternatives": []
+ },
+ "30 ml flower or herb-infused oil of your choice": {
+  "quantity": 30,
+  "unit": "milliliter",
+  "ingredient": "flower",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "herb-infused oil of your choice"
+   }
+  ]
+ },
+ "300 g smoked pollack or": {
+  "quantity": 300,
+  "unit": "gram",
+  "ingredient": "smoked pollack",
+  "alternatives": []
+ },
+ "300g fresh wheat-flour noodles OR": {
+  "quantity": 300,
+  "unit": "gram",
+  "ingredient": "wheat-flour noodles",
+  "alternatives": []
+ },
+ "300g pink lentils (Masar dal) or yellow lentils (Toovar dal)": {
+  "quantity": 300,
+  "unit": "gram",
+  "ingredient": "pink lentils",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "yellow lentils"
+   }
+  ]
+ },
+ "300ml (10fl oz) chicken or vegetable stock": {
+  "quantity": 300,
+  "unit": "milliliter",
+  "ingredient": "chicken stock",
+  "alternatives": [
+   {
+    "quantity": 10,
+    "unit": "floz",
+    "ingredient": "oz"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable stock"
+   }
+  ]
+ },
+ "300ml (1¼ cups) water or chicken stock (see Sides, Snacks and Sauces for homemade)": {
+  "quantity": 300,
+  "unit": "milliliter",
+  "ingredient": "water",
+  "alternatives": [
+   {
+    "quantity": 1.25,
+    "unit": "cup",
+    "ingredient": null
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "chicken stock"
+   }
+  ]
+ },
+ "300ml Cool Water (I use either cold water from the fridge or the tap)": {
+  "quantity": 300,
+  "unit": "milliliter",
+  "ingredient": "Cool Water",
+  "alternatives": []
+ },
+ "30g cornstarch (or all-purpose flour, or quick cooking \"minute\" tapioca* - for thickening)": {
+  "quantity": 30,
+  "unit": "gram",
+  "ingredient": "cornstarch",
+  "alternatives": []
+ },
+ "30g sugar (for sweet) OR": {
+  "quantity": 30,
+  "unit": "gram",
+  "ingredient": "sugar",
+  "alternatives": []
+ },
+ "30ml vegetable or canola oil, divided": {
+  "quantity": 30,
+  "unit": "milliliter",
+  "ingredient": "vegetable oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "canola oil"
+   }
+  ]
+ },
+ "325ml beer (alternatively a handful of raisins, or some wine yeast)": {
+  "quantity": 325,
+  "unit": "milliliter",
+  "ingredient": "beer",
+  "alternatives": []
+ },
+ "340g bittersweet chocolate (finely chopped - or semisweet chocolate or chocolate chips)": {
+  "quantity": 340,
+  "unit": "gram",
+  "ingredient": "bittersweet chocolate",
+  "alternatives": []
+ },
+ "350ml sherry vinegar or red wine vinegar": {
+  "quantity": 350,
+  "unit": "milliliter",
+  "ingredient": "sherry vinegar",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "red wine vinegar"
+   }
+  ]
+ },
+ "35g (2 Tbsp) creme fraiche or sour cream": {
+  "quantity": 35,
+  "unit": "gram",
+  "ingredient": "creme fraiche",
+  "alternatives": [
+   {
+    "quantity": 2,
+    "unit": "tablespoon",
+    "ingredient": "Tbsp"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "sour cream"
+   }
+  ]
+ },
+ "35g malted milk powder or non-diastatic malt powder": {
+  "quantity": 35,
+  "unit": "gram",
+  "ingredient": "malted milk powder",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "non-diastatic malt powder"
+   }
+  ]
+ },
+ "395g chocolate chips (assorted dark, milk, or white chocolate - not commercial chips, roughly chopped)": {
+  "quantity": 395,
+  "unit": "gram",
+  "ingredient": "chocolate chips",
+  "alternatives": []
+ },
+ "3½ pounds to 4 pounds of pork butt or shoulder, cut into 1-inch pieces": {
+  "quantity": 3.5,
+  "unit": "pound",
+  "ingredient": "to 4 pound s of pork butt",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "shoulder"
+   }
+  ]
+ },
+ "3–4 T canola or grapeseed oil": {
+  "quantity": 3,
+  "unit": "teaspoon",
+  "ingredient": "canola oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "grapeseed oil"
+   }
+  ]
+ },
+ "4 cups (or 1L) of chicken or vegetable broth": {
+  "quantity": 4,
+  "unit": "cup",
+  "ingredient": "chicken broth",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "liter",
+    "ingredient": null
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable broth"
+   }
+  ]
+ },
+ "4 cups chicken stock (or more) or 4 cups low sodium chicken broth (or more)": {
+  "quantity": 4,
+  "unit": "cup",
+  "ingredient": "chicken stock",
+  "alternatives": [
+   {
+    "quantity": 4,
+    "unit": "cup",
+    "ingredient": "low sodium chicken broth"
+   }
+  ]
+ },
+ "4 cups frozen cheese tortellini (or you can use fresh)": {
+  "quantity": 4,
+  "unit": "cup",
+  "ingredient": "cheese tortellini",
+  "alternatives": []
+ },
+ "4 cups of broth/stock (pork or chicken)": {
+  "quantity": 4,
+  "unit": "cup",
+  "ingredient": "broth/stock",
+  "alternatives": []
+ },
+ "4 cups shrimp stock (see recipe), chicken stock, or water": {
+  "quantity": 4,
+  "unit": "cup",
+  "ingredient": "shrimp stock",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "chicken stock"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "water"
+   }
+  ]
+ },
+ "4 dried shiitake mushrooms or 15g": {
+  "quantity": 4,
+  "unit": null,
+  "ingredient": "shiitake mushrooms",
+  "alternatives": [
+   {
+    "quantity": 15,
+    "unit": "gram",
+    "ingredient": null
+   }
+  ]
+ },
+ "4 eggs (large or extra-large)": {
+  "quantity": 4,
+  "unit": null,
+  "ingredient": "eggs",
+  "alternatives": []
+ },
+ "4 lamb's kidneys or 2 pig's": {
+  "quantity": 4,
+  "unit": "second",
+  "ingredient": "lambkidneys",
+  "alternatives": [
+   {
+    "quantity": 2,
+    "unit": "second",
+    "ingredient": "pig"
+   }
+  ]
+ },
+ "4 large shop bought croissants - either fresh - or a day or two old": {
+  "quantity": 4,
+  "unit": null,
+  "ingredient": "shop bought croissants",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "day"
+   },
+   {
+    "quantity": 2,
+    "unit": null,
+    "ingredient": "old"
+   }
+  ]
+ },
+ "4 lbs beef or pork soup bones": {
+  "quantity": 4,
+  "unit": "pound",
+  "ingredient": "beef bones",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "pork soup bones"
+   }
+  ]
+ },
+ "4 lbs chicken backs or one whole chicken, broken down into sections": {
+  "quantity": 4,
+  "unit": "pound",
+  "ingredient": "chicken backs",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": null,
+    "ingredient": "chicken"
+   }
+  ]
+ },
+ "4 ostrich fillets, or duck, or venison": {
+  "quantity": 4,
+  "unit": null,
+  "ingredient": "ostrich fillets",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "duck"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "venison"
+   }
+  ]
+ },
+ "4 ounces (⅔ cup firmly packed) fresh or thawed soy milk lees": {
+  "quantity": 4,
+  "unit": "ounce",
+  "ingredient": "soy milk lees",
+  "alternatives": [
+   {
+    "quantity": 0.667,
+    "unit": "cup",
+    "ingredient": "firmly packed"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "thawed soy milk lees"
+   }
+  ]
+ },
+ "4 ounces (⅔ cup packed) thawed or fresh soy milk lees": {
+  "quantity": 4,
+  "unit": "ounce",
+  "ingredient": "soy milk lees",
+  "alternatives": [
+   {
+    "quantity": 0.667,
+    "unit": "cup",
+    "ingredient": "packed"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "fresh soy milk lees"
+   }
+  ]
+ },
+ "4 servings of ramen noodles, either homemade or store-bought": {
+  "quantity": 4,
+  "unit": "serving",
+  "ingredient": "ramen noodles",
+  "alternatives": []
+ },
+ "4 slices bread (such as sourdough or brioche)": {
+  "quantity": 4,
+  "unit": "slice",
+  "ingredient": "bread",
+  "alternatives": []
+ },
+ "4 slices speck (or bacon or parma ham)": {
+  "quantity": 4,
+  "unit": "slice",
+  "ingredient": "speck",
+  "alternatives": []
+ },
+ "4 soft or hard-boiled eggs (soft-boiled egg recipe and hard-boiled egg recipe)": {
+  "quantity": 4,
+  "unit": null,
+  "ingredient": "eggs",
+  "alternatives": []
+ },
+ "4 soy eggs (or soft-boiled eggs - optional)": {
+  "quantity": 4,
+  "unit": null,
+  "ingredient": "soy eggs",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "eggs"
+   }
+  ]
+ },
+ "4 sprigs mitsuba (see Glossary) or flat-leaf parsley, coarsely torn": {
+  "quantity": 4,
+  "unit": null,
+  "ingredient": "sprigs mitsuba",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "flat-leaf parsley"
+   }
+  ]
+ },
+ "4 sprigs of fresh thyme or 1 1/2 teaspoons dried thyme": {
+  "quantity": 4,
+  "unit": null,
+  "ingredient": "sprigs of thyme",
+  "alternatives": [
+   {
+    "quantity": 1.5,
+    "unit": "teaspoon",
+    "ingredient": "thyme"
+   }
+  ]
+ },
+ "4 tablespoons amaretto or rum (optional)": {
+  "quantity": 4,
+  "unit": "tablespoon",
+  "ingredient": "amaretto",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "rum"
+   }
+  ]
+ },
+ "4 tablespoons sprouted oat flour (see how to sprout oats above; or buy pre-made flour like this)": {
+  "quantity": 4,
+  "unit": "tablespoon",
+  "ingredient": "sprouted oat flour",
+  "alternatives": []
+ },
+ "4 tablespoons sprouted oat flour see how to sprout oats above; or get already made flour like this": {
+  "quantity": 4,
+  "unit": "tablespoon",
+  "ingredient": "sprouted oat flour see how to sprout oats above",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "get already made flour like this"
+   }
+  ]
+ },
+ "4 teaspoons Chinkiang or black vinegar": {
+  "quantity": 4,
+  "unit": "teaspoon",
+  "ingredient": "Chinkiang",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "black vinegar"
+   }
+  ]
+ },
+ "4 to 5 curry leaves (or 1 bay leaf)": {
+  "quantity": 4,
+  "unit": null,
+  "ingredient": "curry leaves",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": null,
+    "ingredient": "bay leaf"
+   }
+  ]
+ },
+ "40 g fine-grain natural cane sugar or brown sugar": {
+  "quantity": 40,
+  "unit": "gram",
+  "ingredient": "fine-grain natural cane sugar",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "brown sugar"
+   }
+  ]
+ },
+ "400 g sugar or vanilla sugar (see page 57)": {
+  "quantity": 400,
+  "unit": "gram",
+  "ingredient": "sugar",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vanilla sugar"
+   }
+  ]
+ },
+ "400 grams (14 oz.) of Chicken Thighs or Breast (skinless & boneless)": {
+  "quantity": 400,
+  "unit": "gram",
+  "ingredient": "Chicken Thighs",
+  "alternatives": [
+   {
+    "quantity": 14,
+    "unit": "ounce",
+    "ingredient": "oz."
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Breast"
+   }
+  ]
+ },
+ "400g Bread Flour (I often use half white and half wholemeal, but you can use rye, spelt or any that takes your fancy)": {
+  "quantity": 400,
+  "unit": "gram",
+  "ingredient": "Bread Flour",
+  "alternatives": []
+ },
+ "400g cold leftover mashed potato, or cold crushed boiled potatoes": {
+  "quantity": 400,
+  "unit": "gram",
+  "ingredient": "potato",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "potatoes"
+   }
+  ]
+ },
+ "400g package dried rice noodle medium or large thickness": {
+  "quantity": 400,
+  "unit": "pack",
+  "ingredient": "400 g rice noodle",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "thickness"
+   }
+  ]
+ },
+ "40g brown sugar or 63g honey": {
+  "quantity": 40,
+  "unit": "gram",
+  "ingredient": "brown sugar",
+  "alternatives": [
+   {
+    "quantity": 63,
+    "unit": "gram",
+    "ingredient": "honey"
+   }
+  ]
+ },
+ "40g unsweetened cocoa powder (natural or Dutch-process)": {
+  "quantity": 40,
+  "unit": "gram",
+  "ingredient": "cocoa powder",
+  "alternatives": []
+ },
+ "43g potato flour or dried potato flakes": {
+  "quantity": 43,
+  "unit": "gram",
+  "ingredient": "potato flour",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "potato flakes"
+   }
+  ]
+ },
+ "45 g vegetable oil or vegan butter": {
+  "quantity": 45,
+  "unit": "gram",
+  "ingredient": "vegetable oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegan butter"
+   }
+  ]
+ },
+ "450g Piloncello, dark brown sugar or jaggery. (Use half white sugar for a lighter flavour.)": {
+  "quantity": 450,
+  "unit": "gram",
+  "ingredient": "Piloncello",
+  "alternatives": []
+ },
+ "454g chopped chocolate (or chocolate chips or 1 cup (185g) Dutch-process cocoa)": {
+  "quantity": 454,
+  "unit": "gram",
+  "ingredient": "chocolate",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "cup",
+    "ingredient": "Dutch-process cocoa"
+   }
+  ]
+ },
+ "455g Khadrawy dates, pitted, or another type of fresh soft date": {
+  "quantity": 455,
+  "unit": "gram",
+  "ingredient": "Khadrawy dates",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "another type of date"
+   }
+  ]
+ },
+ "48 ounce peanut oil (or another high-heat oil)": {
+  "quantity": 48,
+  "unit": "ounce",
+  "ingredient": "peanut oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "another high-heat oil"
+   }
+  ]
+ },
+ "485ml water or chicken stock": {
+  "quantity": 485,
+  "unit": "milliliter",
+  "ingredient": "water",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "chicken stock"
+   }
+  ]
+ },
+ "4lb Pork Butt Roast, boneless or bone-in": {
+  "quantity": 4,
+  "unit": "pound",
+  "ingredient": "Pork Butt Roast",
+  "alternatives": []
+ },
+ "4 cups peanut or vegetable oil": {
+  "quantity": 4,
+  "unit": "cup",
+  "ingredient": "peanut oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable oil"
+   }
+  ]
+ },
+ "5 cups homemade unsalted chicken stock or (3 cups homemade unsalted chicken stock + 2 cups water)": {
+  "quantity": 5,
+  "unit": "cup",
+  "ingredient": "chicken stock",
+  "alternatives": [
+   {
+    "quantity": 3,
+    "unit": "cup",
+    "ingredient": "chicken stock + 2 cups water"
+   }
+  ]
+ },
+ "5 dried California or New Mexican chiles": {
+  "quantity": 5,
+  "unit": null,
+  "ingredient": "California chiles",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "New Mexican chiles"
+   }
+  ]
+ },
+ "5 dried chiltepin or pequin or arbol chiles (optional)": {
+  "quantity": 5,
+  "unit": null,
+  "ingredient": "chiltepin",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "pequin"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "arbol chiles"
+   }
+  ]
+ },
+ "5 dried guajillo or puya chiles": {
+  "quantity": 5,
+  "unit": null,
+  "ingredient": "guajillo",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "puya chiles"
+   }
+  ]
+ },
+ "5 fresh cherries, pitted, or 2 tablespoons cherry juice": {
+  "quantity": 5,
+  "unit": null,
+  "ingredient": "cherries",
+  "alternatives": [
+   {
+    "quantity": 2,
+    "unit": "tablespoon",
+    "ingredient": "cherry juice"
+   }
+  ]
+ },
+ "5 litre Meat broth, or vegetable broth": {
+  "quantity": 5,
+  "unit": "liter",
+  "ingredient": "Meat broth",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable broth"
+   }
+  ]
+ },
+ "5 tbsp Indian vegetable shortening (or light vegetable oil)": {
+  "quantity": 5,
+  "unit": "tablespoon",
+  "ingredient": "Indian vegetable shortening",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "light vegetable oil"
+   }
+  ]
+ },
+ "5 tbsp coarsely crushed black peppercorns (use a pestle and mortar or a spice grinder)": {
+  "quantity": 5,
+  "unit": "tablespoon",
+  "ingredient": "black peppercorns",
+  "alternatives": []
+ },
+ "5 teaspoons (or more) kosher salt": {
+  "quantity": 5,
+  "unit": "teaspoon",
+  "ingredient": "kosher salt",
+  "alternatives": []
+ },
+ "5-6 kaffir lime leaves, roughly torn or cut": {
+  "quantity": 5,
+  "unit": null,
+  "ingredient": "kaffir lime leaves",
+  "alternatives": []
+ },
+ "50 g fresh or frozen peas": {
+  "quantity": 50,
+  "unit": "gram",
+  "ingredient": "peas",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "frozen peas"
+   }
+  ]
+ },
+ "500 g all-purpose flour (or a 50% mix with whole wheat)": {
+  "quantity": 500,
+  "unit": "gram",
+  "ingredient": "all-purpose flour",
+  "alternatives": []
+ },
+ "500g Pancetta or Bacon chopped into bite size pieces": {
+  "quantity": 500,
+  "unit": "gram",
+  "ingredient": "Pancetta",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Bacon into bite size pieces"
+   }
+  ]
+ },
+ "500g mung beans (soak overnight (or for minimum 4 hours) in double their volume of filterered water in a very large bowl - keep covered, then drain and rinse)": {
+  "quantity": 500,
+  "unit": "gram",
+  "ingredient": "mung beans",
+  "alternatives": []
+ },
+ "500g pack pork mince or British veal mince": {
+  "quantity": 500,
+  "unit": "pack",
+  "ingredient": "500 g pork",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "British veal"
+   }
+  ]
+ },
+ "500ml chicken or vegetable stock": {
+  "quantity": 500,
+  "unit": "milliliter",
+  "ingredient": "chicken stock",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable stock"
+   }
+  ]
+ },
+ "50g Harvest Grains Blend, or your favorite blend of seeds and flaked whole grains": {
+  "quantity": 50,
+  "unit": "gram",
+  "ingredient": "Harvest Grains Blend",
+  "alternatives": []
+ },
+ "50g bacon lardons or diced pancetta": {
+  "quantity": 50,
+  "unit": "gram",
+  "ingredient": "bacon lardons",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "pancetta"
+   }
+  ]
+ },
+ "50g cured Chinese-style ham (or substitute Italian cured ham)": {
+  "quantity": 50,
+  "unit": "gram",
+  "ingredient": "cured Chinese-style ham",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Italian cured ham"
+   }
+  ]
+ },
+ "50g preserved ginger, sliced OR": {
+  "quantity": 50,
+  "unit": "gram",
+  "ingredient": "p ginger",
+  "alternatives": []
+ },
+ "55g picked fresh coriander, parsley, or mint leaves, or preferably a mixture of all three": {
+  "quantity": 55,
+  "unit": "gram",
+  "ingredient": "picked coriander",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "parsley"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "mint leaves"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "preferably a mixture of all three"
+   }
+  ]
+ },
+ "56g grated Parmesan or Pecorino Romano cheese (optional)": {
+  "quantity": 56,
+  "unit": "gram",
+  "ingredient": "Parmesan",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Pecorino Romano cheese"
+   }
+  ]
+ },
+ "56g neutral oil, such as vegetable or grapeseed": {
+  "quantity": 56,
+  "unit": "gram",
+  "ingredient": "neutral oil",
+  "alternatives": []
+ },
+ "6 candlenuts or substitute 12 soaked cashews, brazil nuts or macadamia nuts (soak in hot water 15 mins- optional- you can leave the nuts out)": {
+  "quantity": 6,
+  "unit": "minute",
+  "ingredient": "candlenuts",
+  "alternatives": [
+   {
+    "quantity": 15,
+    "unit": "minute",
+    "ingredient": "soak in water"
+   },
+   {
+    "quantity": 12,
+    "unit": null,
+    "ingredient": "cashews"
+   }
+  ]
+ },
+ "6 candlenuts, or macadamia nuts": {
+  "quantity": 6,
+  "unit": null,
+  "ingredient": "candlenuts",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "macadamia nuts"
+   }
+  ]
+ },
+ "6 chile California peppers or guajillo peppers": {
+  "quantity": 6,
+  "unit": null,
+  "ingredient": "chile California peppers",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "guajillo peppers"
+   }
+  ]
+ },
+ "6 cups (1.4L) homemade or store-bought low-sodium chicken stock (see note)": {
+  "quantity": 6,
+  "unit": "cup",
+  "ingredient": "low-sodium chicken stock",
+  "alternatives": [
+   {
+    "quantity": 1.4,
+    "unit": "liter",
+    "ingredient": "L"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "store-bought low-sodium chicken stock"
+   }
+  ]
+ },
+ "6 cups chicken stock or broth": {
+  "quantity": 6,
+  "unit": "cup",
+  "ingredient": "chicken stock",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "broth"
+   }
+  ]
+ },
+ "6 cups fresh spinach, washed and chopped, or 3 cups frozen spinach, chopped": {
+  "quantity": 6,
+  "unit": "cup",
+  "ingredient": "spinach",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "washed"
+   },
+   {
+    "quantity": 3,
+    "unit": "cup",
+    "ingredient": "frozen spinach"
+   }
+  ]
+ },
+ "6 inch Negi (long green onion) (15 cm; use white part, or leeks + green onions/scallions)": {
+  "quantity": 6,
+  "unit": "inch",
+  "ingredient": "Negi",
+  "alternatives": []
+ },
+ "6 large cloves of garlic, diced or grated": {
+  "quantity": 6,
+  "unit": "clove",
+  "ingredient": "garlic",
+  "alternatives": []
+ },
+ "6 ounces beef steak, such as top or bottom sirloin, eye of round or London broil (optional)": {
+  "quantity": 6,
+  "unit": "ounce",
+  "ingredient": "beef steak",
+  "alternatives": []
+ },
+ "6 ounces fresh spinach or baby spinach (about 4 packed cups)": {
+  "quantity": 6,
+  "unit": "ounce",
+  "ingredient": "spinach",
+  "alternatives": [
+   {
+    "quantity": 4,
+    "unit": "cup",
+    "ingredient": "about 4 packed cups"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "baby spinach"
+   }
+  ]
+ },
+ "6 ounces garlic cloves (3 North American large pods or 6 small pods)": {
+  "quantity": 6,
+  "unit": "ounce",
+  "ingredient": "garlic cloves",
+  "alternatives": [
+   {
+    "quantity": 3,
+    "unit": null,
+    "ingredient": "North American pods"
+   },
+   {
+    "quantity": 6,
+    "unit": null,
+    "ingredient": "pods"
+   }
+  ]
+ },
+ "6 ounces or 3/4 cups Morton’s kosher salt (or 200 grams if measuring water in liters)": {
+  "quantity": 6,
+  "unit": "ounce",
+  "ingredient": "Morton’s kosher salt",
+  "alternatives": [
+   {
+    "quantity": 0.75,
+    "unit": "cup",
+    "ingredient": "Morton’s kosher salt"
+   }
+  ]
+ },
+ "6 pasilla or mulatto chiles": {
+  "quantity": 6,
+  "unit": null,
+  "ingredient": "pasilla",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "mulatto chiles"
+   }
+  ]
+ },
+ "6 shallots, or 1 large brown onion, peeled and roughly chopped": {
+  "quantity": 6,
+  "unit": null,
+  "ingredient": "shallots",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": null,
+    "ingredient": "brown onion"
+   }
+  ]
+ },
+ "6 tablespoons butter (unsalted, or vegetable oil)": {
+  "quantity": 6,
+  "unit": "tablespoon",
+  "ingredient": "butter",
+  "alternatives": []
+ },
+ "6 tablespoons extra virgin olive oil, OR": {
+  "quantity": 6,
+  "unit": "tablespoon",
+  "ingredient": "extra virgin olive oil",
+  "alternatives": []
+ },
+ "6 tablespoons lard, bacon drippings, vegetable oil, or butter (see note)": {
+  "quantity": 6,
+  "unit": "tablespoon",
+  "ingredient": "lard",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "bacon drippings"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable oil"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "butter"
+   }
+  ]
+ },
+ "60 g baijiu (or other 100+ proof grain neutral alcohol)": {
+  "quantity": 60,
+  "unit": "gram",
+  "ingredient": "baijiu",
+  "alternatives": []
+ },
+ "60 g softened ghee (or butter) - for spreading on rolled-out dough.": {
+  "quantity": 60,
+  "unit": "gram",
+  "ingredient": "ghee",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "butter"
+   }
+  ]
+ },
+ "60 ml canola or vegetable oil": {
+  "quantity": 60,
+  "unit": "milliliter",
+  "ingredient": "canola oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable oil"
+   }
+  ]
+ },
+ "650 ml fish or vegetable stock": {
+  "quantity": 650,
+  "unit": "milliliter",
+  "ingredient": "fish stock",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable stock"
+   }
+  ]
+ },
+ "65g crumbled brownie (or chocolate wafer cookie bits - optional)": {
+  "quantity": 65,
+  "unit": "gram",
+  "ingredient": "brownie",
+  "alternatives": []
+ },
+ "65g toasted hazelnuts walnuts, almonds or pecans, coarsely chopped": {
+  "quantity": 65,
+  "unit": "gram",
+  "ingredient": "hazelnuts walnuts",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "almonds"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "pecans"
+   }
+  ]
+ },
+ "7 cups Day Old Brioche or Challah Bread, cut or torn into cubes": {
+  "quantity": 7,
+  "unit": "cup",
+  "ingredient": "Day Old Brioche",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Challah Bread"
+   }
+  ]
+ },
+ "7 cups chicken stock or low-sodium broth": {
+  "quantity": 7,
+  "unit": "cup",
+  "ingredient": "chicken stock",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "low-sodium broth"
+   }
+  ]
+ },
+ "7 or 8 dried wood ear mushrooms (mogi-beoseot), washed and soaked in cold water for at least 30 minutes": {
+  "quantity": 7,
+  "unit": "ear",
+  "ingredient": "woodmushrooms",
+  "alternatives": [
+   {
+    "quantity": 30,
+    "unit": "minute",
+    "ingredient": "washed and in water for at least"
+   }
+  ]
+ },
+ "7 ounces (1 cup firmly packed) thawed or fresh soy milk lees": {
+  "quantity": 7,
+  "unit": "ounce",
+  "ingredient": "soy milk lees",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "cup",
+    "ingredient": "firmly packed"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "fresh soy milk lees"
+   }
+  ]
+ },
+ "7 tbsp brown sugar , light or normal (not dark)": {
+  "quantity": 7,
+  "unit": "tablespoon",
+  "ingredient": "brown sugar",
+  "alternatives": []
+ },
+ "70 grams grated pecorino napoletano cheese, or pecorino romano": {
+  "quantity": 70,
+  "unit": "gram",
+  "ingredient": "pecorino napoletano cheese",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "pecorino romano"
+   }
+  ]
+ },
+ "75 grams chopped pecans or walnuts (optional)": {
+  "quantity": 75,
+  "unit": "gram",
+  "ingredient": "pecans",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "walnuts"
+   }
+  ]
+ },
+ "750ml (generous 3 cups) neutral oil (such as groundnut or rapeseed/canola)": {
+  "quantity": 750,
+  "unit": "milliliter",
+  "ingredient": "neutral oil",
+  "alternatives": [
+   {
+    "quantity": 3,
+    "unit": "cup",
+    "ingredient": "generous"
+   }
+  ]
+ },
+ "750ml/1 pint 6fl oz hot fish or vegetable stock": {
+  "quantity": 750,
+  "unit": "milliliter",
+  "ingredient": "fl oz fish",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "pint",
+    "ingredient": null
+   },
+   {
+    "quantity": 1,
+    "unit": "pint",
+    "ingredient": null
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable stock"
+   }
+  ]
+ },
+ "75g pine nuts, very lightly toasted or fried in olive oil until golden": {
+  "quantity": 75,
+  "unit": "gram",
+  "ingredient": "pine nuts",
+  "alternatives": []
+ },
+ "75g rendered pork fat or vegetable shortening, at room temperature, plus more for shaping the buns, as needed": {
+  "quantity": 75,
+  "unit": "gram",
+  "ingredient": "rendered pork fat",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable shortening"
+   }
+  ]
+ },
+ "75g sultana or dark chocolate chips": {
+  "quantity": 75,
+  "unit": "gram",
+  "ingredient": "sultana",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "dark chocolate chips"
+   }
+  ]
+ },
+ "75g yellow split peas or toor dal": {
+  "quantity": 75,
+  "unit": "gram",
+  "ingredient": "yellow split peas",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "toor dal"
+   }
+  ]
+ },
+ "75ml extra-virgin olive oil (or duck fat, goose fat, or beef fat)": {
+  "quantity": 75,
+  "unit": "milliliter",
+  "ingredient": "extra-virgin olive oil",
+  "alternatives": []
+ },
+ "78g finely chopped toffee or praline candy bar": {
+  "quantity": 78,
+  "unit": "gram",
+  "ingredient": "toffee",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "praline candy bar"
+   }
+  ]
+ },
+ "78g shortening or unsalted butter or margarine, at room temperature": {
+  "quantity": 78,
+  "unit": "gram",
+  "ingredient": "shortening",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "butter"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "margarine"
+   }
+  ]
+ },
+ "8 1/2 ounces (about 2 1/4 cups) frozen berries or other fruit": {
+  "quantity": 8.5,
+  "unit": "ounce",
+  "ingredient": "berries",
+  "alternatives": [
+   {
+    "quantity": 2.25,
+    "unit": "cup",
+    "ingredient": "about 2 1"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "other fruit"
+   }
+  ]
+ },
+ "8 1/2 ounces raw walnut pieces or lightly toasted pecan pieces (shy 1 3/4 cups; 240g)": {
+  "quantity": 8.5,
+  "unit": "ounce",
+  "ingredient": "walnut pieces",
+  "alternatives": [
+   {
+    "quantity": 1.75,
+    "unit": "cup",
+    "ingredient": "shy 240 g"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "pecan pieces"
+   }
+  ]
+ },
+ "8 cups chicken or vegetable stock": {
+  "quantity": 8,
+  "unit": "cup",
+  "ingredient": "chicken stock",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable stock"
+   }
+  ]
+ },
+ "8 ounces (225g) pickled pork shoulder or rind (optional; see note)": {
+  "quantity": 8,
+  "unit": "ounce",
+  "ingredient": "pickled pork shoulder",
+  "alternatives": [
+   {
+    "quantity": 225,
+    "unit": "gram",
+    "ingredient": null
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "rind"
+   }
+  ]
+ },
+ "8 ounces Korean radish or daikon": {
+  "quantity": 8,
+  "unit": "ounce",
+  "ingredient": "Korean radish",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "daikon"
+   }
+  ]
+ },
+ "8 ounces king oyster mushrooms (or soaked shiitake mushrooms or white button mushrooms), sliced into long strips": {
+  "quantity": 8,
+  "unit": "ounce",
+  "ingredient": "king oyster mushrooms",
+  "alternatives": []
+ },
+ "8 ounces low protein all-purpose flour, such as Gold Medal blue label or Whole Foods 365 blue label (about 1 3/4 cup, spooned; 225g)": {
+  "quantity": 8,
+  "unit": "ounce",
+  "ingredient": "low protein all-purpose flour",
+  "alternatives": [
+   {
+    "quantity": 1.75,
+    "unit": "cup",
+    "ingredient": "spooned; 225 g"
+   }
+  ]
+ },
+ "8 ounces pork shoulder, or pork loin - cut into bite sized pieces": {
+  "quantity": 8,
+  "unit": "ounce",
+  "ingredient": "pork shoulder",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "pork loin"
+   }
+  ]
+ },
+ "8 ounces’ pork belly (pork shoulder), beef, or chicken, cut into 2½-inch-long strips": {
+  "quantity": 8,
+  "unit": "ounce",
+  "ingredient": "pork belly",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "beef"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "chicken"
+   }
+  ]
+ },
+ "8 tbsp groundnut or other neutral-tasting oil": {
+  "quantity": 8,
+  "unit": "tablespoon",
+  "ingredient": "groundnut",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "other neutral-tasting oil"
+   }
+  ]
+ },
+ "80 g shallot or white onion minced": {
+  "quantity": 80,
+  "unit": "gram",
+  "ingredient": "shallot",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "white onion"
+   }
+  ]
+ },
+ "80 ml sunflower oil or olive oil": {
+  "quantity": 80,
+  "unit": "milliliter",
+  "ingredient": "sunflower oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "olive oil"
+   }
+  ]
+ },
+ "80g can tuna in brine, drained (or use salmon - see tip, below)": {
+  "quantity": 80,
+  "unit": "can",
+  "ingredient": "tuna in brine",
+  "alternatives": []
+ },
+ "80ml groundnut or vegetable oil": {
+  "quantity": 80,
+  "unit": "milliliter",
+  "ingredient": "groundnut",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vegetable oil"
+   }
+  ]
+ },
+ "85 grams cup plus 2 ground tomatoes, preferably 7/11 or DiNapoli": {
+  "quantity": 85,
+  "unit": "gram",
+  "ingredient": "plus 2 tomatoes",
+  "alternatives": []
+ },
+ "88 g distilled water (or infusion, or floral water)": {
+  "quantity": 88,
+  "unit": "gram",
+  "ingredient": "distilled water",
+  "alternatives": []
+ },
+ "8g root ginger (or 1 heaped tsp chopped ginger in brine)": {
+  "quantity": 8,
+  "unit": "gram",
+  "ingredient": "root ginger",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "teaspoon",
+    "ingredient": "ginger in brine"
+   }
+  ]
+ },
+ "900g tomatoes, (fresh, ripe - prepared as described below, or 2 cups canned imported Italian tomatoes, cut up, with their juice)": {
+  "quantity": 900,
+  "unit": "gram",
+  "ingredient": "tomatoes",
+  "alternatives": [
+   {
+    "quantity": 2,
+    "unit": "cup",
+    "ingredient": "canned imported Italian tomatoes"
+   }
+  ]
+ },
+ "90g milk or dark chocolate, broken into small pieces": {
+  "quantity": 90,
+  "unit": "gram",
+  "ingredient": "milk",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "dark chocolate"
+   }
+  ]
+ },
+ "A dash of Worcestershire sauce or mushroom ketchup": {
+  "quantity": 1,
+  "unit": "dash",
+  "ingredient": "Worcestershire sauce",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "mushroom ketchup"
+   }
+  ]
+ },
+ "A handful of Parmesan feta, or goat cheese (optional)": {
+  "quantity": 1,
+  "unit": "handful",
+  "ingredient": "Parmesan feta",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "goat cheese"
+   }
+  ]
+ },
+ "About 1 tablespoon plus 1 teaspoon light-colored soy sauce, such as Japanese usukuchi shoyu or Chinese regular (light) soy sauce": {
+  "quantity": 1,
+  "unit": "tablespoon",
+  "ingredient": "plus 1 teaspoon light-colored soy sauce",
+  "alternatives": []
+ },
+ "About 1/2 cup roasted-chile salsa or bottled habanero hot sauce (I like Yucateco and Frontera brands)": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "roasted-chile salsa",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "bottled habanero sauce"
+   }
+  ]
+ },
+ "About 400g (14oz) pak choi (bok choy), choi sum or tenderstem broccoli": {
+  "quantity": 400,
+  "unit": "gram",
+  "ingredient": "pak choi",
+  "alternatives": [
+   {
+    "quantity": 14,
+    "unit": "ounce",
+    "ingredient": null
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "choi sum"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "tenderstem broccoli"
+   }
+  ]
+ },
+ "Brown sugar or agave nectar (sub honey if not vegan)": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Brown sugar",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "agave nectar"
+   }
+  ]
+ },
+ "Buckwheat starch or tapioca starch, for rolling the soba": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Buckwheat starch",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "tapioca starch"
+   }
+  ]
+ },
+ "Can of beer or Shaoxing cooking wine (optional)": {
+  "quantity": 0,
+  "unit": "can",
+  "ingredient": "beer",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Shaoxing cooking wine"
+   }
+  ]
+ },
+ "Cashews and pumpkin (equal parts or whatever ratio you want - I used roughly 150g of each. Almonds, sesame or sunflower seeds would also be delicious).": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Cashews and pumpkin",
+  "alternatives": []
+ },
+ "Chili powder or hot chili flakes, to taste": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Chili powder",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "chili flakes"
+   }
+  ]
+ },
+ "Chilli powder, oil or flakes, to taste": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Chilli powder",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "oil"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "flakes"
+   }
+  ]
+ },
+ "Chopped fresh herbs like parsley cilantro or mint (optional)": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "herbs like parsley cilantro",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "mint"
+   }
+  ]
+ },
+ "Cornmeal or wheat bran, as needed": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Cornmeal",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "wheat bran"
+   }
+  ]
+ },
+ "Drizzle of maple syrup or honey, if desired": {
+  "quantity": 0,
+  "unit": "drizzle",
+  "ingredient": "maple syrup",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "honey"
+   }
+  ]
+ },
+ "Few leaves of Swiss Chard or Spinach": {
+  "quantity": 0,
+  "unit": "few",
+  "ingredient": "leaves of Swiss Chard",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Spinach"
+   }
+  ]
+ },
+ "Finely sliced Thai bird or serrano chile peppers": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Thai bird",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "serrano chile peppers"
+   }
+  ]
+ },
+ "For serving: fried or poached eggs": {
+  "quantity": 0,
+  "unit": "serving",
+  "ingredient": "For serving: fried",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "eggs"
+   }
+  ]
+ },
+ "Fresh basil, cilantro, or mint": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "basil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "cilantro"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "mint"
+   }
+  ]
+ },
+ "Full-fat coconut milk or coconut cream": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Full-fat coconut milk",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "coconut cream"
+   }
+  ]
+ },
+ "Grated or minced zest of 2 limes": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "zest of limes",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "minced zest of limes"
+   }
+  ]
+ },
+ "Green chilies (fresh roasted and diced or canned, rinsed well and diced, about 2 oz.)": {
+  "quantity": 0,
+  "unit": "ounce",
+  "ingredient": "Green chilies",
+  "alternatives": []
+ },
+ "Hot sauce, such as Crystal or Frank's, to taste": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "sauce",
+  "alternatives": []
+ },
+ "Kewpie mayonnaise or other mayonnaise": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Kewpie mayonnaise",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "other mayonnaise"
+   }
+  ]
+ },
+ "Kombucha or raw apple cider vinegar": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Kombucha",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "apple cider vinegar"
+   }
+  ]
+ },
+ "Kosher salt or fine sea salt": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Kosher salt",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "fine sea salt"
+   }
+  ]
+ },
+ "Maldon or other flaky salt, for serving": {
+  "quantity": 0,
+  "unit": "serving",
+  "ingredient": "Maldon",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "other flaky salt"
+   }
+  ]
+ },
+ "OPTIONAL ADDITIONS or Substitutions: Fried tofu cubes, fish balls ( frozen), scallops or other firm fish, clams, mussels, and veggies like snow peas, mushrooms, carrots, bell pepper, chopped spinach or greens etc….": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "ADDITIONS",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Substitutions: tofu cubes"
+   }
+  ]
+ },
+ "OR": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "OR",
+  "alternatives": []
+ },
+ "Optional add-ins: thinly sliced Fresno, Thai or serrano chile; a large handful of bean sprouts, mint sprigs or Thai basil; lime wedges": {
+  "quantity": 0,
+  "unit": "handful",
+  "ingredient": "add-ins: Fresno",
+  "alternatives": []
+ },
+ "Optional: bacon pieces, leftover roast, bangers, and/or ham pieces": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "bacon pieces",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "roast"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "bangers"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "ham pieces"
+   }
+  ]
+ },
+ "Optional: dried or fresh chilli to taste": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "chilli",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "fresh chilli"
+   }
+  ]
+ },
+ "Pheasant or chicken broth": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Pheasant",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "chicken broth"
+   }
+  ]
+ },
+ "Pinch cayenne pepper or hot sauce (if desired)": {
+  "quantity": 0,
+  "unit": "pinch",
+  "ingredient": "cayenne pepper",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "sauce"
+   }
+  ]
+ },
+ "Polly-O or Ricotta Cream, at room temperature": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Polly-O",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Ricotta Cream"
+   }
+  ]
+ },
+ "Pork belly from broth (sliced, then torched or broiled until charred in spots)": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Pork belly from broth",
+  "alternatives": []
+ },
+ "Pork belly or shoulder (weight is not important here)": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Pork belly",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "shoulder"
+   }
+  ]
+ },
+ "Potato starch or cornflour (cornstarch), for dusting": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Potato starch",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "cornflour"
+   }
+  ]
+ },
+ "Raisins or other dried fruit, such as dried cranberries or dried cherries (for sticky buns)": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Raisins",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "other fruit"
+   }
+  ]
+ },
+ "Rice flour or extra bread flour, for dusting": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Rice flour",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "extra bread flour"
+   }
+  ]
+ },
+ "Rice, for serving (I like using red or black rice)": {
+  "quantity": 0,
+  "unit": "serving",
+  "ingredient": "Rice",
+  "alternatives": []
+ },
+ "Romaine lettuce, Little Gem lettuce, chicories, raw or blanched kale, shaved brussels sprouts or Belgian endive": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Romaine lettuce",
+  "alternatives": []
+ },
+ "Sea salt or Tamari (a gluten-free soy sauce) to taste": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Sea salt",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Tamari"
+   }
+  ]
+ },
+ "Semolina or cornmeal for dusting": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Semolina",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "cornmeal for dusting"
+   }
+  ]
+ },
+ "Skwarki or fried bacon, optional": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Skwarki",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "bacon"
+   }
+  ]
+ },
+ "Sliced Serrano Ham (or Prosciutto)": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Serrano Ham",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Prosciutto"
+   }
+  ]
+ },
+ "Steamed white rice or garlic fried rice, for serving": {
+  "quantity": 0,
+  "unit": "serving",
+  "ingredient": "Steamed white rice",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "garlic rice"
+   }
+  ]
+ },
+ "Tahini sauce, hummus, and/or zhug (Yemenite hot sauce) for serving": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Tahini sauce",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "hummus"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "zhug"
+   }
+  ]
+ },
+ "The original recipe specified a heaped tablespoon of curry powder (or use the following spices)": {
+  "quantity": 0,
+  "unit": "tablespoon",
+  "ingredient": "The original recipe specified a heapedof curry powder",
+  "alternatives": []
+ },
+ "Tonkatsu sauce or Asian chile sauce, such as Sriracha, optional": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Tonkatsu sauce",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "Asian chile sauce"
+   }
+  ]
+ },
+ "Totally optional additional mix-ins: ½ cup chocolate chips or coconut flakes*": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "Totally additional mix-ins: chocolate chips",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "coconut flakes*"
+   }
+  ]
+ },
+ "Vegetable or canola oil for cooking": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Vegetable oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "canola oil for cooking"
+   }
+  ]
+ },
+ "Vegetable, canola or coconut oil for the pan": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Vegetable",
+  "alternatives": []
+ },
+ "Walnuts, pecans, or other nuts (for sticky buns)": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "Walnuts",
+  "alternatives": []
+ },
+ "White part of 1 leek or of 4 spring onions (scallions), sliced": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "White part of leek",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "spring onions"
+   }
+  ]
+ },
+ "You’ll also need a large glass jar that can hold 6 quarts (6 liters), or 24 cups.": {
+  "quantity": 6,
+  "unit": "can",
+  "ingredient": "You’ll also need a glass jar thathold quarts",
+  "alternatives": [
+   {
+    "quantity": 6,
+    "unit": "liter",
+    "ingredient": null
+   },
+   {
+    "quantity": 24,
+    "unit": "cup",
+    "ingredient": "cups."
+   }
+  ]
+ },
+ "a few bay or mint leaves for garnish (optional)": {
+  "quantity": 1,
+  "unit": "few",
+  "ingredient": "bay",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "mint leaves"
+   }
+  ]
+ },
+ "about 2L canola, sunflower or other vegetable oil, for deep frying": {
+  "quantity": 2,
+  "unit": "liter",
+  "ingredient": "canola",
+  "alternatives": []
+ },
+ "berries or fruit of your choice": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "berries",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "fruit of your choice"
+   }
+  ]
+ },
+ "birds eye chile or jalapeno": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "birds eye chile",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "jalapeno"
+   }
+  ]
+ },
+ "chopped bacon or bacon bits and grated parmesan cheese for topping - optional": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "bacon",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "bacon bits and parmesan cheese for topping"
+   }
+  ]
+ },
+ "chopped nuts, sprinkles, sugar decorations, nonpareils, cocoa nibs, and/or toasted coconut": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "nuts",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "sprinkles"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "sugar decorations"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "nonpareils"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "cocoa nibs"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "coconut"
+   }
+  ]
+ },
+ "coarse salt (such as kosher or sea salt) for sprinkling on top": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "coarse salt for sprinkling on top",
+  "alternatives": []
+ },
+ "coconut oil or sunflower oil": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "coconut oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "sunflower oil"
+   }
+  ]
+ },
+ "coconut oil or sunflower oil for frying": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "coconut oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "sunflower oil"
+   }
+  ]
+ },
+ "cream or vanilla ice cream, to serve": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "cream",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vanilla ice cream"
+   }
+  ]
+ },
+ "crushed peanuts or sesame seeds for garnish": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "peanuts",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "sesame seeds"
+   }
+  ]
+ },
+ "extra cocoa powder and/or melted white chocolate, to serve (optional)": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "extra cocoa powder",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "white chocolate"
+   }
+  ]
+ },
+ "fresh basil or parsley (optional)": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "basil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "parsley"
+   }
+  ]
+ },
+ "grated zest of 1 large or 2 small untreated oranges": {
+  "quantity": 1,
+  "unit": null,
+  "ingredient": "zest of",
+  "alternatives": [
+   {
+    "quantity": 2,
+    "unit": null,
+    "ingredient": "untreated oranges"
+   }
+  ]
+ },
+ "green onion finely chopped or thinly shredded": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "green onion",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "thinly shredded green onion"
+   }
+  ]
+ },
+ "handful of yu choy, bok choy, napa cabbage or any green leafy vegetables": {
+  "quantity": 0,
+  "unit": "handful",
+  "ingredient": "yu choy",
+  "alternatives": []
+ },
+ "juice of ½–1 lemon, or more to taste": {
+  "quantity": 0.5,
+  "unit": null,
+  "ingredient": "lemon",
+  "alternatives": []
+ },
+ "kerupuk or prawn crackers": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "kerupuk",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "prawn crackers"
+   }
+  ]
+ },
+ "lettuce or micro greens": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "lettuce",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "micro greens"
+   }
+  ]
+ },
+ "oil or butter a little": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "butter a little"
+   }
+  ]
+ },
+ "optional toppings: extra drizzle of olive oil, chopped fresh parsley, sprinkle of ground sumac or paprika, toasted pine nuts": {
+  "quantity": 0,
+  "unit": "drizzle",
+  "ingredient": "toppings: extraof olive oil",
+  "alternatives": []
+ },
+ "or": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "or",
+  "alternatives": []
+ },
+ "palm or brown sugar to taste": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "palm sugar",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "brown sugar"
+   }
+  ]
+ },
+ "parsley or basil": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "parsley",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "basil"
+   }
+  ]
+ },
+ "shallots or small onions 6, trimmed, peeled and left whole": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "shallots",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "onions"
+   }
+  ]
+ },
+ "sherry, or dry vermouth": {
+  "quantity": 0,
+  "unit": null,
+  "ingredient": "sherry",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "vermouth"
+   }
+  ]
+ },
+ "sliced banana stem or shredded banana blossom handful (optional)": {
+  "quantity": 0,
+  "unit": "handful",
+  "ingredient": "banana stem",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "banana blossom"
+   }
+  ]
+ },
+ "small bunch Mitsuba (Japanese parsley) (or green onion/scallion)": {
+  "quantity": 0,
+  "unit": "bunch",
+  "ingredient": "Mitsuba",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "green onion/scallion"
+   }
+  ]
+ },
+ "¼ cup (or more) apple cider vinegar": {
+  "quantity": 0.25,
+  "unit": "cup",
+  "ingredient": "apple cider vinegar",
+  "alternatives": []
+ },
+ "¼ cup rum, or as needed to cover currants": {
+  "quantity": 0.25,
+  "unit": "cup",
+  "ingredient": "rum",
+  "alternatives": []
+ },
+ "¼ cup shaoxing cooking wine (or dry sherry)": {
+  "quantity": 0.25,
+  "unit": "cup",
+  "ingredient": "shaoxing cooking wine",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "sherry"
+   }
+  ]
+ },
+ "¼ teaspoon ground black or white pepper": {
+  "quantity": 0.25,
+  "unit": "teaspoon",
+  "ingredient": "black pepper",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "white pepper"
+   }
+  ]
+ },
+ "½ C. creme fraiche or sour cream": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "creme fraiche",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "sour cream"
+   }
+  ]
+ },
+ "½ cup chopped pecans (or other nut of choice, unsalted)": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "pecans",
+  "alternatives": []
+ },
+ "½ cup coarsely chopped chives or scallions": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "chives",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "scallions"
+   }
+  ]
+ },
+ "½ cup dried kidney beans, soaked overnight, drained, or one 15-oz. can kidney beans, rinsed": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "kidney beans",
+  "alternatives": [
+   {
+    "quantity": 15,
+    "unit": "can",
+    "ingredient": "kidney beans"
+   }
+  ]
+ },
+ "½ cup fruit (I like fresh or frozen blueberries or raspberries, or sliced fresh strawberries)": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "fruit",
+  "alternatives": []
+ },
+ "½ cup maple syrup or honey": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "maple syrup",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "honey"
+   }
+  ]
+ },
+ "½ cup matchstick-cut or diced root vegetables, such as carrot, parsnip, and/or burdock (gobo)": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "matchstick-cut",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "root vegetables"
+   },
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "burdock"
+   }
+  ]
+ },
+ "½ cup melted coconut oil or olive oil": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "coconut oil",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "olive oil"
+   }
+  ]
+ },
+ "½ cup milk of choice for a very thick consistency, or up to ⅔ cup milk for a lighter consistency": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "milk of choice for a very consistency",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "up to milk for a lighter consistency"
+   }
+  ]
+ },
+ "½ fennel bulb (or 1 small bulb), trimmed and finely chopped": {
+  "quantity": 0.5,
+  "unit": null,
+  "ingredient": "fennel bulb",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": null,
+    "ingredient": "bulb"
+   }
+  ]
+ },
+ "½ large nashi (Asian pear), peeled and finely grated or pureed": {
+  "quantity": 0.5,
+  "unit": null,
+  "ingredient": "nashi",
+  "alternatives": []
+ },
+ "½ lb ground chicken (227 g; you can also mince the chicken thighs (or use a food processor). I recommend using thighs.)": {
+  "quantity": 0.5,
+  "unit": "pound",
+  "ingredient": "chicken",
+  "alternatives": [
+   {
+    "quantity": 227,
+    "unit": "can",
+    "ingredient": "you can also the chicken thighs I recommend using thighs"
+   }
+  ]
+ },
+ "½ lb sliced pork belly (227 g: or your choice of meat, seafood, or extra vegetables/mushrooms)": {
+  "quantity": 0.5,
+  "unit": "pound",
+  "ingredient": "pork belly",
+  "alternatives": [
+   {
+    "quantity": 227,
+    "unit": "gram",
+    "ingredient": null
+   }
+  ]
+ },
+ "½ of a whole roasting chicken (or a leftover roasted chicken carcass)": {
+  "quantity": 0.5,
+  "unit": null,
+  "ingredient": "roasting chicken",
+  "alternatives": []
+ },
+ "½ pound Korean radish (or daikon) cut into matchsticks": {
+  "quantity": 0.5,
+  "unit": "pound",
+  "ingredient": "Korean radish cut into matchsticks",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "daikon"
+   }
+  ]
+ },
+ "½ pound Persian noodles, available in Middle Eastern specialty food stores, or linguine, broken in half": {
+  "quantity": 0.5,
+  "unit": "pound",
+  "ingredient": "Persian noodles",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "linguine"
+   }
+  ]
+ },
+ "½ pound ground turkey, or beef": {
+  "quantity": 0.5,
+  "unit": "pound",
+  "ingredient": "turkey",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "beef"
+   }
+  ]
+ },
+ "½ pound pork shoulder (or pork belly)": {
+  "quantity": 0.5,
+  "unit": "pound",
+  "ingredient": "pork shoulder",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "pork belly"
+   }
+  ]
+ },
+ "½ small yellow or red onion": {
+  "quantity": 0.5,
+  "unit": null,
+  "ingredient": "yellow onion",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "red onion"
+   }
+  ]
+ },
+ "½ tbsp fried shallots or onions (optional)": {
+  "quantity": 0.5,
+  "unit": "tablespoon",
+  "ingredient": "shallots",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "onions"
+   }
+  ]
+ },
+ "½ to ¾ cup panko or regular breadcrumbs": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "panko",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "regular breadcrumbs"
+   }
+  ]
+ },
+ "½ tsp ground roasted Sichuan pepper OR": {
+  "quantity": 0.5,
+  "unit": "teaspoon",
+  "ingredient": "Sichuan pepper",
+  "alternatives": []
+ },
+ "½ tsp terasi (shrimp paste) OR": {
+  "quantity": 0.5,
+  "unit": "teaspoon",
+  "ingredient": "terasi",
+  "alternatives": []
+ },
+ "½ white onion (or any sweet onion, thinly sliced - don't skip this, it really adds a lot of flavor to the final dish)": {
+  "quantity": 0.5,
+  "unit": "teaspoon",
+  "ingredient": "white onion",
+  "alternatives": []
+ },
+ "½cup cooked Great Northern beans or cannellini beans, rinsed and drained": {
+  "quantity": 0.5,
+  "unit": "cup",
+  "ingredient": "Great Northern beans",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "cannellini beans"
+   }
+  ]
+ },
+ "¾ cup dried cranberries (or whatever fruit you prefer!)": {
+  "quantity": 0.75,
+  "unit": "cup",
+  "ingredient": "cranberries",
+  "alternatives": []
+ },
+ "¾ cup potato flour (or substitute cornflour)": {
+  "quantity": 0.75,
+  "unit": "cup",
+  "ingredient": "potato flour",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "cornflour"
+   }
+  ]
+ },
+ "¾ lb thinly sliced beef (chuck or rib eye) (12 oz or 340 g)": {
+  "quantity": 0.75,
+  "unit": "pound",
+  "ingredient": "beef",
+  "alternatives": [
+   {
+    "quantity": 12,
+    "unit": "ounce",
+    "ingredient": null
+   },
+   {
+    "quantity": 340,
+    "unit": "gram",
+    "ingredient": null
+   }
+  ]
+ },
+ "⅓ cup Korean radish (or daikon radish), sliced thinly": {
+  "quantity": 0.333,
+  "unit": "cup",
+  "ingredient": "Korean radish",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "daikon radish"
+   }
+  ]
+ },
+ "⅓ cup all-purpose flour, or as needed to make thin, pipe-able dough": {
+  "quantity": 0.333,
+  "unit": "cup",
+  "ingredient": "all-purpose flour",
+  "alternatives": []
+ },
+ "⅓ cup dry white wine or water": {
+  "quantity": 0.333,
+  "unit": "cup",
+  "ingredient": "white wine",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "water"
+   }
+  ]
+ },
+ "⅓ cup homemade muesli, or ⅓ cup old-fashioned oats plus ¼ teaspoon ground cinnamon": {
+  "quantity": 0.333,
+  "unit": "cup",
+  "ingredient": "muesli",
+  "alternatives": [
+   {
+    "quantity": 0.333,
+    "unit": "cup",
+    "ingredient": "old-fashioned oats plus 1/4 teaspoon cinnamon"
+   }
+  ]
+ },
+ "⅓ cup lemon juice, or more to taste": {
+  "quantity": 0.333,
+  "unit": "cup",
+  "ingredient": "lemon juice",
+  "alternatives": []
+ },
+ "⅓ cup white or turbinado sugar": {
+  "quantity": 0.333,
+  "unit": "cup",
+  "ingredient": "white sugar",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "turbinado sugar"
+   }
+  ]
+ },
+ "⅓ shimeji mushrooms (1 oz or 28 g; bottom 1/2\" trimmed)": {
+  "quantity": 0.333,
+  "unit": "ounce",
+  "ingredient": "shimeji mushrooms",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "ounce",
+    "ingredient": null
+   }
+  ]
+ },
+ "⅛ teaspoon citric salt (or 1 tablespoon lemon juice)": {
+  "quantity": 0.125,
+  "unit": "teaspoon",
+  "ingredient": "citric salt",
+  "alternatives": [
+   {
+    "quantity": 1,
+    "unit": "tablespoon",
+    "ingredient": "lemon juice"
+   }
+  ]
+ },
+ "⅛ teaspoon white vinegar or lemon juice": {
+  "quantity": 0.125,
+  "unit": "teaspoon",
+  "ingredient": "white vinegar",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "lemon juice"
+   }
+  ]
+ }
+}
