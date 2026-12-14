@@ -228,7 +228,7 @@ describe('parseRecipeText with ingredient markers', () => {
 
 	it('keeps highlighting unmarked mentions without an amount', () => {
 		expect(render('Dice the onion, then fry the {onion}.')).toBe(
-			'Dice the <span class="text-primary"><b>onion</b></span>, then fry the <span class="text-primary"><b>onion</b> <span class="whitespace-nowrap">(1)</span></span>.'
+			'Dice the <span class="ing-link text-primary cursor-pointer underline decoration-dotted decoration-1 underline-offset-4" data-ing="0" role="button" tabindex="0"><b>onion</b></span>, then fry the <span class="text-primary"><b>onion</b> <span class="whitespace-nowrap">(1)</span></span>.'
 		)
 	})
 
