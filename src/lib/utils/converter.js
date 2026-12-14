@@ -972,7 +972,7 @@ export function parseRecipeText(
 	const formatText = (text) => {
 		let result = parseTemperature(text, toSystem, fromSystem, lang)
 		result = parseTimings(result, lang)
-		return ingredients ? matchIngredients(result, ingredients) : result
+		return ingredients ? matchIngredients(result, ingredients, lang) : result
 	}
 	/** @param {import('./ingredientMarkers.js').LocatedMarker} marker */
 	const formatMarker = (marker) =>

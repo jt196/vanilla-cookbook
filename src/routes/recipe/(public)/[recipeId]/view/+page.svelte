@@ -610,7 +610,15 @@
 					}
 				]}
 				onSave={saveFields}>
-				<RecipeViewDirections {directionLines} {sanitizedDirections} {loadingIngredients} />
+				<RecipeViewDirections
+					{directionLines}
+					{sanitizedDirections}
+					{loadingIngredients}
+					ingredients={convertedIngredients}
+					{scale}
+					system={selectedSystem}
+					useSymbol={!!viewUser.ingSymbol}
+					lang={viewUser.language} />
 			</InlineEdit>
 			<InlineEdit
 				{editing}
