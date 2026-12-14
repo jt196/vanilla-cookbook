@@ -50,7 +50,15 @@ jobs:
         run: chmod +x android/gradlew
 
       - name: Build release APK
-        run: cd android && ./gradlew assembleRelease
+        env:
+          APP_VERSION_NAME: ${{ github.event.release.tag_name || github.ref_name }}
+          APP_VERSION_CODE: ${{ github.run_number }}
+        run: |
+          # Strip the leading "v" from release tags; branch names keep a slash-free form
+          version_name="${APP_VERSION_NAME#v}"
+          version_name="${version_name//\//-}"
+          cd android && ./gradlew assembleRelease \
+            -PappVersionName="$version_name" -PappVersionCode="$APP_VERSION_CODE"
 
       # PR builds only check that the app compiles. Signing needs the repository secrets,
       # which Dependabot PRs don't get.
