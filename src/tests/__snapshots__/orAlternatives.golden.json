@@ -19,7 +19,7 @@
    {
     "quantity": null,
     "unit": null,
-    "ingredient": "radicchio leaves**"
+    "ingredient": "radicchio leaves"
    }
   ]
  },
@@ -103,8 +103,14 @@
  "1 1/2 lbs boneless, skinless chicken thighs or chicken breasts* (I used half thighs and half breasts)": {
   "quantity": 1.5,
   "unit": "pound",
-  "ingredient": "boneless",
-  "alternatives": []
+  "ingredient": "boneless skinless chicken thighs",
+  "alternatives": [
+   {
+    "quantity": null,
+    "unit": null,
+    "ingredient": "chicken breasts"
+   }
+  ]
  },
  "1 1/2 pounds chicken (breast or thigh meat) cut into bite-sized pieces": {
   "quantity": 1.5,
@@ -295,7 +301,7 @@
  "1 Turkish or 1/2 California bay leaf": {
   "quantity": 1,
   "unit": null,
-  "ingredient": "Turkish",
+  "ingredient": "Turkish bay leaf",
   "alternatives": [
    {
     "quantity": 0.5,
@@ -4241,7 +4247,7 @@
    {
     "quantity": null,
     "unit": null,
-    "ingredient": "rice syrup*"
+    "ingredient": "rice syrup"
    }
   ]
  },
@@ -7158,7 +7164,7 @@
    {
     "quantity": null,
     "unit": null,
-    "ingredient": "coconut flakes*"
+    "ingredient": "coconut flakes"
    }
   ]
  },
