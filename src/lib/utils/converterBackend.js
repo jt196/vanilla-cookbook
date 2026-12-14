@@ -111,10 +111,14 @@ export async function convertIngredientsBackend(
 		// Get cached Fuse instance (creates new one if cache is empty)
 		const fuse = await getCachedFuse()
 
-		// Convert each ingredient using cached Fuse instance
-		return ingredients.map((ingredient) => {
+		/**
+		 * @param {any} ingredient
+		 * @param {string} from - The system the ingredient is written in
+		 * @returns {any}
+		 */
+		const convertOne = (ingredient, from) => {
 			// If the target system matches the source, just normalise so symbols/plurals are populated.
-			if (toSystem === fromSystem) {
+			if (toSystem === from) {
 				return normalizeIngredient({ ...ingredient }, {}, lang)
 			}
 
@@ -123,14 +127,7 @@ export async function convertIngredientsBackend(
 				return normalizeIngredient({ ...ingredient }, {}, lang)
 			}
 
-			const converted = manipulateIngredient(
-				ingredient,
-				fromSystem,
-				toSystem,
-				fuse,
-				lang,
-				savedMatches
-			)
+			const converted = manipulateIngredient(ingredient, from, toSystem, fuse, lang, savedMatches)
 
 			// If the conversion failed, return the normalised original ingredient
 			if (!converted || converted.error) {
@@ -139,6 +136,28 @@ export async function convertIngredientsBackend(
 
 			// Normalise converted output to ensure symbols/unitPlural are set
 			return normalizeIngredient({ ...converted }, {}, lang)
+		}
+
+		// Convert each ingredient using cached Fuse instance
+		return ingredients.map((ingredient) => {
+			const converted = convertOne(ingredient, fromSystem)
+			if (!Array.isArray(ingredient.alternatives) || !ingredient.alternatives.length) {
+				return converted
+			}
+			// "1 kg sugar or 1.2kg honey": each alternative from its own system, so that
+			// "1 cup flour or 125g oat flour" converts the cup but leaves grams as grams
+			return {
+				...converted,
+				alternatives: ingredient.alternatives.map((alt) => {
+					if (!alt?.unit) return alt
+					// "(or 1L)" names no ingredient: look up the main one's density instead
+					const lookup = alt.ingredient ? alt : { ...alt, ingredient: ingredient.ingredient }
+					return {
+						...convertOne(lookup, alt.unitSystem || fromSystem),
+						ingredient: alt.ingredient
+					}
+				})
+			}
 		})
 	} catch (error) {
 		console.error('Error converting ingredients:', error)

@@ -65,4 +65,32 @@ describe('unit conversion golden snapshot', () => {
 		expect(repeatPass).toBe(0)
 		expect(firstPass).toBeLessThanOrEqual(FIRST_PASS_BUDGET)
 	}, 120000)
+
+	it('converts each "or" alternative from its own unit system', async () => {
+		const [line] = await convertIngredientsBackend(
+			[
+				{
+					quantity: 1,
+					unit: 'cup',
+					ingredient: 'milk',
+					unitSystem: 'americanVolumetric',
+					alternatives: [
+						{ quantity: 2, unit: 'cup', ingredient: 'water', unitSystem: 'americanVolumetric' },
+						{ quantity: 250, unit: 'gram', ingredient: 'yoghurt', unitSystem: 'metric' },
+						{ quantity: null, unit: null, ingredient: 'cream', unitSystem: null }
+					]
+				}
+			],
+			'americanVolumetric',
+			'metric',
+			false,
+			'eng'
+		)
+		const [water, yoghurt, cream] = line.alternatives
+		expect(line.unit).not.toBe('cup')
+		expect(water.unit).not.toBe('cup')
+		expect(water.quantity).toBeGreaterThan(400)
+		expect(yoghurt).toMatchObject({ quantity: 250, unit: 'gram', symbol: 'g' })
+		expect(cream).toMatchObject({ quantity: null, unit: null, ingredient: 'cream' })
+	})
 })

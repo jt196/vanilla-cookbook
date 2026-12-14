@@ -24,11 +24,25 @@
     "ingredient": "thincountry bread",
     "minQty": 2,
     "maxQty": 2,
-    "additional": "or two handfuls good, coarse breadcrumbs",
+    "additional": "coarse breadcrumbs",
     "originalString": "2 thin slices country bread, or two handfuls good, homemade coarse breadcrumbs",
     "unitSystem": null,
     "instructions": [
      "homemade"
+    ],
+    "alternatives": [
+     {
+      "quantity": 2,
+      "unit": "handful",
+      "unitPlural": "handfuls",
+      "symbol": "",
+      "ingredient": "good",
+      "additional": null,
+      "minQty": 2,
+      "maxQty": 2,
+      "originalString": "two handfuls good",
+      "unitSystem": null
+     }
     ]
    },
    {
@@ -73,13 +87,29 @@
     "ingredient": "pecorino cheese",
     "minQty": 28.5,
     "maxQty": 28.5,
-    "additional": "or handful, plus additional",
+    "additional": "plus additional",
     "originalString": "1/4 cup (or small handful) grated pecorino cheese, plus additional for garnish",
     "unitSystem": "americanVolumetric",
     "toServe": true,
+    "alternatives": [
+     {
+      "quantity": null,
+      "unit": null,
+      "unitPlural": null,
+      "symbol": null,
+      "ingredient": "small handful",
+      "additional": null,
+      "instructions": [
+       "small"
+      ],
+      "minQty": null,
+      "maxQty": null,
+      "originalString": "small handful",
+      "unitSystem": null
+     }
+    ],
     "instructions": [
-     "grated",
-     "small"
+     "grated"
     ],
     "dryIngredient": {
      "id": 693,
@@ -130,16 +160,39 @@
     "unitSystem": "americanVolumetric",
     "alternatives": [
      {
-      "quantity": 0.25,
-      "unit": "cup",
-      "unitPlural": "cups",
-      "symbol": "c",
-      "ingredient": "50 ml",
+      "quantity": 45,
+      "unit": "gram",
+      "unitPlural": "grams",
+      "symbol": "g",
+      "ingredient": null,
       "additional": null,
-      "minQty": 0.25,
-      "maxQty": 0.25,
-      "originalString": "scant 1/4 cup or ~50ml",
-      "unitSystem": "americanVolumetric"
+      "minQty": 45,
+      "maxQty": 45,
+      "originalString": "1/4 cup",
+      "unitSystem": "americanVolumetric",
+      "dryIngredient": {
+       "id": 2330,
+       "name": "Lemon Crumbles",
+       "gramsPerCup": 180
+      },
+      "usedDefaultDensity": false,
+      "matchType": "word",
+      "matchedWord": "lemon",
+      "matchScore": 0.007568328950209746,
+      "matchConfidence": "guess",
+      "matchText": "one lemon"
+     },
+     {
+      "quantity": 50,
+      "unit": "milliliter",
+      "unitPlural": "milliliters",
+      "symbol": "ml",
+      "ingredient": null,
+      "additional": null,
+      "minQty": 50,
+      "maxQty": 50,
+      "originalString": "50ml",
+      "unitSystem": "metric"
      }
     ],
     "instructions": [
@@ -224,11 +277,25 @@
     "ingredient": "thincountry bread",
     "minQty": 2,
     "maxQty": 2,
-    "additional": "or two handfuls good, coarse breadcrumbs",
+    "additional": "coarse breadcrumbs",
     "originalString": "2 thin slices country bread, or two handfuls good, homemade coarse breadcrumbs",
     "unitSystem": null,
     "instructions": [
      "homemade"
+    ],
+    "alternatives": [
+     {
+      "quantity": 2,
+      "unit": "handful",
+      "unitPlural": "handfuls",
+      "symbol": "",
+      "ingredient": "good",
+      "additional": null,
+      "minQty": 2,
+      "maxQty": 2,
+      "originalString": "two handfuls good",
+      "unitSystem": null
+     }
     ]
    },
    {
@@ -268,13 +335,29 @@
     "ingredient": "pecorino cheese",
     "minQty": 1,
     "maxQty": 1,
-    "additional": "or handful, plus additional",
+    "additional": "plus additional",
     "originalString": "1/4 cup (or small handful) grated pecorino cheese, plus additional for garnish",
     "unitSystem": "americanVolumetric",
     "toServe": true,
+    "alternatives": [
+     {
+      "quantity": null,
+      "unit": null,
+      "unitPlural": null,
+      "symbol": null,
+      "ingredient": "small handful",
+      "additional": null,
+      "instructions": [
+       "small"
+      ],
+      "minQty": null,
+      "maxQty": null,
+      "originalString": "small handful",
+      "unitSystem": null
+     }
+    ],
     "instructions": [
-     "grated",
-     "small"
+     "grated"
     ],
     "dryIngredient": {
      "id": 693,
@@ -320,16 +403,39 @@
     "unitSystem": "americanVolumetric",
     "alternatives": [
      {
-      "quantity": 0.25,
-      "unit": "cup",
-      "unitPlural": "cups",
-      "symbol": "c",
-      "ingredient": "50 ml",
+      "quantity": 1.6,
+      "unit": "ounce",
+      "unitPlural": "ounces",
+      "symbol": "oz",
+      "ingredient": null,
       "additional": null,
-      "minQty": 0.25,
-      "maxQty": 0.25,
-      "originalString": "scant 1/4 cup or ~50ml",
-      "unitSystem": "americanVolumetric"
+      "minQty": 1.6,
+      "maxQty": 1.6,
+      "originalString": "1/4 cup",
+      "unitSystem": "americanVolumetric",
+      "dryIngredient": {
+       "id": 2330,
+       "name": "Lemon Crumbles",
+       "gramsPerCup": 180
+      },
+      "usedDefaultDensity": false,
+      "matchType": "word",
+      "matchedWord": "lemon",
+      "matchScore": 0.007568328950209746,
+      "matchConfidence": "guess",
+      "matchText": "one lemon"
+     },
+     {
+      "quantity": 1.8,
+      "unit": "ounce",
+      "unitPlural": "ounces",
+      "symbol": "oz",
+      "ingredient": null,
+      "additional": null,
+      "minQty": 50,
+      "maxQty": 50,
+      "originalString": "50ml",
+      "unitSystem": "metric"
      }
     ],
     "instructions": [
@@ -3047,10 +3153,10 @@
     "unitSystem": "americanVolumetric",
     "alternatives": [
      {
-      "quantity": 28,
-      "unit": "gram",
-      "unitPlural": "grams",
-      "symbol": "g",
+      "quantity": 1,
+      "unit": "ounce",
+      "unitPlural": "ounces",
+      "symbol": "oz",
       "ingredient": null,
       "additional": null,
       "minQty": 28,
@@ -3956,8 +4062,13 @@
       ],
       "minQty": 0.5,
       "maxQty": 0.5,
-      "originalString": "or 1/2 teaspoon dried oregano",
-      "unitSystem": null
+      "originalString": "1/2 teaspoon dried oregano",
+      "unitSystem": null,
+      "matchType": "fallback",
+      "matchScore": 1,
+      "matchConfidence": "none",
+      "matchText": "oregano",
+      "densityUnknown": true
      }
     ],
     "instructions": [
@@ -4170,8 +4281,13 @@
       ],
       "minQty": 0.5,
       "maxQty": 0.5,
-      "originalString": "or 1/2 teaspoon dried oregano",
-      "unitSystem": null
+      "originalString": "1/2 teaspoon dried oregano",
+      "unitSystem": null,
+      "matchType": "fallback",
+      "matchScore": 1,
+      "matchConfidence": "none",
+      "matchText": "oregano",
+      "densityUnknown": true
      }
     ],
     "instructions": [
@@ -6040,10 +6156,10 @@
     "unitSystem": null,
     "alternatives": [
      {
-      "quantity": 0.25,
-      "unit": "teaspoon",
-      "unitPlural": "teaspoons",
-      "symbol": "tsp",
+      "quantity": 1.23,
+      "unit": "gram",
+      "unitPlural": "grams",
+      "symbol": "g",
       "ingredient": "teaspoon per pound of meat",
       "additional": null,
       "minQty": 0.25,
@@ -6121,16 +6237,27 @@
     "unitSystem": null,
     "alternatives": [
      {
-      "quantity": 0.25,
+      "quantity": 0.4,
       "unit": "teaspoon",
       "unitPlural": "teaspoons",
       "symbol": "tsp",
       "ingredient": "teaspoon per pound of meat",
       "additional": null,
-      "minQty": 0.25,
-      "maxQty": 0.25,
+      "minQty": 0.1,
+      "maxQty": 0.1,
       "originalString": "( 1/4 teaspoon per pound of meat)",
-      "unitSystem": null
+      "unitSystem": null,
+      "dryIngredient": {
+       "id": 2894,
+       "name": "Persimmon, dried",
+       "gramsPerCup": 160
+      },
+      "usedDefaultDensity": false,
+      "matchType": "word",
+      "matchedWord": "per",
+      "matchScore": 0.007568328950209746,
+      "matchConfidence": "guess",
+      "matchText": "teaspoon per pound of meat"
      }
     ],
     "dryIngredient": {
@@ -6212,10 +6339,10 @@
     "unitSystem": null,
     "alternatives": [
      {
-      "quantity": 0.25,
-      "unit": "teaspoon",
-      "unitPlural": "teaspoons",
-      "symbol": "tsp",
+      "quantity": 0,
+      "unit": "ounce",
+      "unitPlural": "ounces",
+      "symbol": "oz",
       "ingredient": "teaspoon per pound of meat",
       "additional": null,
       "minQty": 0.25,
@@ -6285,10 +6412,10 @@
     "unitSystem": null,
     "alternatives": [
      {
-      "quantity": 15,
-      "unit": "ounce",
-      "unitPlural": "ounces",
-      "symbol": "oz",
+      "quantity": 425.24,
+      "unit": "gram",
+      "unitPlural": "grams",
+      "symbol": "g",
       "ingredient": null,
       "additional": null,
       "minQty": 15,
@@ -6355,20 +6482,32 @@
     "ingredient": "carrots",
     "minQty": 142,
     "maxQty": 142,
-    "additional": "or 1 cup matchstick cut carrots",
+    "additional": null,
     "originalString": "1 cup shredded carrots (or 1 cup matchstick cut carrots)",
     "unitSystem": "americanVolumetric",
     "alternatives": [
      {
-      "quantity": 1,
-      "unit": "cup",
-      "unitPlural": "cups",
-      "symbol": "c",
+      "quantity": 142,
+      "unit": "gram",
+      "unitPlural": "grams",
+      "symbol": "g",
       "ingredient": "matchstick cut carrots",
-      "minQty": 1,
-      "maxQty": 1,
-      "originalString": "1 cup matchstick cut carrots)",
-      "unitSystem": "americanVolumetric"
+      "additional": null,
+      "minQty": 142,
+      "maxQty": 142,
+      "originalString": "1 cup matchstick cut carrots",
+      "unitSystem": "americanVolumetric",
+      "dryIngredient": {
+       "id": 585,
+       "name": "Carrots (diced)",
+       "gramsPerCup": 142
+      },
+      "usedDefaultDensity": false,
+      "matchType": "word",
+      "matchedWord": "carrots",
+      "matchScore": 0.007568328950209746,
+      "matchConfidence": "guess",
+      "matchText": "matchstick cut carrots"
      }
     ],
     "instructions": [
@@ -6761,20 +6900,32 @@
     "ingredient": "carrots",
     "minQty": 5,
     "maxQty": 5,
-    "additional": "or 1 cup matchstick cut carrots",
+    "additional": null,
     "originalString": "1 cup shredded carrots (or 1 cup matchstick cut carrots)",
     "unitSystem": "americanVolumetric",
     "alternatives": [
      {
-      "quantity": 1,
-      "unit": "cup",
-      "unitPlural": "cups",
-      "symbol": "c",
+      "quantity": 5,
+      "unit": "ounce",
+      "unitPlural": "ounces",
+      "symbol": "oz",
       "ingredient": "matchstick cut carrots",
-      "minQty": 1,
-      "maxQty": 1,
-      "originalString": "1 cup matchstick cut carrots)",
-      "unitSystem": "americanVolumetric"
+      "additional": null,
+      "minQty": 5,
+      "maxQty": 5,
+      "originalString": "1 cup matchstick cut carrots",
+      "unitSystem": "americanVolumetric",
+      "dryIngredient": {
+       "id": 585,
+       "name": "Carrots (diced)",
+       "gramsPerCup": 142
+      },
+      "usedDefaultDensity": false,
+      "matchType": "word",
+      "matchedWord": "carrots",
+      "matchScore": 0.007568328950209746,
+      "matchConfidence": "guess",
+      "matchText": "matchstick cut carrots"
      }
     ],
     "instructions": [
@@ -8093,6 +8244,12 @@
     "additional": null,
     "originalString": "1 medium/large sweet Vidalia or yellow onion, diced small",
     "unitSystem": null,
+    "instructions": [
+     "medium",
+     "large",
+     "diced",
+     "small"
+    ],
     "alternatives": [
      {
       "quantity": null,
@@ -8100,17 +8257,12 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "yellow onion",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "yellow onion",
       "unitSystem": null
      }
-    ],
-    "instructions": [
-     "medium",
-     "large",
-     "diced",
-     "small"
     ]
    },
    {
@@ -8156,23 +8308,36 @@
     "additional": null,
     "originalString": "2 to 3 teaspoons ground ginger or 1 tablespoon fresh ginger, finely chopped",
     "unitSystem": null,
-    "alternatives": [
-     {
-      "quantity": 1,
-      "unit": "tablespoon",
-      "unitPlural": "tablespoons",
-      "symbol": "tbs",
-      "ingredient": null,
-      "minQty": 1,
-      "maxQty": 1,
-      "originalString": "1 tablespoon ginger",
-      "unitSystem": null
-     }
-    ],
     "instructions": [
      "ground",
-     "fresh",
      "finely chopped"
+    ],
+    "alternatives": [
+     {
+      "quantity": 14.2,
+      "unit": "gram",
+      "unitPlural": "grams",
+      "symbol": "g",
+      "ingredient": "fresh ginger",
+      "additional": null,
+      "minQty": 14.2,
+      "maxQty": 14.2,
+      "originalString": "1 tablespoon fresh ginger",
+      "instructions": [
+       "fresh"
+      ],
+      "unitSystem": null,
+      "dryIngredient": {
+       "id": 2026,
+       "name": "Ginger (fresh, sliced)",
+       "gramsPerCup": 228
+      },
+      "usedDefaultDensity": false,
+      "matchType": "fuzzy",
+      "matchScore": 0.5,
+      "matchConfidence": "guess",
+      "matchText": "fresh ginger"
+     }
     ],
     "dryIngredient": {
      "id": 2027,
@@ -8424,11 +8589,37 @@
     "ingredient": "rice",
     "minQty": 0,
     "maxQty": 0,
-    "additional": "quinoa, or naan",
+    "additional": null,
     "originalString": "rice, quinoa, or naan, optional for serving",
     "unitSystem": null,
     "optional": true,
-    "toServe": true
+    "toServe": true,
+    "alternatives": [
+     {
+      "quantity": null,
+      "unit": null,
+      "unitPlural": null,
+      "symbol": null,
+      "ingredient": "quinoa",
+      "additional": null,
+      "minQty": null,
+      "maxQty": null,
+      "originalString": "quinoa",
+      "unitSystem": null
+     },
+     {
+      "quantity": null,
+      "unit": null,
+      "unitPlural": null,
+      "symbol": null,
+      "ingredient": "naan",
+      "additional": null,
+      "minQty": null,
+      "maxQty": null,
+      "originalString": "naan",
+      "unitSystem": null
+     }
+    ]
    }
   ]
  },
@@ -8465,6 +8656,12 @@
     "additional": null,
     "originalString": "1 medium/large sweet Vidalia or yellow onion, diced small",
     "unitSystem": null,
+    "instructions": [
+     "medium",
+     "large",
+     "diced",
+     "small"
+    ],
     "alternatives": [
      {
       "quantity": null,
@@ -8472,17 +8669,12 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "yellow onion",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "yellow onion",
       "unitSystem": null
      }
-    ],
-    "instructions": [
-     "medium",
-     "large",
-     "diced",
-     "small"
     ]
    },
    {
@@ -8528,23 +8720,31 @@
     "additional": null,
     "originalString": "2 to 3 teaspoons ground ginger or 1 tablespoon fresh ginger, finely chopped",
     "unitSystem": null,
-    "alternatives": [
-     {
-      "quantity": 1,
-      "unit": "tablespoon",
-      "unitPlural": "tablespoons",
-      "symbol": "tbs",
-      "ingredient": null,
-      "minQty": 1,
-      "maxQty": 1,
-      "originalString": "1 tablespoon ginger",
-      "unitSystem": null
-     }
-    ],
     "instructions": [
      "ground",
-     "fresh",
      "finely chopped"
+    ],
+    "alternatives": [
+     {
+      "quantity": 0.5,
+      "unit": "ounce",
+      "unitPlural": "ounces",
+      "symbol": "oz",
+      "ingredient": "fresh ginger",
+      "additional": null,
+      "minQty": 1,
+      "maxQty": 1,
+      "originalString": "1 tablespoon fresh ginger",
+      "instructions": [
+       "fresh"
+      ],
+      "unitSystem": null,
+      "matchType": "fuzzy",
+      "matchScore": 0.5,
+      "matchConfidence": "guess",
+      "matchText": "fresh ginger",
+      "usedDefaultDensity": false
+     }
     ],
     "matchType": "exact",
     "matchScore": 0.007568328950209746,
@@ -8766,11 +8966,37 @@
     "ingredient": "rice",
     "minQty": 0,
     "maxQty": 0,
-    "additional": "quinoa, or naan",
+    "additional": null,
     "originalString": "rice, quinoa, or naan, optional for serving",
     "unitSystem": null,
     "optional": true,
-    "toServe": true
+    "toServe": true,
+    "alternatives": [
+     {
+      "quantity": null,
+      "unit": null,
+      "unitPlural": null,
+      "symbol": null,
+      "ingredient": "quinoa",
+      "additional": null,
+      "minQty": null,
+      "maxQty": null,
+      "originalString": "quinoa",
+      "unitSystem": null
+     },
+     {
+      "quantity": null,
+      "unit": null,
+      "unitPlural": null,
+      "symbol": null,
+      "ingredient": "naan",
+      "additional": null,
+      "minQty": null,
+      "maxQty": null,
+      "originalString": "naan",
+      "unitSystem": null
+     }
+    ]
    }
   ]
  },
@@ -8834,7 +9060,12 @@
       "minQty": 100,
       "maxQty": 100,
       "originalString": "100% hydration, 1 cup",
-      "unitSystem": "americanVolumetric"
+      "unitSystem": "americanVolumetric",
+      "matchType": "fallback",
+      "matchScore": 1,
+      "matchConfidence": "none",
+      "matchText": "hydration",
+      "densityUnknown": true
      }
     ]
    },
@@ -8863,16 +9094,26 @@
     "unitSystem": "imperial",
     "alternatives": [
      {
-      "quantity": 0.25,
-      "unit": "cup",
-      "unitPlural": "cups",
-      "symbol": "c",
+      "quantity": 54,
+      "unit": "gram",
+      "unitPlural": "grams",
+      "symbol": "g",
       "ingredient": null,
       "additional": null,
-      "minQty": 0.25,
-      "maxQty": 0.25,
+      "minQty": 54,
+      "maxQty": 54,
       "originalString": "1/4 cup",
-      "unitSystem": "americanVolumetric"
+      "unitSystem": "americanVolumetric",
+      "dryIngredient": {
+       "id": 4199,
+       "name": "Vegetable oil",
+       "gramsPerCup": 216
+      },
+      "usedDefaultDensity": false,
+      "matchType": "exact",
+      "matchScore": 8.569061098350962e-12,
+      "matchConfidence": "exact",
+      "matchText": "vegetable oil"
      }
     ]
    },
@@ -8916,16 +9157,26 @@
     "unitSystem": "imperial",
     "alternatives": [
      {
-      "quantity": 1,
-      "unit": "cup",
-      "unitPlural": "cups",
-      "symbol": "c",
+      "quantity": 177,
+      "unit": "gram",
+      "unitPlural": "grams",
+      "symbol": "g",
       "ingredient": null,
       "additional": null,
-      "minQty": 1,
-      "maxQty": 1,
+      "minQty": 177,
+      "maxQty": 177,
       "originalString": "1 cup",
-      "unitSystem": "americanVolumetric"
+      "unitSystem": "americanVolumetric",
+      "dryIngredient": {
+       "id": 2538,
+       "name": "Mini chocolate chips",
+       "gramsPerCup": 177
+      },
+      "usedDefaultDensity": false,
+      "matchType": "exact",
+      "matchScore": 9.287439764962262e-10,
+      "matchConfidence": "exact",
+      "matchText": "mini chocolate chips"
      }
     ]
    },
@@ -8942,16 +9193,26 @@
     "unitSystem": "imperial",
     "alternatives": [
      {
-      "quantity": 1,
-      "unit": "cup",
-      "unitPlural": "cups",
-      "symbol": "c",
+      "quantity": 120,
+      "unit": "gram",
+      "unitPlural": "grams",
+      "symbol": "g",
       "ingredient": null,
       "additional": null,
-      "minQty": 1,
-      "maxQty": 1,
+      "minQty": 120,
+      "maxQty": 120,
       "originalString": "1 cup",
-      "unitSystem": "americanVolumetric"
+      "unitSystem": "americanVolumetric",
+      "dryIngredient": {
+       "id": 15,
+       "name": "All-Purpose Flour",
+       "gramsPerCup": 120
+      },
+      "usedDefaultDensity": false,
+      "matchType": "exact",
+      "matchScore": 8.569061098350962e-12,
+      "matchConfidence": "exact",
+      "matchText": "all-purpose flour"
      }
     ]
    },
@@ -8968,16 +9229,26 @@
     "unitSystem": "imperial",
     "alternatives": [
      {
-      "quantity": 0.75,
-      "unit": "cup",
-      "unitPlural": "cups",
-      "symbol": "c",
+      "quantity": 148.5,
+      "unit": "gram",
+      "unitPlural": "grams",
+      "symbol": "g",
       "ingredient": null,
       "additional": null,
-      "minQty": 0.75,
-      "maxQty": 0.75,
+      "minQty": 148.5,
+      "maxQty": 148.5,
       "originalString": "3/4 cup",
-      "unitSystem": "americanVolumetric"
+      "unitSystem": "americanVolumetric",
+      "dryIngredient": {
+       "id": 2054,
+       "name": "Granulated Sugar",
+       "gramsPerCup": 198
+      },
+      "usedDefaultDensity": false,
+      "matchType": "exact",
+      "matchScore": 8.569061098350962e-12,
+      "matchConfidence": "exact",
+      "matchText": "granulated sugar"
      }
     ]
    },
@@ -9458,6 +9729,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "rigatoni",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "rigatoni",
@@ -9674,6 +9946,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "rigatoni",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "rigatoni",
@@ -9712,10 +9985,10 @@
     "unitSystem": null,
     "alternatives": [
      {
-      "quantity": 14,
-      "unit": "gram",
-      "unitPlural": "grams",
-      "symbol": "g",
+      "quantity": 0.5,
+      "unit": "ounce",
+      "unitPlural": "ounces",
+      "symbol": "oz",
       "ingredient": null,
       "additional": null,
       "minQty": 14,
@@ -9772,10 +10045,10 @@
     "unitSystem": null,
     "alternatives": [
      {
-      "quantity": 16,
-      "unit": "gram",
-      "unitPlural": "grams",
-      "symbol": "g",
+      "quantity": 0.6,
+      "unit": "ounce",
+      "unitPlural": "ounces",
+      "symbol": "oz",
       "ingredient": null,
       "additional": null,
       "minQty": 16,
@@ -9865,34 +10138,54 @@
     "unitSystem": "metric",
     "alternatives": [
      {
-      "quantity": 14,
-      "unit": "ounce",
-      "unitPlural": "ounces",
-      "symbol": "oz",
+      "quantity": 2.09,
+      "unit": "cup",
+      "unitPlural": "cups",
+      "symbol": "c",
       "ingredient": null,
       "additional": null,
       "instructions": [
        "mince"
       ],
-      "minQty": 14,
-      "maxQty": 14,
+      "minQty": 0.07,
+      "maxQty": 0.07,
       "originalString": "14oz pork mince",
-      "unitSystem": "imperial"
+      "unitSystem": "imperial",
+      "dryIngredient": {
+       "id": 3030,
+       "name": "Pork hash",
+       "gramsPerCup": 190
+      },
+      "usedDefaultDensity": false,
+      "matchType": "exact",
+      "matchScore": 0.007568328950209746,
+      "matchConfidence": "likely",
+      "matchText": "pork"
      },
      {
-      "quantity": 14,
-      "unit": "ounce",
-      "unitPlural": "ounces",
-      "symbol": "oz",
+      "quantity": 2.09,
+      "unit": "cup",
+      "unitPlural": "cups",
+      "symbol": "c",
       "ingredient": null,
       "additional": null,
       "instructions": [
        "mince"
       ],
-      "minQty": 14,
-      "maxQty": 14,
+      "minQty": 0.07,
+      "maxQty": 0.07,
       "originalString": "14oz pork mince",
-      "unitSystem": "imperial"
+      "unitSystem": "imperial",
+      "dryIngredient": {
+       "id": 3030,
+       "name": "Pork hash",
+       "gramsPerCup": 190
+      },
+      "usedDefaultDensity": false,
+      "matchType": "exact",
+      "matchScore": 0.007568328950209746,
+      "matchConfidence": "likely",
+      "matchText": "pork"
      }
     ],
     "dryIngredient": {
@@ -9919,34 +10212,54 @@
     "unitSystem": "metric",
     "alternatives": [
      {
-      "quantity": 14,
-      "unit": "ounce",
-      "unitPlural": "ounces",
-      "symbol": "oz",
+      "quantity": 1.63,
+      "unit": "cup",
+      "unitPlural": "cups",
+      "symbol": "c",
       "ingredient": null,
       "additional": null,
       "instructions": [
        "mince"
       ],
-      "minQty": 14,
-      "maxQty": 14,
+      "minQty": 0.06,
+      "maxQty": 0.06,
       "originalString": "14oz beef mince",
-      "unitSystem": "imperial"
+      "unitSystem": "imperial",
+      "dryIngredient": {
+       "id": 189,
+       "name": "Beef burgundy",
+       "gramsPerCup": 244
+      },
+      "usedDefaultDensity": false,
+      "matchType": "exact",
+      "matchScore": 0.007568328950209746,
+      "matchConfidence": "likely",
+      "matchText": "beef"
      },
      {
-      "quantity": 14,
-      "unit": "ounce",
-      "unitPlural": "ounces",
-      "symbol": "oz",
+      "quantity": 1.63,
+      "unit": "cup",
+      "unitPlural": "cups",
+      "symbol": "c",
       "ingredient": null,
       "additional": null,
       "instructions": [
        "mince"
       ],
-      "minQty": 14,
-      "maxQty": 14,
+      "minQty": 0.06,
+      "maxQty": 0.06,
       "originalString": "14oz beef mince",
-      "unitSystem": "imperial"
+      "unitSystem": "imperial",
+      "dryIngredient": {
+       "id": 189,
+       "name": "Beef burgundy",
+       "gramsPerCup": 244
+      },
+      "usedDefaultDensity": false,
+      "matchType": "exact",
+      "matchScore": 0.007568328950209746,
+      "matchConfidence": "likely",
+      "matchText": "beef"
      }
     ],
     "dryIngredient": {
@@ -10038,34 +10351,54 @@
     "unitSystem": "metric",
     "alternatives": [
      {
-      "quantity": 2,
-      "unit": "ounce",
-      "unitPlural": "ounces",
-      "symbol": "oz",
+      "quantity": 0.51,
+      "unit": "cup",
+      "unitPlural": "cups",
+      "symbol": "c",
       "ingredient": null,
       "additional": null,
       "instructions": [
        "dried"
       ],
-      "minQty": 2,
-      "maxQty": 2,
+      "minQty": 0.02,
+      "maxQty": 0.02,
       "originalString": "2oz dried breadcrumbs",
-      "unitSystem": "imperial"
+      "unitSystem": "imperial",
+      "dryIngredient": {
+       "id": 380,
+       "name": "Bread crumbs (dried)",
+       "gramsPerCup": 112
+      },
+      "usedDefaultDensity": false,
+      "matchType": "exact",
+      "matchScore": 0.2506781151995667,
+      "matchConfidence": "likely",
+      "matchText": "breadcrumbs"
      },
      {
-      "quantity": 2,
-      "unit": "ounce",
-      "unitPlural": "ounces",
-      "symbol": "oz",
+      "quantity": 0.51,
+      "unit": "cup",
+      "unitPlural": "cups",
+      "symbol": "c",
       "ingredient": null,
       "additional": null,
       "instructions": [
        "dried"
       ],
-      "minQty": 2,
-      "maxQty": 2,
+      "minQty": 0.02,
+      "maxQty": 0.02,
       "originalString": "2oz dried breadcrumbs",
-      "unitSystem": "imperial"
+      "unitSystem": "imperial",
+      "dryIngredient": {
+       "id": 380,
+       "name": "Bread crumbs (dried)",
+       "gramsPerCup": 112
+      },
+      "usedDefaultDensity": false,
+      "matchType": "exact",
+      "matchScore": 0.2506781151995667,
+      "matchConfidence": "likely",
+      "matchText": "breadcrumbs"
      }
     ],
     "dryIngredient": {
@@ -10092,34 +10425,54 @@
     "unitSystem": "metric",
     "alternatives": [
      {
-      "quantity": 2,
-      "unit": "ounce",
-      "unitPlural": "ounces",
-      "symbol": "oz",
+      "quantity": 0.57,
+      "unit": "cup",
+      "unitPlural": "cups",
+      "symbol": "c",
       "ingredient": null,
       "additional": null,
       "instructions": [
        "finely grated"
       ],
-      "minQty": 2,
-      "maxQty": 2,
+      "minQty": 0.02,
+      "maxQty": 0.02,
       "originalString": "2oz parmesan, finely grated",
-      "unitSystem": "imperial"
+      "unitSystem": "imperial",
+      "dryIngredient": {
+       "id": 2711,
+       "name": "Parmesan (grated)",
+       "gramsPerCup": 100
+      },
+      "usedDefaultDensity": false,
+      "matchType": "exact",
+      "matchScore": 0.007568328950209746,
+      "matchConfidence": "likely",
+      "matchText": "parmesan"
      },
      {
-      "quantity": 2,
-      "unit": "ounce",
-      "unitPlural": "ounces",
-      "symbol": "oz",
+      "quantity": 0.57,
+      "unit": "cup",
+      "unitPlural": "cups",
+      "symbol": "c",
       "ingredient": null,
       "additional": null,
       "instructions": [
        "finely grated"
       ],
-      "minQty": 2,
-      "maxQty": 2,
+      "minQty": 0.02,
+      "maxQty": 0.02,
       "originalString": "2oz parmesan, finely grated",
-      "unitSystem": "imperial"
+      "unitSystem": "imperial",
+      "dryIngredient": {
+       "id": 2711,
+       "name": "Parmesan (grated)",
+       "gramsPerCup": 100
+      },
+      "usedDefaultDensity": false,
+      "matchType": "exact",
+      "matchScore": 0.007568328950209746,
+      "matchConfidence": "likely",
+      "matchText": "parmesan"
      }
     ],
     "instructions": [
@@ -10290,28 +10643,50 @@
     "unitSystem": "metric",
     "alternatives": [
      {
-      "quantity": 1,
-      "unit": "pound",
-      "unitPlural": "pounds",
-      "symbol": "lb",
+      "quantity": 2,
+      "unit": "cup",
+      "unitPlural": "cups",
+      "symbol": "c",
       "ingredient": null,
       "additional": null,
-      "minQty": 1,
-      "maxQty": 1,
+      "minQty": 0,
+      "maxQty": 0,
       "originalString": "1lb 5oz tomato passata",
-      "unitSystem": "imperial"
+      "unitSystem": "imperial",
+      "dryIngredient": {
+       "id": 4039,
+       "name": "Tomato aspic",
+       "gramsPerCup": 227
+      },
+      "usedDefaultDensity": false,
+      "matchType": "word",
+      "matchedWord": "tomato",
+      "matchScore": 0.007568328950209746,
+      "matchConfidence": "guess",
+      "matchText": "oz tomato passata"
      },
      {
-      "quantity": 1,
-      "unit": "pound",
-      "unitPlural": "pounds",
-      "symbol": "lb",
+      "quantity": 2,
+      "unit": "cup",
+      "unitPlural": "cups",
+      "symbol": "c",
       "ingredient": null,
       "additional": null,
-      "minQty": 1,
-      "maxQty": 1,
+      "minQty": 0,
+      "maxQty": 0,
       "originalString": "1lb 5oz tomato passata",
-      "unitSystem": "imperial"
+      "unitSystem": "imperial",
+      "dryIngredient": {
+       "id": 4039,
+       "name": "Tomato aspic",
+       "gramsPerCup": 227
+      },
+      "usedDefaultDensity": false,
+      "matchType": "word",
+      "matchedWord": "tomato",
+      "matchScore": 0.007568328950209746,
+      "matchConfidence": "guess",
+      "matchText": "oz tomato passata"
      }
     ],
     "dryIngredient": {
@@ -10354,28 +10729,50 @@
     "unitSystem": "metric",
     "alternatives": [
      {
-      "quantity": 2,
-      "unit": "ounce",
-      "unitPlural": "ounces",
-      "symbol": "oz",
+      "quantity": 0.42,
+      "unit": "cup",
+      "unitPlural": "cups",
+      "symbol": "c",
       "ingredient": null,
       "additional": null,
-      "minQty": 2,
-      "maxQty": 2,
+      "minQty": 0.01,
+      "maxQty": 0.01,
       "originalString": "2oz wild rocket",
-      "unitSystem": "imperial"
+      "unitSystem": "imperial",
+      "dryIngredient": {
+       "id": 4285,
+       "name": "Wild pig",
+       "gramsPerCup": 135
+      },
+      "usedDefaultDensity": false,
+      "matchType": "word",
+      "matchedWord": "wild",
+      "matchScore": 0.007568328950209746,
+      "matchConfidence": "guess",
+      "matchText": "wild rocket"
      },
      {
-      "quantity": 2,
-      "unit": "ounce",
-      "unitPlural": "ounces",
-      "symbol": "oz",
+      "quantity": 0.42,
+      "unit": "cup",
+      "unitPlural": "cups",
+      "symbol": "c",
       "ingredient": null,
       "additional": null,
-      "minQty": 2,
-      "maxQty": 2,
+      "minQty": 0.01,
+      "maxQty": 0.01,
       "originalString": "2oz wild rocket",
-      "unitSystem": "imperial"
+      "unitSystem": "imperial",
+      "dryIngredient": {
+       "id": 4285,
+       "name": "Wild pig",
+       "gramsPerCup": 135
+      },
+      "usedDefaultDensity": false,
+      "matchType": "word",
+      "matchedWord": "wild",
+      "matchScore": 0.007568328950209746,
+      "matchConfidence": "guess",
+      "matchText": "wild rocket"
      }
     ],
     "dryIngredient": {
@@ -10403,28 +10800,48 @@
     "unitSystem": "metric",
     "alternatives": [
      {
-      "quantity": 9,
-      "unit": "ounce",
-      "unitPlural": "ounces",
-      "symbol": "oz",
+      "quantity": 10.21,
+      "unit": "cup",
+      "unitPlural": "cups",
+      "symbol": "c",
       "ingredient": null,
       "additional": null,
-      "minQty": 9,
-      "maxQty": 9,
+      "minQty": 0.36,
+      "maxQty": 0.36,
       "originalString": "9oz kale",
-      "unitSystem": "imperial"
+      "unitSystem": "imperial",
+      "dryIngredient": {
+       "id": 2272,
+       "name": "Kale, raw",
+       "gramsPerCup": 25
+      },
+      "usedDefaultDensity": false,
+      "matchType": "exact",
+      "matchScore": 0.007568328950209746,
+      "matchConfidence": "likely",
+      "matchText": "kale"
      },
      {
-      "quantity": 9,
-      "unit": "ounce",
-      "unitPlural": "ounces",
-      "symbol": "oz",
+      "quantity": 10.21,
+      "unit": "cup",
+      "unitPlural": "cups",
+      "symbol": "c",
       "ingredient": null,
       "additional": null,
-      "minQty": 9,
-      "maxQty": 9,
+      "minQty": 0.36,
+      "maxQty": 0.36,
       "originalString": "9oz kale",
-      "unitSystem": "imperial"
+      "unitSystem": "imperial",
+      "dryIngredient": {
+       "id": 2272,
+       "name": "Kale, raw",
+       "gramsPerCup": 25
+      },
+      "usedDefaultDensity": false,
+      "matchType": "exact",
+      "matchScore": 0.007568328950209746,
+      "matchConfidence": "likely",
+      "matchText": "kale"
      }
     ],
     "dryIngredient": {
@@ -10451,28 +10868,48 @@
     "unitSystem": "metric",
     "alternatives": [
      {
-      "quantity": 1,
-      "unit": "pound",
-      "unitPlural": "pounds",
-      "symbol": "lb",
+      "quantity": 4.54,
+      "unit": "cup",
+      "unitPlural": "cups",
+      "symbol": "c",
       "ingredient": null,
       "additional": null,
-      "minQty": 1,
-      "maxQty": 1,
+      "minQty": 0.01,
+      "maxQty": 0.01,
       "originalString": "1lb 2oz spinach",
-      "unitSystem": "imperial"
+      "unitSystem": "imperial",
+      "dryIngredient": {
+       "id": 3787,
+       "name": "Spinach souffle",
+       "gramsPerCup": 100
+      },
+      "usedDefaultDensity": false,
+      "matchType": "fuzzy",
+      "matchScore": 0.4268985965940786,
+      "matchConfidence": "guess",
+      "matchText": "oz spinach"
      },
      {
-      "quantity": 1,
-      "unit": "pound",
-      "unitPlural": "pounds",
-      "symbol": "lb",
+      "quantity": 4.54,
+      "unit": "cup",
+      "unitPlural": "cups",
+      "symbol": "c",
       "ingredient": null,
       "additional": null,
-      "minQty": 1,
-      "maxQty": 1,
+      "minQty": 0.01,
+      "maxQty": 0.01,
       "originalString": "1lb 2oz spinach",
-      "unitSystem": "imperial"
+      "unitSystem": "imperial",
+      "dryIngredient": {
+       "id": 3787,
+       "name": "Spinach souffle",
+       "gramsPerCup": 100
+      },
+      "usedDefaultDensity": false,
+      "matchType": "fuzzy",
+      "matchScore": 0.4268985965940786,
+      "matchConfidence": "guess",
+      "matchText": "oz spinach"
      }
     ],
     "dryIngredient": {
@@ -10565,6 +11002,9 @@
     "additional": "cut into slices",
     "originalString": "1 ciabatta or sourdough loaf, cut into thin slices",
     "unitSystem": null,
+    "instructions": [
+     "thin"
+    ],
     "alternatives": [
      {
       "quantity": null,
@@ -10572,14 +11012,12 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "sourdough loaf",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "sourdough loaf",
       "unitSystem": null
      }
-    ],
-    "instructions": [
-     "thin"
     ]
    },
    {
@@ -10611,28 +11049,48 @@
     "unitSystem": "metric",
     "alternatives": [
      {
-      "quantity": 2,
-      "unit": "ounce",
-      "unitPlural": "ounces",
-      "symbol": "oz",
+      "quantity": 0.47,
+      "unit": "cup",
+      "unitPlural": "cups",
+      "symbol": "c",
       "ingredient": null,
       "additional": null,
-      "minQty": 2,
-      "maxQty": 2,
+      "minQty": 0.02,
+      "maxQty": 0.02,
       "originalString": "2oz burrata",
-      "unitSystem": "imperial"
+      "unitSystem": "imperial",
+      "dryIngredient": {
+       "id": 468,
+       "name": "Burrito, NFS",
+       "gramsPerCup": 120
+      },
+      "usedDefaultDensity": false,
+      "matchType": "fuzzy",
+      "matchScore": 0.412423964482104,
+      "matchConfidence": "guess",
+      "matchText": "burrata"
      },
      {
-      "quantity": 2,
-      "unit": "ounce",
-      "unitPlural": "ounces",
-      "symbol": "oz",
+      "quantity": 0.47,
+      "unit": "cup",
+      "unitPlural": "cups",
+      "symbol": "c",
       "ingredient": null,
       "additional": null,
-      "minQty": 2,
-      "maxQty": 2,
+      "minQty": 0.02,
+      "maxQty": 0.02,
       "originalString": "2oz burrata",
-      "unitSystem": "imperial"
+      "unitSystem": "imperial",
+      "dryIngredient": {
+       "id": 468,
+       "name": "Burrito, NFS",
+       "gramsPerCup": 120
+      },
+      "usedDefaultDensity": false,
+      "matchType": "fuzzy",
+      "matchScore": 0.412423964482104,
+      "matchConfidence": "guess",
+      "matchText": "burrata"
      }
     ],
     "dryIngredient": {
@@ -11207,6 +11665,9 @@
     "additional": "cut into slices",
     "originalString": "1 ciabatta or sourdough loaf, cut into thin slices",
     "unitSystem": null,
+    "instructions": [
+     "thin"
+    ],
     "alternatives": [
      {
       "quantity": null,
@@ -11214,14 +11675,12 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "sourdough loaf",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "sourdough loaf",
       "unitSystem": null
      }
-    ],
-    "instructions": [
-     "thin"
     ]
    },
    {
@@ -11588,16 +12047,26 @@
     "unitSystem": "metric",
     "alternatives": [
      {
-      "quantity": 300,
-      "unit": "gram",
-      "unitPlural": "grams",
-      "symbol": "g",
+      "quantity": 2.5,
+      "unit": "cup",
+      "unitPlural": "cups",
+      "symbol": "c",
       "ingredient": "ca",
       "additional": null,
-      "minQty": 300,
-      "maxQty": 300,
+      "minQty": 2.5,
+      "maxQty": 2.5,
       "originalString": "ca. 300 g",
-      "unitSystem": "metric"
+      "unitSystem": "metric",
+      "dryIngredient": {
+       "id": 508,
+       "name": "Cacao",
+       "gramsPerCup": 120
+      },
+      "usedDefaultDensity": false,
+      "matchType": "exact",
+      "matchScore": 0.001,
+      "matchConfidence": "likely",
+      "matchText": "ca"
      }
     ],
     "matchType": "fallback",
@@ -11748,16 +12217,26 @@
     "unitSystem": "metric",
     "alternatives": [
      {
-      "quantity": 150,
-      "unit": "gram",
-      "unitPlural": "grams",
-      "symbol": "g",
+      "quantity": 5,
+      "unit": "cup",
+      "unitPlural": "cups",
+      "symbol": "c",
       "ingredient": "je ca",
       "additional": null,
-      "minQty": 150,
-      "maxQty": 150,
+      "minQty": 5,
+      "maxQty": 5,
       "originalString": "je ca. 150 g",
-      "unitSystem": "metric"
+      "unitSystem": "metric",
+      "dryIngredient": {
+       "id": 3399,
+       "name": "Rice cake",
+       "gramsPerCup": 30
+      },
+      "usedDefaultDensity": false,
+      "matchType": "fuzzy",
+      "matchScore": 0.3428410648565925,
+      "matchConfidence": "guess",
+      "matchText": "je ca"
      }
     ],
     "dryIngredient": {
@@ -11851,10 +12330,10 @@
     "unitSystem": "metric",
     "alternatives": [
      {
-      "quantity": 300,
-      "unit": "gram",
-      "unitPlural": "grams",
-      "symbol": "g",
+      "quantity": 10.6,
+      "unit": "ounce",
+      "unitPlural": "ounces",
+      "symbol": "oz",
       "ingredient": "ca",
       "additional": null,
       "minQty": 300,
@@ -11985,10 +12464,10 @@
     "unitSystem": "metric",
     "alternatives": [
      {
-      "quantity": 150,
-      "unit": "gram",
-      "unitPlural": "grams",
-      "symbol": "g",
+      "quantity": 5.3,
+      "unit": "ounce",
+      "unitPlural": "ounces",
+      "symbol": "oz",
       "ingredient": "je ca",
       "additional": null,
       "minQty": 150,
@@ -12083,14 +12562,15 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "curd creamed cottage cheese",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
-      "originalString": "curd creamed cottage cheese",
+      "originalString": "small curd creamed cottage cheese",
+      "instructions": [
+       "small"
+      ],
       "unitSystem": null
      }
-    ],
-    "instructions": [
-     "small"
     ],
     "dryIngredient": {
      "id": 3554,
@@ -12158,10 +12638,10 @@
     "unitSystem": "americanVolumetric",
     "alternatives": [
      {
-      "quantity": 4,
-      "unit": "ounce",
-      "unitPlural": "ounces",
-      "symbol": "oz",
+      "quantity": 113.4,
+      "unit": "gram",
+      "unitPlural": "grams",
+      "symbol": "g",
       "ingredient": null,
       "additional": null,
       "minQty": 4,
@@ -12323,14 +12803,15 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "curd creamed cottage cheese",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
-      "originalString": "curd creamed cottage cheese",
+      "originalString": "small curd creamed cottage cheese",
+      "instructions": [
+       "small"
+      ],
       "unitSystem": null
      }
-    ],
-    "instructions": [
-     "small"
     ],
     "dryIngredient": {
      "id": 3554,
@@ -12570,16 +13051,26 @@
     "unitSystem": "americanVolumetric",
     "alternatives": [
      {
-      "quantity": 0.25,
-      "unit": "cup",
-      "unitPlural": "cups",
-      "symbol": "c",
+      "quantity": 56,
+      "unit": "gram",
+      "unitPlural": "grams",
+      "symbol": "g",
       "ingredient": "lemon juice",
       "additional": null,
-      "minQty": 0.25,
-      "maxQty": 0.25,
+      "minQty": 56,
+      "maxQty": 56,
       "originalString": "approx.  1/4 cup lemon juice",
-      "unitSystem": "americanVolumetric"
+      "unitSystem": "americanVolumetric",
+      "dryIngredient": {
+       "id": 2331,
+       "name": "Lemon juice",
+       "gramsPerCup": 224
+      },
+      "usedDefaultDensity": false,
+      "matchType": "exact",
+      "matchScore": 8.569061098350962e-12,
+      "matchConfidence": "exact",
+      "matchText": "lemon juice"
      }
     ],
     "instructions": [
@@ -12701,16 +13192,27 @@
     "unitSystem": null,
     "alternatives": [
      {
-      "quantity": 2,
-      "unit": "teaspoon",
-      "unitPlural": "teaspoons",
-      "symbol": "tsp",
+      "quantity": 8,
+      "unit": "gram",
+      "unitPlural": "grams",
+      "symbol": "g",
       "ingredient": "more baking powder",
       "additional": null,
-      "minQty": 2,
-      "maxQty": 2,
-      "originalString": "or 2 tsp more baking powder",
-      "unitSystem": null
+      "minQty": 8,
+      "maxQty": 8,
+      "originalString": "2 tsp more baking powder",
+      "unitSystem": null,
+      "dryIngredient": {
+       "id": 112,
+       "name": "Baking powder",
+       "gramsPerCup": 192
+      },
+      "usedDefaultDensity": false,
+      "matchType": "word",
+      "matchedWord": "baking",
+      "matchScore": 0.007568328950209746,
+      "matchConfidence": "guess",
+      "matchText": "more baking powder"
      }
     ],
     "dryIngredient": {
@@ -12986,16 +13488,26 @@
     "unitSystem": "americanVolumetric",
     "alternatives": [
      {
-      "quantity": 0.25,
-      "unit": "cup",
-      "unitPlural": "cups",
-      "symbol": "c",
+      "quantity": 2,
+      "unit": "ounce",
+      "unitPlural": "ounces",
+      "symbol": "oz",
       "ingredient": "lemon juice",
       "additional": null,
-      "minQty": 0.25,
-      "maxQty": 0.25,
+      "minQty": 2,
+      "maxQty": 2,
       "originalString": "approx.  1/4 cup lemon juice",
-      "unitSystem": "americanVolumetric"
+      "unitSystem": "americanVolumetric",
+      "dryIngredient": {
+       "id": 2331,
+       "name": "Lemon juice",
+       "gramsPerCup": 224
+      },
+      "usedDefaultDensity": false,
+      "matchType": "exact",
+      "matchScore": 8.569061098350962e-12,
+      "matchConfidence": "exact",
+      "matchText": "lemon juice"
      }
     ],
     "instructions": [
@@ -13107,16 +13619,22 @@
     "unitSystem": null,
     "alternatives": [
      {
-      "quantity": 2,
-      "unit": "teaspoon",
-      "unitPlural": "teaspoons",
-      "symbol": "tsp",
+      "quantity": 0.3,
+      "unit": "ounce",
+      "unitPlural": "ounces",
+      "symbol": "oz",
       "ingredient": "more baking powder",
       "additional": null,
       "minQty": 2,
       "maxQty": 2,
-      "originalString": "or 2 tsp more baking powder",
-      "unitSystem": null
+      "originalString": "2 tsp more baking powder",
+      "unitSystem": null,
+      "matchType": "word",
+      "matchedWord": "baking",
+      "matchScore": 0.007568328950209746,
+      "matchConfidence": "guess",
+      "matchText": "more baking powder",
+      "usedDefaultDensity": false
      }
     ],
     "matchType": "exact",
@@ -13416,6 +13934,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "preserves",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "preserves",
@@ -13566,6 +14085,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "preserves",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "preserves",
@@ -13717,6 +14237,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "preserves",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "preserves",
@@ -14340,7 +14861,7 @@
       "additional": null,
       "minQty": 3,
       "maxQty": 4,
-      "originalString": "or 3 to 4 keffir lime leaves",
+      "originalString": "3 to 4 keffir lime leaves",
       "unitSystem": null
      }
     ],
@@ -14377,7 +14898,7 @@
     "unit": null,
     "unitPlural": null,
     "symbol": null,
-    "ingredient": "vegetable",
+    "ingredient": "vegetable oil",
     "minQty": 0,
     "maxQty": 0,
     "additional": null,
@@ -14390,6 +14911,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "canola oil",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "canola oil",
@@ -14646,7 +15168,7 @@
       "additional": null,
       "minQty": 3,
       "maxQty": 4,
-      "originalString": "or 3 to 4 keffir lime leaves",
+      "originalString": "3 to 4 keffir lime leaves",
       "unitSystem": null
      }
     ],
@@ -14683,7 +15205,7 @@
     "unit": null,
     "unitPlural": null,
     "symbol": null,
-    "ingredient": "vegetable",
+    "ingredient": "vegetable oil",
     "minQty": 0,
     "maxQty": 0,
     "additional": null,
@@ -14696,6 +15218,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "canola oil",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "canola oil",
@@ -15669,7 +16192,7 @@
       "additional": null,
       "minQty": 3,
       "maxQty": 4,
-      "originalString": "or 3 to 4 keffir lime leaves",
+      "originalString": "3 to 4 keffir lime leaves",
       "unitSystem": null
      }
     ],
@@ -15706,7 +16229,7 @@
     "unit": null,
     "unitPlural": null,
     "symbol": null,
-    "ingredient": "vegetable",
+    "ingredient": "vegetable oil",
     "minQty": 0,
     "maxQty": 0,
     "additional": null,
@@ -15719,6 +16242,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "canola oil",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "canola oil",
@@ -15975,7 +16499,7 @@
       "additional": null,
       "minQty": 3,
       "maxQty": 4,
-      "originalString": "or 3 to 4 keffir lime leaves",
+      "originalString": "3 to 4 keffir lime leaves",
       "unitSystem": null
      }
     ],
@@ -16012,7 +16536,7 @@
     "unit": null,
     "unitPlural": null,
     "symbol": null,
-    "ingredient": "vegetable",
+    "ingredient": "vegetable oil",
     "minQty": 0,
     "maxQty": 0,
     "additional": null,
@@ -16025,6 +16549,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "canola oil",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "canola oil",
@@ -16263,23 +16788,10 @@
     "ingredient": "one lemon",
     "minQty": null,
     "maxQty": null,
-    "additional": null,
+    "additional": "( 2 tablespoons)",
     "originalString": "juice of one lemon ((about 2 tablespoons))",
     "unitSystem": null,
-    "alternatives": [
-     {
-      "quantity": 0,
-      "unit": "tablespoon",
-      "unitPlural": "tablespoons",
-      "symbol": "tbs",
-      "ingredient": "2 tablespoons",
-      "additional": null,
-      "minQty": 0,
-      "maxQty": 0,
-      "originalString": "(about 2 tablespoons)",
-      "unitSystem": null
-     }
-    ],
+    "approx": true,
     "instructions": [
      "juice of"
     ],
@@ -16379,9 +16891,23 @@
     "ingredient": "pumpkin seeds",
     "minQty": 72,
     "maxQty": 72,
-    "additional": "or another seed/nut",
+    "additional": null,
     "originalString": "1/2 cup pumpkin seeds (or another seed/nut)",
     "unitSystem": "americanVolumetric",
+    "alternatives": [
+     {
+      "quantity": null,
+      "unit": null,
+      "unitPlural": null,
+      "symbol": null,
+      "ingredient": "another seed/nut",
+      "additional": null,
+      "minQty": null,
+      "maxQty": null,
+      "originalString": "another seed/nut",
+      "unitSystem": null
+     }
+    ],
     "dryIngredient": {
      "id": 3323,
      "name": "Pumpkin seeds, NFS",
@@ -16489,23 +17015,10 @@
     "ingredient": "one lemon",
     "minQty": 0,
     "maxQty": 0,
-    "additional": null,
+    "additional": "( 2 tablespoons)",
     "originalString": "juice of one lemon ((about 2 tablespoons))",
     "unitSystem": null,
-    "alternatives": [
-     {
-      "quantity": 0,
-      "unit": "tablespoon",
-      "unitPlural": "tablespoons",
-      "symbol": "tbs",
-      "ingredient": "2 tablespoons",
-      "additional": null,
-      "minQty": 0,
-      "maxQty": 0,
-      "originalString": "(about 2 tablespoons)",
-      "unitSystem": null
-     }
-    ],
+    "approx": true,
     "instructions": [
      "juice of"
     ]
@@ -16594,9 +17107,23 @@
     "ingredient": "pumpkin seeds",
     "minQty": 2.5,
     "maxQty": 2.5,
-    "additional": "or another seed/nut",
+    "additional": null,
     "originalString": "1/2 cup pumpkin seeds (or another seed/nut)",
     "unitSystem": "americanVolumetric",
+    "alternatives": [
+     {
+      "quantity": null,
+      "unit": null,
+      "unitPlural": null,
+      "symbol": null,
+      "ingredient": "another seed/nut",
+      "additional": null,
+      "minQty": null,
+      "maxQty": null,
+      "originalString": "another seed/nut",
+      "unitSystem": null
+     }
+    ],
     "dryIngredient": {
      "id": 3323,
      "name": "Pumpkin seeds, NFS",
@@ -17630,10 +18157,10 @@
     "unitSystem": null,
     "alternatives": [
      {
-      "quantity": 14.5,
-      "unit": "ounce",
-      "unitPlural": "ounces",
-      "symbol": "oz",
+      "quantity": 411.07,
+      "unit": "gram",
+      "unitPlural": "grams",
+      "symbol": "g",
       "ingredient": null,
       "additional": null,
       "minQty": 14.5,
@@ -18068,7 +18595,7 @@
       "quantity": 9,
       "unit": "inch",
       "unitPlural": "inches",
-      "symbol": null,
+      "symbol": "",
       "ingredient": "size",
       "additional": "1-inch",
       "minQty": 9,
@@ -18117,10 +18644,10 @@
     "unitSystem": null,
     "alternatives": [
      {
-      "quantity": 10,
-      "unit": "ounce",
-      "unitPlural": "ounces",
-      "symbol": "oz",
+      "quantity": 283.5,
+      "unit": "gram",
+      "unitPlural": "grams",
+      "symbol": "g",
       "ingredient": "size",
       "additional": null,
       "minQty": 10,
@@ -18310,7 +18837,7 @@
       "quantity": 9,
       "unit": "inch",
       "unitPlural": "inches",
-      "symbol": null,
+      "symbol": "",
       "ingredient": "size",
       "additional": "1-inch",
       "minQty": 9,
@@ -18864,7 +19391,12 @@
       "minQty": 400,
       "maxQty": 400,
       "originalString": "stückige à 400 g",
-      "unitSystem": "metric"
+      "unitSystem": "metric",
+      "matchType": "fallback",
+      "matchScore": 1,
+      "matchConfidence": "none",
+      "matchText": "stückige à",
+      "densityUnknown": true
      }
     ],
     "dryIngredient": {
@@ -19036,10 +19568,10 @@
     "unitSystem": "metric",
     "alternatives": [
      {
-      "quantity": 400,
-      "unit": "gram",
-      "unitPlural": "grams",
-      "symbol": "g",
+      "quantity": 14.1,
+      "unit": "ounce",
+      "unitPlural": "ounces",
+      "symbol": "oz",
       "ingredient": "stückige à",
       "additional": null,
       "minQty": 400,
@@ -21051,10 +21583,10 @@
     "approx": true,
     "alternatives": [
      {
-      "quantity": 1,
-      "unit": "pound",
-      "unitPlural": "pounds",
-      "symbol": "lb",
+      "quantity": 453.59,
+      "unit": "gram",
+      "unitPlural": "grams",
+      "symbol": "g",
       "ingredient": "I used the green variety but purple would be prettier",
       "additional": null,
       "minQty": 1,
@@ -21082,10 +21614,10 @@
     "approx": true,
     "alternatives": [
      {
-      "quantity": 0.5,
-      "unit": "pound",
-      "unitPlural": "pounds",
-      "symbol": "lb",
+      "quantity": 226.8,
+      "unit": "gram",
+      "unitPlural": "grams",
+      "symbol": "g",
       "ingredient": "about 1",
       "additional": null,
       "minQty": 0.5,
@@ -21489,6 +22021,10 @@
     "additional": null,
     "originalString": "10 ounces dried thick rice or wheat noodles",
     "unitSystem": "imperial",
+    "instructions": [
+     "dried",
+     "thick"
+    ],
     "alternatives": [
      {
       "quantity": null,
@@ -21496,15 +22032,12 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "wheat noodles",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "wheat noodles",
       "unitSystem": null
      }
-    ],
-    "instructions": [
-     "dried",
-     "thick"
     ],
     "usedDefaultDensity": false
    },
@@ -21521,10 +22054,10 @@
     "unitSystem": "imperial",
     "alternatives": [
      {
-      "quantity": 11,
-      "unit": "ounce",
-      "unitPlural": "ounces",
-      "symbol": "oz",
+      "quantity": 311.84,
+      "unit": "gram",
+      "unitPlural": "grams",
+      "symbol": "g",
       "ingredient": "about 11 ounces",
       "additional": null,
       "minQty": 11,
@@ -21536,13 +22069,13 @@
     "usedDefaultDensity": false
    },
    {
-    "quantity": 22.5,
+    "quantity": 63,
     "unit": "gram",
     "unitPlural": "grams",
     "symbol": "g",
-    "ingredient": "Chinese",
-    "minQty": 22.5,
-    "maxQty": 22.5,
+    "ingredient": "Chinese sesame paste",
+    "minQty": 63,
+    "maxQty": 63,
     "additional": null,
     "originalString": "1/4 cup Chinese or Japanese sesame paste or tahini",
     "unitSystem": "americanVolumetric",
@@ -21552,23 +22085,37 @@
       "unit": null,
       "unitPlural": null,
       "symbol": null,
-      "ingredient": "Japanese sesame paste or tahini",
+      "ingredient": "Japanese sesame paste",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
-      "originalString": "Japanese sesame paste or tahini",
+      "originalString": "Japanese sesame paste",
+      "unitSystem": null
+     },
+     {
+      "quantity": null,
+      "unit": null,
+      "unitPlural": null,
+      "symbol": null,
+      "ingredient": "tahini",
+      "additional": null,
+      "minQty": null,
+      "maxQty": null,
+      "originalString": "tahini",
       "unitSystem": null
      }
     ],
     "dryIngredient": {
-     "id": 497,
-     "name": "Cabbage, Chinese, raw",
-     "gramsPerCup": 90
+     "id": 3639,
+     "name": "Sesame chicken",
+     "gramsPerCup": 252
     },
     "usedDefaultDensity": false,
-    "matchType": "exact",
-    "matchScore": 0.24922862871281862,
-    "matchConfidence": "likely",
-    "matchText": "chinese"
+    "matchType": "word",
+    "matchedWord": "sesame",
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "chinese sesame paste"
    },
    {
     "quantity": 18.6,
@@ -21638,7 +22185,12 @@
       "minQty": 2,
       "maxQty": 2,
       "originalString": "about 2 cups of kernels",
-      "unitSystem": "americanVolumetric"
+      "unitSystem": "americanVolumetric",
+      "matchType": "fallback",
+      "matchScore": 1,
+      "matchConfidence": "none",
+      "matchText": "kernels",
+      "densityUnknown": true
      }
     ]
    },
@@ -21700,6 +22252,10 @@
     "additional": null,
     "originalString": "10 ounces dried thick rice or wheat noodles",
     "unitSystem": "imperial",
+    "instructions": [
+     "dried",
+     "thick"
+    ],
     "alternatives": [
      {
       "quantity": null,
@@ -21707,15 +22263,12 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "wheat noodles",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "wheat noodles",
       "unitSystem": null
      }
-    ],
-    "instructions": [
-     "dried",
-     "thick"
     ],
     "usedDefaultDensity": false
    },
@@ -21747,13 +22300,13 @@
     "usedDefaultDensity": false
    },
    {
-    "quantity": 0.8,
+    "quantity": 2.2,
     "unit": "ounce",
     "unitPlural": "ounces",
     "symbol": "oz",
-    "ingredient": "Chinese",
-    "minQty": 0.8,
-    "maxQty": 0.8,
+    "ingredient": "Chinese sesame paste",
+    "minQty": 2.2,
+    "maxQty": 2.2,
     "additional": null,
     "originalString": "1/4 cup Chinese or Japanese sesame paste or tahini",
     "unitSystem": "americanVolumetric",
@@ -21763,23 +22316,37 @@
       "unit": null,
       "unitPlural": null,
       "symbol": null,
-      "ingredient": "Japanese sesame paste or tahini",
+      "ingredient": "Japanese sesame paste",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
-      "originalString": "Japanese sesame paste or tahini",
+      "originalString": "Japanese sesame paste",
+      "unitSystem": null
+     },
+     {
+      "quantity": null,
+      "unit": null,
+      "unitPlural": null,
+      "symbol": null,
+      "ingredient": "tahini",
+      "additional": null,
+      "minQty": null,
+      "maxQty": null,
+      "originalString": "tahini",
       "unitSystem": null
      }
     ],
     "dryIngredient": {
-     "id": 497,
-     "name": "Cabbage, Chinese, raw",
-     "gramsPerCup": 90
+     "id": 3639,
+     "name": "Sesame chicken",
+     "gramsPerCup": 252
     },
     "usedDefaultDensity": false,
-    "matchType": "exact",
-    "matchScore": 0.24922862871281862,
-    "matchConfidence": "likely",
-    "matchText": "chinese"
+    "matchType": "word",
+    "matchedWord": "sesame",
+    "matchScore": 0.007568328950209746,
+    "matchConfidence": "guess",
+    "matchText": "chinese sesame paste"
    },
    {
     "quantity": 0.7,
@@ -21844,7 +22411,12 @@
       "minQty": 2,
       "maxQty": 2,
       "originalString": "about 2 cups of kernels",
-      "unitSystem": "americanVolumetric"
+      "unitSystem": "americanVolumetric",
+      "matchType": "fallback",
+      "matchScore": 1,
+      "matchConfidence": "none",
+      "matchText": "kernels",
+      "densityUnknown": true
      }
     ]
    },
@@ -21979,7 +22551,7 @@
     "unit": "gram",
     "unitPlural": "grams",
     "symbol": "g",
-    "ingredient": "Rice Vinegar *",
+    "ingredient": "Rice Vinegar",
     "minQty": 1,
     "maxQty": 1,
     "additional": null,
@@ -21992,6 +22564,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "Vinegar of your choice",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "Vinegar of your choice",
@@ -22024,36 +22597,36 @@
     "unitSystem": null
    },
    {
-    "quantity": 4.92,
-    "unit": "gram",
-    "unitPlural": "grams",
-    "symbol": "g",
+    "quantity": 1,
+    "unit": null,
+    "unitPlural": null,
+    "symbol": null,
     "ingredient": "clove Garlic *",
     "minQty": 1,
     "maxQty": 1,
     "additional": "you can use both",
     "originalString": "1 small clove Garlic *grated, OR 1/4 teaspoon grated Ginger, you can use both",
     "unitSystem": null,
-    "alternatives": [
-     {
-      "quantity": 0.25,
-      "unit": "teaspoon",
-      "unitPlural": "teaspoons",
-      "symbol": "tsp",
-      "ingredient": "Ginger",
-      "additional": null,
-      "instructions": [
-       "grated"
-      ],
-      "minQty": 0.25,
-      "maxQty": 0.25,
-      "originalString": "OR 1/4 teaspoon grated Ginger",
-      "unitSystem": null
-     }
-    ],
     "instructions": [
      "small",
      "grated"
+    ],
+    "alternatives": [
+     {
+      "quantity": 1.23,
+      "unit": "gram",
+      "unitPlural": "grams",
+      "symbol": "g",
+      "ingredient": "Ginger",
+      "additional": null,
+      "minQty": 0.25,
+      "maxQty": 0.25,
+      "originalString": "1/4 teaspoon grated Ginger",
+      "instructions": [
+       "grated"
+      ],
+      "unitSystem": null
+     }
     ]
    },
    {
@@ -22191,7 +22764,7 @@
     "unit": "tablespoon",
     "unitPlural": "tablespoons",
     "symbol": "tbs",
-    "ingredient": "Rice Vinegar *",
+    "ingredient": "Rice Vinegar",
     "minQty": 0.1,
     "maxQty": 0.1,
     "additional": null,
@@ -22204,6 +22777,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "Vinegar of your choice",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "Vinegar of your choice",
@@ -22267,47 +22841,47 @@
     "matchText": "sesame oil"
    },
    {
-    "quantity": 2.1,
-    "unit": "teaspoon",
-    "unitPlural": "teaspoons",
-    "symbol": "tsp",
+    "quantity": 1,
+    "unit": null,
+    "unitPlural": null,
+    "symbol": null,
     "ingredient": "clove Garlic *",
-    "minQty": 0.4,
-    "maxQty": 0.4,
+    "minQty": 1,
+    "maxQty": 1,
     "additional": "you can use both",
     "originalString": "1 small clove Garlic *grated, OR 1/4 teaspoon grated Ginger, you can use both",
     "unitSystem": null,
+    "instructions": [
+     "small",
+     "grated"
+    ],
     "alternatives": [
      {
-      "quantity": 0.25,
+      "quantity": 0.3,
       "unit": "teaspoon",
       "unitPlural": "teaspoons",
       "symbol": "tsp",
       "ingredient": "Ginger",
       "additional": null,
+      "minQty": 0.1,
+      "maxQty": 0.1,
+      "originalString": "1/4 teaspoon grated Ginger",
       "instructions": [
        "grated"
       ],
-      "minQty": 0.25,
-      "maxQty": 0.25,
-      "originalString": "OR 1/4 teaspoon grated Ginger",
-      "unitSystem": null
+      "unitSystem": null,
+      "dryIngredient": {
+       "id": 2027,
+       "name": "Ginger (sliced)",
+       "gramsPerCup": 228
+      },
+      "usedDefaultDensity": false,
+      "matchType": "exact",
+      "matchScore": 0.007568328950209746,
+      "matchConfidence": "likely",
+      "matchText": "ginger"
      }
-    ],
-    "instructions": [
-     "small",
-     "grated"
-    ],
-    "dryIngredient": {
-     "id": 2012,
-     "name": "Garlic Cloves",
-     "gramsPerCup": 113
-    },
-    "usedDefaultDensity": false,
-    "matchType": "fuzzy",
-    "matchScore": 0.5,
-    "matchConfidence": "guess",
-    "matchText": "clove garlic"
+    ]
    },
    {
     "quantity": 0,
@@ -22424,7 +22998,7 @@
     "unit": "ounce",
     "unitPlural": "ounces",
     "symbol": "oz",
-    "ingredient": "Rice Vinegar *",
+    "ingredient": "Rice Vinegar",
     "minQty": 1,
     "maxQty": 1,
     "additional": null,
@@ -22437,6 +23011,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "Vinegar of your choice",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "Vinegar of your choice",
@@ -22469,36 +23044,36 @@
     "unitSystem": null
    },
    {
-    "quantity": 0.2,
-    "unit": "ounce",
-    "unitPlural": "ounces",
-    "symbol": "oz",
+    "quantity": 1,
+    "unit": null,
+    "unitPlural": null,
+    "symbol": null,
     "ingredient": "clove Garlic *",
     "minQty": 1,
     "maxQty": 1,
     "additional": "you can use both",
     "originalString": "1 small clove Garlic *grated, OR 1/4 teaspoon grated Ginger, you can use both",
     "unitSystem": null,
-    "alternatives": [
-     {
-      "quantity": 0.25,
-      "unit": "teaspoon",
-      "unitPlural": "teaspoons",
-      "symbol": "tsp",
-      "ingredient": "Ginger",
-      "additional": null,
-      "instructions": [
-       "grated"
-      ],
-      "minQty": 0.25,
-      "maxQty": 0.25,
-      "originalString": "OR 1/4 teaspoon grated Ginger",
-      "unitSystem": null
-     }
-    ],
     "instructions": [
      "small",
      "grated"
+    ],
+    "alternatives": [
+     {
+      "quantity": 0,
+      "unit": "ounce",
+      "unitPlural": "ounces",
+      "symbol": "oz",
+      "ingredient": "Ginger",
+      "additional": null,
+      "minQty": 0.25,
+      "maxQty": 0.25,
+      "originalString": "1/4 teaspoon grated Ginger",
+      "instructions": [
+       "grated"
+      ],
+      "unitSystem": null
+     }
     ]
    },
    {
@@ -22938,10 +23513,10 @@
     "unitSystem": "imperial",
     "alternatives": [
      {
-      "quantity": 24,
-      "unit": "ounce",
-      "unitPlural": "ounces",
-      "symbol": "oz",
+      "quantity": 680.39,
+      "unit": "gram",
+      "unitPlural": "grams",
+      "symbol": "g",
       "ingredient": null,
       "additional": null,
       "minQty": 24,
@@ -23013,10 +23588,10 @@
     "unitSystem": null,
     "alternatives": [
      {
-      "quantity": 10,
-      "unit": "ounce",
-      "unitPlural": "ounces",
-      "symbol": "oz",
+      "quantity": 283.5,
+      "unit": "gram",
+      "unitPlural": "grams",
+      "symbol": "g",
       "ingredient": null,
       "additional": null,
       "minQty": 10,
@@ -23067,16 +23642,27 @@
     "unitSystem": "imperial",
     "alternatives": [
      {
-      "quantity": 1,
-      "unit": "cup",
-      "unitPlural": "cups",
-      "symbol": "c",
+      "quantity": 176,
+      "unit": "gram",
+      "unitPlural": "grams",
+      "symbol": "g",
       "ingredient": "about 1 cup",
       "additional": null,
-      "minQty": 1,
-      "maxQty": 1,
+      "minQty": 176,
+      "maxQty": 176,
       "originalString": "about 1 cup",
-      "unitSystem": "americanVolumetric"
+      "unitSystem": "americanVolumetric",
+      "dryIngredient": {
+       "id": 3008,
+       "name": "Porcupine balls with mushroom sauce",
+       "gramsPerCup": 176
+      },
+      "usedDefaultDensity": false,
+      "matchType": "word",
+      "matchedWord": "cup",
+      "matchScore": 0.20858025826121235,
+      "matchConfidence": "guess",
+      "matchText": "about 1 cup"
      }
     ],
     "instructions": [
@@ -23106,7 +23692,12 @@
       "minQty": 0.5,
       "maxQty": 0.5,
       "originalString": "about 1/2 cup",
-      "unitSystem": "americanVolumetric"
+      "unitSystem": "americanVolumetric",
+      "matchType": "fallback",
+      "matchScore": 1,
+      "matchConfidence": "none",
+      "matchText": "about 1",
+      "densityUnknown": true
      }
     ],
     "instructions": [
@@ -23390,16 +23981,27 @@
     "unitSystem": "imperial",
     "alternatives": [
      {
-      "quantity": 1,
-      "unit": "cup",
-      "unitPlural": "cups",
-      "symbol": "c",
+      "quantity": 6.2,
+      "unit": "ounce",
+      "unitPlural": "ounces",
+      "symbol": "oz",
       "ingredient": "about 1 cup",
       "additional": null,
-      "minQty": 1,
-      "maxQty": 1,
+      "minQty": 6.2,
+      "maxQty": 6.2,
       "originalString": "about 1 cup",
-      "unitSystem": "americanVolumetric"
+      "unitSystem": "americanVolumetric",
+      "dryIngredient": {
+       "id": 3008,
+       "name": "Porcupine balls with mushroom sauce",
+       "gramsPerCup": 176
+      },
+      "usedDefaultDensity": false,
+      "matchType": "word",
+      "matchedWord": "cup",
+      "matchScore": 0.20858025826121235,
+      "matchConfidence": "guess",
+      "matchText": "about 1 cup"
      }
     ],
     "instructions": [
@@ -23429,7 +24031,12 @@
       "minQty": 0.5,
       "maxQty": 0.5,
       "originalString": "about 1/2 cup",
-      "unitSystem": "americanVolumetric"
+      "unitSystem": "americanVolumetric",
+      "matchType": "fallback",
+      "matchScore": 1,
+      "matchConfidence": "none",
+      "matchText": "about 1",
+      "densityUnknown": true
      }
     ],
     "instructions": [
@@ -23629,6 +24236,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "round beef",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "round beef",
@@ -23799,6 +24407,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "other non-iodized salt",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "other non-iodized salt",
@@ -23837,10 +24446,10 @@
     "unitSystem": "americanVolumetric",
     "alternatives": [
      {
-      "quantity": 600,
-      "unit": "gram",
-      "unitPlural": "grams",
-      "symbol": "g",
+      "quantity": 1.32,
+      "unit": "pound",
+      "unitPlural": "pounds",
+      "symbol": "lb",
       "ingredient": null,
       "additional": null,
       "minQty": 600,
@@ -23877,10 +24486,10 @@
     "unitSystem": "americanVolumetric",
     "alternatives": [
      {
-      "quantity": 380,
-      "unit": "gram",
-      "unitPlural": "grams",
-      "symbol": "g",
+      "quantity": 13.4,
+      "unit": "ounce",
+      "unitPlural": "ounces",
+      "symbol": "oz",
       "ingredient": null,
       "additional": null,
       "minQty": 380,
@@ -23917,10 +24526,10 @@
     "unitSystem": "americanVolumetric",
     "alternatives": [
      {
-      "quantity": 220,
-      "unit": "gram",
-      "unitPlural": "grams",
-      "symbol": "g",
+      "quantity": 7.8,
+      "unit": "ounce",
+      "unitPlural": "ounces",
+      "symbol": "oz",
       "ingredient": null,
       "additional": null,
       "minQty": 220,
@@ -23953,10 +24562,10 @@
     "unitSystem": "americanVolumetric",
     "alternatives": [
      {
-      "quantity": 320,
-      "unit": "gram",
-      "unitPlural": "grams",
-      "symbol": "g",
+      "quantity": 11.3,
+      "unit": "ounce",
+      "unitPlural": "ounces",
+      "symbol": "oz",
       "ingredient": null,
       "additional": null,
       "minQty": 320,
@@ -23992,10 +24601,10 @@
     "unitSystem": "imperial",
     "alternatives": [
      {
-      "quantity": 900,
-      "unit": "gram",
-      "unitPlural": "grams",
-      "symbol": "g",
+      "quantity": 1.98,
+      "unit": "pound",
+      "unitPlural": "pounds",
+      "symbol": "lb",
       "ingredient": null,
       "additional": null,
       "minQty": 900,
@@ -24009,6 +24618,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "round beef",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "round beef",
@@ -24053,10 +24663,10 @@
     "unitSystem": null,
     "alternatives": [
      {
-      "quantity": 8,
-      "unit": "gram",
-      "unitPlural": "grams",
-      "symbol": "g",
+      "quantity": 0.3,
+      "unit": "ounce",
+      "unitPlural": "ounces",
+      "symbol": "oz",
       "ingredient": null,
       "additional": null,
       "minQty": 8,
@@ -24085,10 +24695,10 @@
     "unitSystem": "americanVolumetric",
     "alternatives": [
      {
-      "quantity": 480,
-      "unit": "milliliter",
-      "unitPlural": "milliliters",
-      "symbol": "ml",
+      "quantity": 1.06,
+      "unit": "pound",
+      "unitPlural": "pounds",
+      "symbol": "lb",
       "ingredient": null,
       "additional": null,
       "minQty": 480,
@@ -24121,10 +24731,10 @@
     "unitSystem": "americanVolumetric",
     "alternatives": [
      {
-      "quantity": 480,
-      "unit": "milliliter",
-      "unitPlural": "milliliters",
-      "symbol": "ml",
+      "quantity": 1.06,
+      "unit": "pound",
+      "unitPlural": "pounds",
+      "symbol": "lb",
       "ingredient": null,
       "additional": null,
       "minQty": 480,
@@ -24157,10 +24767,10 @@
     "unitSystem": null,
     "alternatives": [
      {
-      "quantity": 12,
-      "unit": "gram",
-      "unitPlural": "grams",
-      "symbol": "g",
+      "quantity": 0.4,
+      "unit": "ounce",
+      "unitPlural": "ounces",
+      "symbol": "oz",
       "ingredient": null,
       "additional": null,
       "minQty": 12,
@@ -24174,6 +24784,7 @@
       "unitPlural": null,
       "symbol": null,
       "ingredient": "other non-iodized salt",
+      "additional": null,
       "minQty": null,
       "maxQty": null,
       "originalString": "other non-iodized salt",
@@ -24207,10 +24818,10 @@
     "unitSystem": "americanVolumetric",
     "alternatives": [
      {
-      "quantity": 3,
-      "unit": "pound",
-      "unitPlural": "pounds",
-      "symbol": "lb",
+      "quantity": 1.36,
+      "unit": "kilogram",
+      "unitPlural": "kilograms",
+      "symbol": "kg",
       "ingredient": "from elderberries with 1/2 cup water",
       "additional": null,
       "instructions": [
@@ -24292,10 +24903,10 @@
     "unitSystem": null,
     "alternatives": [
      {
-      "quantity": 1.75,
-      "unit": "ounce",
-      "unitPlural": "ounces",
-      "symbol": "oz",
+      "quantity": 49.61,
+      "unit": "gram",
+      "unitPlural": "grams",
+      "symbol": "g",
       "ingredient": null,
       "additional": null,
       "minQty": 1.75,
