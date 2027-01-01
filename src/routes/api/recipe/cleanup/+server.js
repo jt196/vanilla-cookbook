@@ -6,6 +6,7 @@ import { parseNutritionInfo, serializeNutritionEntries } from '$lib/utils/nutrit
 import { getNutritionLocale } from '$lib/submodules/recipe-ingredient-parser/src/i18n/nutrition'
 import { ingredientProcess } from '$lib/utils/filters'
 import { isHeadingIngredient } from '$lib/utils/ingredientMarkers'
+import { languageLabels } from '$lib/submodules/recipe-ingredient-parser/src/i18n'
 
 /**
  * The distinct ingredient names (without amounts) from a recipe's ingredient text,
@@ -210,6 +211,7 @@ Rules:
 - Only include a section if you have genuinely useful suggestions for this specific recipe
 - If substitutions don't make sense for this recipe, omit the Substitutions section entirely
 - If additions don't make sense, omit the Additions section entirely
+- Write everything, including the section headings, in ${languageLabels[language] || 'English'}
 - Write in plain, conversational prose
 - Keep it concise — 2–4 suggestions per section at most
 - Each section heading must be a markdown H1 (# Substitutions, # Additions), followed by a blank line

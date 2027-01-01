@@ -242,7 +242,7 @@ Click on the Parse button at the top of the + new page (hidden if AI is not conf
 
 #### Image Recognition
 
-Beta-ish, but working on my test computer. Upload up to 3 images; the app will resize and stitch them together for better multi-page parsing, then send to the configured image-capable LLM. It may take a bit longer than text parsing, but not too long. Pukka!
+Beta-ish, but working on my test computer. Upload up to 3 images; the app will resize them and send them together, in order, to the configured image-capable LLM. It may take a bit longer than text parsing, but not too long. Pukka!
 
 Here's a demo, feel free to fast forward the middle bit where it's waiting for the response... Unless 20 seconds of me wiggling my mouse around sounds attractive.
 

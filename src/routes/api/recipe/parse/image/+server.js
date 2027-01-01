@@ -2,8 +2,8 @@ import { requireAuth } from '$lib/server/authHelpers'
 import { extractRecipeWithLLM } from '$lib/utils/ai'
 import { fileTypeFromBuffer } from 'file-type'
 import { json } from '@sveltejs/kit'
-import { resizeImageBuffer, stitchImages } from '$lib/utils/image/imageBackend'
-import { RECIPE_IMAGE_MAX_DIMENSION } from '$lib/utils/image/imageConfig'
+import { preparePhotoForAI } from '$lib/utils/image/imageBackend'
+import { AI_PHOTO_MAX_DIMENSION } from '$lib/utils/image/imageConfig'
 import { resolveAIConfig } from '$lib/server/aiHelpers'
 
 /**
@@ -30,38 +30,28 @@ export async function POST({ request, locals }) {
 	const limitedFiles = files.slice(0, 3)
 
 	try {
-		const processedBuffers = []
+		/** @type {Buffer[]} */
+		const images = []
 
 		for (const file of limitedFiles) {
 			const buffer = Buffer.from(await file.arrayBuffer())
-			const resizedBuffer = await resizeImageBuffer(buffer, RECIPE_IMAGE_MAX_DIMENSION)
-
-			const fileType = await fileTypeFromBuffer(resizedBuffer)
-			if (!fileType || !fileType.mime.startsWith('image/')) {
-				continue
-			}
-
-			processedBuffers.push(resizedBuffer)
+			const fileType = await fileTypeFromBuffer(buffer)
+			if (!fileType?.mime.startsWith('image/')) continue
+			images.push(await preparePhotoForAI(buffer, AI_PHOTO_MAX_DIMENSION))
 		}
 
-		if (processedBuffers.length === 0) {
+		if (images.length === 0) {
 			return json(
 				{ error: 'Invalid image type', code: 'recipeNew.msg.invalidImageType' },
 				{ status: 400 }
 			)
 		}
 
-		const stitchedBuffer =
-			processedBuffers.length === 1
-				? processedBuffers[0]
-				: await stitchImages(processedBuffers, { padding: 12, maxWidth: 1400 })
-
 		const recipe = await extractRecipeWithLLM({
 			provider: aiConfig.provider,
 			model: aiConfig.model || undefined,
 			type: 'image',
-			imageBuffer: stitchedBuffer,
-			imageMimeType: 'image/png',
+			images,
 			language
 		})
 

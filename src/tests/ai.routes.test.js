@@ -392,6 +392,7 @@ describe('API Routes - /api/recipe/cleanup', () => {
 
 			const request = createRequest({
 				type: 'suggestions',
+				language: 'deu',
 				content: "Chef John's Fresh Salmon Cakes: salmon, bread crumbs, egg..."
 			})
 			const response = await cleanupPost(fake({ request, locals: {} }))
@@ -400,6 +401,12 @@ describe('API Routes - /api/recipe/cleanup', () => {
 			expect(response.status).toBe(200)
 			expect(data.text).toContain('# Substitutions')
 			expect(data.text).toContain('# Additions')
+			expect(generateRecipeWithLLM).toHaveBeenCalledWith(
+				expect.objectContaining({
+					language: 'deu',
+					prompt: expect.stringContaining('section headings, in Deutsch')
+				})
+			)
 		})
 
 		it('returns 422 when suggestions response is missing text field', async () => {
