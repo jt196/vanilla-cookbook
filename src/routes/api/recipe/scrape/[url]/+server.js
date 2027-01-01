@@ -6,7 +6,7 @@ import { isBlockedVideoUrl } from '$lib/utils/parse/videoHelpers'
 
 /**
  * Scrape a recipe from a URL, falling back to AI when structured data is missing.
- * Logged-in users only.
+ * The AI returns the recipe in the user's language. Logged-in users only.
  *
  * @param {import('./$types').RequestEvent} event
  * @returns {Promise<Response>}
@@ -76,7 +76,8 @@ export async function GET({ params, locals }) {
 					model: aiConfig.model || undefined,
 					type: 'html',
 					content: html,
-					url
+					url,
+					language: locals.user.language || 'eng'
 				})
 				if (
 					aiRecipe &&
