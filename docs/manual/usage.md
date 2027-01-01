@@ -57,7 +57,9 @@ Hit the pencil to switch the recipe page into edit mode. Each section gets a das
 
 Tapping away (or the tick) saves that section, and **Esc** (or the cross) cancels. Only the section you edited is saved. Ingredients open as their original text, so this is also the quickest way to see an ingredient line exactly as it was written.
 
-Edit mode is off until you turn it on, so tapping ingredients while you cook still just ticks them off. Press **Done** or the pencil again to leave edit mode. For everything else (categories, images, AI helpers such as Clean Ingredients), use **Full editor** in the edit bar.
+Edit mode is off until you turn it on, so tapping ingredients while you cook still just ticks them off. Press **Done** or the pencil again to leave edit mode. For everything else (categories, images, translation), use **Full editor** in the edit bar.
+
+With AI turned on, the [Clean Ingredients](#clean-ingredients), [Summarize Directions](#summarize-directions), Add Tips and [Clean Nutrition](#clean-nutrition) buttons appear under the text while you edit that section. The result goes in the box for you to check, with **Undo**, and is only saved when you save the section. The edit bar also gets an [Ask AI](#ask-ai) button.
 
 ### Recipe About
 
@@ -197,6 +199,17 @@ Go to **Options > Site** (admin only) to configure LLM features:
 | OpenAI-compatible | Yes  | If the model can | If the server can  | If the server can |
 
 **OpenAI-compatible** covers proxies like [LiteLLM](https://docs.litellm.ai/), multi-model services like [OpenRouter](https://openrouter.ai/), and local servers like LM Studio or vLLM. Set `OPENAI_COMPATIBLE_BASE_URL` to the server's API root (usually ending in `/v1`). It can be used alongside OpenAI itself, for example OpenRouter for text and OpenAI for image generation. Embeddings have no default model for this provider: enter one your server offers.
+
+#### Ask AI
+
+Turn on edit mode on one of your recipes and press **Ask AI** in the edit bar, then say what you'd like to do with the recipe: "make it vegan", "adapt it for an air fryer", "halve the sugar".
+
+The AI changes whichever parts of the recipe need it and shows you the lines it removed and added. Nothing is saved yet. From there you can:
+
+- ask for another change on top
+- **Update recipe** to save the changes
+- **Save as new recipe** to keep the original and create a private copy with the changes
+- **Start over** to drop them
 
 #### Translate Recipe
 

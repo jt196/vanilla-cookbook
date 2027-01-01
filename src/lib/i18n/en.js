@@ -301,6 +301,29 @@ export default {
 		}
 	},
 
+	recipeAi: {
+		open: 'Ask AI',
+		title: 'What would you like to do with this recipe?',
+		placeholder: 'Make it vegan, adapt it for an air fryer, halve the sugar...',
+		hint: 'You can check the changes before anything is saved.',
+		send: 'Ask',
+		thinking: 'Editing the recipe...',
+		noChanges: 'No changes to the recipe.',
+		refine: 'Anything else to change?',
+		removedLine: 'Removed:',
+		addedLine: 'Added:',
+		update: 'Update recipe',
+		saveAsNew: 'Save as new recipe',
+		startOver: 'Start over',
+		msg: {
+			updated: 'Recipe updated with the AI changes.',
+			missing: 'Missing recipe or instruction.',
+			tooLong: 'The recipe or instruction is too long for the AI.',
+			invalidResponse: "The AI's answer was incomplete. Please try again.",
+			failed: 'The AI could not edit the recipe. Please try again.'
+		}
+	},
+
 	recipeCard: {
 		thumbnail: '{name} thumbnail',
 		favouriteRecipe: 'Favourite Recipe',

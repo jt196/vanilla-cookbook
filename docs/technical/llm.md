@@ -62,6 +62,8 @@ Migration from v0.3.x to v1.x was completed with smoke tests verifying provider 
   - Uses `extractRecipeWithLLM` with image content blocks.
 - `src/routes/api/recipe/translate/+server.js`
   - Uses `translateRecipeWithLLM`.
+- `src/routes/api/recipe/edit/+server.js`
+  - Uses `editRecipeWithLLM` to change a recipe by following a free-text instruction. Returns only the changed fields and a summary, and saves nothing. An answer without a summary is treated as cut off and rejected.
 - `src/routes/api/recipe/cleanup/+server.js`
   - Uses LLM generation path for cleanup/normalization tasks.
 

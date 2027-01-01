@@ -7,6 +7,7 @@ import {
 	parseRecipeJsonOutput,
 	RECIPE_JSON_SHAPE
 } from '$lib/utils/aiShared'
+import { buildRecipeEditPrompt } from '$lib/utils/recipeEdit'
 
 /**
  * Map of measurement system codes to human-readable descriptions for AI prompts
@@ -434,6 +435,32 @@ export async function translateRecipeWithLLM({
 	const messages = [
 		new SystemMessage('You are an expert recipe translation AI.'),
 		new HumanMessage(buildRecipeTranslatePrompt(recipe, language, fromLanguage))
+	]
+
+	return invokeLLM({ provider, model, type: 'text', messages })
+}
+
+/**
+ * Change a recipe by following a free-text instruction ("make it vegan") using an LLM.
+ *
+ * @param {Object} options
+ * @param {import('$lib/utils/recipeEdit').RecipeText} options.recipe - Recipe text to change
+ * @param {string} options.instruction - What the user wants done
+ * @param {string} [options.provider]
+ * @param {string} [options.model]
+ * @param {string} [options.language='eng'] - Language for the summary of the changes
+ * @returns {Promise<any>} The model's raw answer; check it with `readRecipeEdit`
+ */
+export async function editRecipeWithLLM({
+	recipe,
+	instruction,
+	provider,
+	model,
+	language = 'eng'
+}) {
+	const messages = [
+		new SystemMessage('You are an expert recipe editing AI.'),
+		new HumanMessage(buildRecipeEditPrompt({ recipe, instruction, language }))
 	]
 
 	return invokeLLM({ provider, model, type: 'text', messages })

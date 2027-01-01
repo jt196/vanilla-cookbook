@@ -23,10 +23,21 @@
 	import CarouselItem from '$lib/components/ui/CarouselItem.svelte'
 	import RecipePhotoCard from '$lib/components/recipe/RecipePhotoCard.svelte'
 	import InlineEdit from '$lib/components/recipe/InlineEdit.svelte'
+	import RecipeAIDialog from '$lib/components/recipe/RecipeAIDialog.svelte'
+	import Bolt from '$lib/components/svg/Bolt.svelte'
 	import InfoText from '$lib/components/ui/InfoText.svelte'
 	import Button from '$lib/components/ui/Button.svelte'
+	import { pickRecipeText } from '$lib/utils/recipeEdit'
 	import { sortByDate } from '$lib/utils/sorting.js'
-	import { patchRecipe, recipeRatingChange, updatePhotos } from '$lib/utils/crud.js'
+	import {
+		cleanupRecipeText,
+		createRecipe,
+		patchRecipe,
+		recipeRatingChange,
+		updatePhotos
+	} from '$lib/utils/crud.js'
+	import { stripIngredientMarkers } from '$lib/utils/ingredientMarkers'
+	import { goto } from '$app/navigation'
 	import { get } from 'svelte/store'
 	import { t } from '$lib/stores/locale.js'
 
@@ -97,6 +108,109 @@
 		Object.assign(recipe, result.data?.recipe ?? values)
 		return true
 	}
+
+	let askAIOpen = $state(false)
+
+	/**
+	 * Save the AI's changes to this recipe.
+	 * @param {import('$lib/utils/recipeEdit').RecipeText} changes
+	 * @returns {Promise<boolean>}
+	 */
+	async function updateFromAI(changes) {
+		const saved = await saveFields(changes)
+		if (saved) recipeFeedback = get(t)('recipeAi.msg.updated')
+		return saved
+	}
+
+	/**
+	 * Save the recipe with the AI's changes as a new private recipe, and open it.
+	 * @param {import('$lib/utils/recipeEdit').RecipeText} changes
+	 * @returns {Promise<boolean>}
+	 */
+	async function createFromAI(changes) {
+		const { source, source_url, image_url } = recipe
+		const formData = new FormData()
+		formData.append(
+			'recipe',
+			JSON.stringify({
+				...pickRecipeText(recipe),
+				...changes,
+				source,
+				source_url,
+				image_url,
+				is_public: false
+			})
+		)
+		const result = await createRecipe(formData)
+		if (!result.success || !result.data?.uid) return false
+		editing = false
+		await goto(`/recipe/${result.data.uid}/view/`)
+		return true
+	}
+
+	/**
+	 * An AI cleanup action for an inline editor, using the same endpoint as the full editor.
+	 *
+	 * @param {Parameters<typeof cleanupRecipeText>[0]} options
+	 * @param {(data: any) => string | undefined} read - Gets the new text from the response
+	 */
+	async function runCleanup(options, read) {
+		const result = await cleanupRecipeText({
+			userUnits: viewUser.units,
+			language: viewUser.language,
+			...options
+		})
+		const text = result.success ? read(result.data) : ''
+		return text
+			? { text }
+			: { error: result.error, code: result.code || (result.error ? null : 'recipeAi.msg.failed') }
+	}
+
+	// AI actions offered in the inline editors, by field
+	const inlineAI = $derived(
+		aiEnabled
+			? {
+					ingredients: {
+						label: $t('recipeForm.cleanIngredients'),
+						busyLabel: $t('recipeForm.cleaning'),
+						originalKey: recipe.ingredients_original ? undefined : 'ingredients_original',
+						run: (/** @type {string} */ text) =>
+							runCleanup({ type: 'ingredients', content: text }, (data) =>
+								data.ingredients?.join('\n')
+							)
+					},
+					directions: {
+						label: $t('recipeForm.summarizeDirections'),
+						busyLabel: $t('recipeForm.summarizing'),
+						originalKey: recipe.directions_original ? undefined : 'directions_original',
+						run: (/** @type {string} */ text) =>
+							runCleanup(
+								{ type: 'directions', content: text, ingredients: recipe.ingredients || '' },
+								(data) => data.instructions?.join('\n\n')
+							)
+					},
+					notes: {
+						label: $t('recipeForm.addTips'),
+						busyLabel: $t('recipeForm.addingTips'),
+						allowEmpty: true,
+						run: (/** @type {string} */ text) =>
+							runCleanup(
+								{
+									type: 'suggestions',
+									content: `Recipe: ${recipe.name || ''}\n\nIngredients:\n${recipe.ingredients || ''}\n\nDirections:\n${stripIngredientMarkers(recipe.directions) || ''}`
+								},
+								(data) => data.text && [text.trimEnd(), data.text].filter(Boolean).join('\n\n')
+							)
+					},
+					nutritional_info: {
+						label: $t('recipeForm.cleanNutrition'),
+						busyLabel: $t('recipeForm.cleaning'),
+						run: (/** @type {string} */ text) =>
+							runCleanup({ type: 'nutrition', content: text }, (data) => data.text)
+					}
+				}
+			: null
+	)
 
 	// Callback functions to update the state
 	function handleScaleChange(newScale) {
@@ -429,6 +543,7 @@
 				key: 'nutritional_info',
 				label: $t('recipeForm.nutritionalInfo'),
 				value: recipe.nutritional_info,
+				ai: inlineAI?.nutritional_info,
 				multiline: true,
 				rows: 5
 			}
@@ -476,10 +591,24 @@
 		class="sticky top-0 z-20 flex flex-wrap items-center justify-between gap-2 rounded-box bg-base-200 px-4 py-2 my-2">
 		<InfoText>{$t('recipe.editingHint')}</InfoText>
 		<div class="flex gap-2">
+			{#if aiEnabled}
+				<Button size="sm" style="soft" onclick={() => (askAIOpen = true)}>
+					<Bolt width="16px" height="16px" />
+					{$t('recipeAi.open')}
+				</Button>
+			{/if}
 			<a href="/recipe/{recipe.uid}/edit" class="btn btn-ghost btn-sm">{$t('recipe.fullEditor')}</a>
 			<Button size="sm" onclick={() => (editing = false)}>{$t('recipe.doneEditing')}</Button>
 		</div>
 	</div>
+{/if}
+
+{#if aiEnabled && !viewOnly}
+	<RecipeAIDialog
+		bind:isOpen={askAIOpen}
+		{recipe}
+		onUpdate={updateFromAI}
+		onSaveAsNew={createFromAI} />
 {/if}
 
 {#if isLoading}
@@ -519,6 +648,7 @@
 							key: 'ingredients',
 							label: $t('recipeForm.ingredients'),
 							value: recipe.ingredients,
+							ai: inlineAI?.ingredients,
 							multiline: true,
 							rows: 12,
 							placeholder: $t('recipeForm.ingredientsPlaceholder')
@@ -603,6 +733,7 @@
 						key: 'directions',
 						label: $t('recipeForm.directions'),
 						value: recipe.directions,
+						ai: inlineAI?.directions,
 						multiline: true,
 						rows: 14,
 						markdown: true,
@@ -629,6 +760,7 @@
 						key: 'notes',
 						label: $t('recipeForm.notes'),
 						value: recipe.notes,
+						ai: inlineAI?.notes,
 						multiline: true,
 						rows: 5,
 						markdown: true,
