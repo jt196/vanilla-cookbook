@@ -377,9 +377,8 @@ export async function extractRecipeWithLLM({
 			})
 		)
 	} else {
-		const trimmedContent = content.substring(0, 40000)
 		const blockType = type === 'html' ? 'HTML' : 'Text'
-		const prompt = buildRecipePrompt(blockType, trimmedContent, url, language)
+		const prompt = buildRecipePrompt(blockType, content, url, language)
 
 		messages.push(new HumanMessage(prompt))
 	}
