@@ -64,7 +64,7 @@ Migration from v0.3.x to v1.x was completed with smoke tests verifying provider 
 - `src/routes/api/recipe/translate/+server.js`
   - Uses `translateRecipeWithLLM`.
 - `src/routes/api/recipe/cleanup/+server.js`
-  - Uses LLM generation path for cleanup/normalization tasks.
+  - Uses `editRecipeWithLLM`, which sends each cleanup or tips prompt whole.
 
 ### Prompting and output contracts
 

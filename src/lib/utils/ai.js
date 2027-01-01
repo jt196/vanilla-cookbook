@@ -417,6 +417,25 @@ export async function generateRecipeWithLLM({
 }
 
 /**
+ * Run a complete prompt that edits or comments on an existing recipe (clean-up, tips). The
+ * prompt is sent whole, so it must state its own rules, language and JSON output format.
+ *
+ * @param {Object} options
+ * @param {string} options.prompt - The full prompt, including the recipe text
+ * @param {string} [options.provider] - LLM provider (openai, anthropic, etc.)
+ * @param {string} [options.model] - Specific model to use
+ * @returns {Promise<any>} The parsed JSON output
+ */
+export async function editRecipeWithLLM({ prompt, provider, model }) {
+	const messages = [
+		new SystemMessage('You are an expert recipe editing AI. Respond with JSON only.'),
+		new HumanMessage(prompt)
+	]
+
+	return invokeLLM({ provider, model, type: 'text', messages })
+}
+
+/**
  * Translate an existing recipe object to a target language using an LLM.
  *
  * @param {Object} options
