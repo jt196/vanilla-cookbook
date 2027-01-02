@@ -7,6 +7,7 @@ import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest'
 // Mock the AI module (all LLM operations)
 vi.mock('$lib/utils/ai', () => ({
 	extractRecipeWithLLM: vi.fn(),
+	editRecipeWithLLM: vi.fn(),
 	generateRecipeWithLLM: vi.fn(),
 	translateRecipeWithLLM: vi.fn()
 }))
@@ -34,7 +35,12 @@ vi.mock('$lib/server/authHelpers', () => ({
 	)
 }))
 
-import { extractRecipeWithLLM, generateRecipeWithLLM, translateRecipeWithLLM } from '$lib/utils/ai'
+import {
+	editRecipeWithLLM,
+	extractRecipeWithLLM,
+	generateRecipeWithLLM,
+	translateRecipeWithLLM
+} from '$lib/utils/ai'
 import { resolveAIConfig } from '$lib/server/aiHelpers'
 import { testProviderConnection, getConfiguredProviders } from '$lib/utils/llmConnection'
 import { requireAuth, requireAdmin } from '$lib/server/authHelpers'
@@ -244,7 +250,7 @@ describe('API Routes - /api/recipe/cleanup', () => {
 
 	describe('ingredient cleanup', () => {
 		it('cleans up ingredients list', async () => {
-			vi.mocked(generateRecipeWithLLM).mockResolvedValue({
+			vi.mocked(editRecipeWithLLM).mockResolvedValue({
 				ingredients: ['100g flour', '2 eggs, beaten']
 			})
 
@@ -268,11 +274,11 @@ describe('API Routes - /api/recipe/cleanup', () => {
 		])(
 			'keeps teaspoons and tablespoons when skipSmallUnits is %s (%s): %s',
 			async (skipSmallUnits, userUnits, expectRule) => {
-				vi.mocked(generateRecipeWithLLM).mockResolvedValue({ ingredients: ['1 tsp salt'] })
+				vi.mocked(editRecipeWithLLM).mockResolvedValue({ ingredients: ['1 tsp salt'] })
 
 				const request = createRequest({ type: 'ingredients', content: '1 tsp salt', userUnits })
 				await cleanupPost(fake({ request, locals: { user: { skipSmallUnits } } }))
-				const { prompt } = vi.mocked(generateRecipeWithLLM).mock.calls[0][0]
+				const { prompt } = vi.mocked(editRecipeWithLLM).mock.calls[0][0]
 
 				expect(prompt.includes('teaspoons and tablespoons')).toBe(expectRule)
 			}
@@ -281,7 +287,7 @@ describe('API Routes - /api/recipe/cleanup', () => {
 
 	describe('directions cleanup', () => {
 		it('simplifies directions', async () => {
-			vi.mocked(generateRecipeWithLLM).mockResolvedValue({
+			vi.mocked(editRecipeWithLLM).mockResolvedValue({
 				instructions: ['Mix dry ingredients', 'Add wet ingredients', 'Bake for 30 minutes']
 			})
 
@@ -297,7 +303,7 @@ describe('API Routes - /api/recipe/cleanup', () => {
 		})
 
 		it('asks the AI to keep and add ingredient amount markers', async () => {
-			vi.mocked(generateRecipeWithLLM).mockResolvedValue({ instructions: ['Fry the {onion}'] })
+			vi.mocked(editRecipeWithLLM).mockResolvedValue({ instructions: ['Fry the {onion}'] })
 
 			const request = createRequest({
 				type: 'directions',
@@ -305,7 +311,7 @@ describe('API Routes - /api/recipe/cleanup', () => {
 				ingredients: '1 onion, diced\n# Topping\n100 g sugar'
 			})
 			const response = await cleanupPost(fake({ request, locals: {} }))
-			const { prompt } = vi.mocked(generateRecipeWithLLM).mock.calls[0][0]
+			const { prompt } = vi.mocked(editRecipeWithLLM).mock.calls[0][0]
 
 			expect(response.status).toBe(200)
 			expect(prompt).toContain('Keep every existing marker exactly as written')
@@ -313,11 +319,11 @@ describe('API Routes - /api/recipe/cleanup', () => {
 		})
 
 		it('only keeps existing markers when no ingredients are sent', async () => {
-			vi.mocked(generateRecipeWithLLM).mockResolvedValue({ instructions: ['Fry the {onion}'] })
+			vi.mocked(editRecipeWithLLM).mockResolvedValue({ instructions: ['Fry the {onion}'] })
 
 			const request = createRequest({ type: 'directions', content: 'Fry the {onion}.' })
 			await cleanupPost(fake({ request, locals: {} }))
-			const { prompt } = vi.mocked(generateRecipeWithLLM).mock.calls[0][0]
+			const { prompt } = vi.mocked(editRecipeWithLLM).mock.calls[0][0]
 
 			expect(prompt).toContain('Keep every existing marker exactly as written')
 			expect(prompt).not.toContain('Add markers where the cook needs the amount')
@@ -326,7 +332,7 @@ describe('API Routes - /api/recipe/cleanup', () => {
 
 	describe('nutrition cleanup', () => {
 		it('normalizes nutrition into entries and text', async () => {
-			vi.mocked(generateRecipeWithLLM).mockResolvedValue({
+			vi.mocked(editRecipeWithLLM).mockResolvedValue({
 				perServing: true,
 				entries: [
 					{ name: 'Calories', quantity: 471, unit: 'kcal' },
@@ -351,7 +357,7 @@ describe('API Routes - /api/recipe/cleanup', () => {
 		})
 
 		it('returns 422 for malformed nutrition response', async () => {
-			vi.mocked(generateRecipeWithLLM).mockResolvedValue({
+			vi.mocked(editRecipeWithLLM).mockResolvedValue({
 				perServing: true
 			})
 
@@ -386,7 +392,7 @@ describe('API Routes - /api/recipe/cleanup', () => {
 
 	describe('suggestions cleanup', () => {
 		it('returns suggestions text', async () => {
-			vi.mocked(generateRecipeWithLLM).mockResolvedValue({
+			vi.mocked(editRecipeWithLLM).mockResolvedValue({
 				text: '# Substitutions\n\nUse canned salmon instead of fresh.\n\n# Additions\n\nAdd capers for extra flavour.'
 			})
 
@@ -401,16 +407,15 @@ describe('API Routes - /api/recipe/cleanup', () => {
 			expect(response.status).toBe(200)
 			expect(data.text).toContain('# Substitutions')
 			expect(data.text).toContain('# Additions')
-			expect(generateRecipeWithLLM).toHaveBeenCalledWith(
+			expect(editRecipeWithLLM).toHaveBeenCalledWith(
 				expect.objectContaining({
-					language: 'deu',
 					prompt: expect.stringContaining('section headings, in Deutsch')
 				})
 			)
 		})
 
 		it('returns 422 when suggestions response is missing text field', async () => {
-			vi.mocked(generateRecipeWithLLM).mockResolvedValue({ name: 'Something else' })
+			vi.mocked(editRecipeWithLLM).mockResolvedValue({ name: 'Something else' })
 
 			const request = createRequest({
 				type: 'suggestions',
@@ -443,7 +448,7 @@ describe('API Routes - /api/recipe/cleanup', () => {
 	})
 
 	it('returns 422 when cleanup response is missing expected field', async () => {
-		vi.mocked(generateRecipeWithLLM).mockResolvedValue({ name: 'Something else' })
+		vi.mocked(editRecipeWithLLM).mockResolvedValue({ name: 'Something else' })
 
 		const request = createRequest({ type: 'ingredients', content: 'flour' })
 		const response = await cleanupPost(fake({ request, locals: {} }))
@@ -567,6 +572,7 @@ describe('API Routes - AI endpoints require login', () => {
 			status: 401
 		})
 		expect(extractRecipeWithLLM).not.toHaveBeenCalled()
+		expect(editRecipeWithLLM).not.toHaveBeenCalled()
 		expect(generateRecipeWithLLM).not.toHaveBeenCalled()
 		expect(translateRecipeWithLLM).not.toHaveBeenCalled()
 	})

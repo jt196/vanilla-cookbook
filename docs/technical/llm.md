@@ -66,7 +66,7 @@ Migration from v0.3.x to v1.x was completed with smoke tests verifying provider 
 - `src/routes/api/recipe/edit/+server.js`
   - Uses `editRecipeWithLLM` to change a recipe by following a free-text instruction. Returns only the changed fields and a summary, and saves nothing. An answer without a summary is treated as cut off and rejected.
 - `src/routes/api/recipe/cleanup/+server.js`
-  - Uses LLM generation path for cleanup/normalization tasks.
+  - Uses `editRecipeWithLLM`, which sends each cleanup or tips prompt whole.
 
 ### Prompting and output contracts
 

@@ -1,5 +1,5 @@
 import { requireAuth } from '$lib/server/authHelpers'
-import { generateRecipeWithLLM } from '$lib/utils/ai'
+import { editRecipeWithLLM } from '$lib/utils/ai'
 import { json } from '@sveltejs/kit'
 import { resolveAIConfig } from '$lib/server/aiHelpers'
 import { parseNutritionInfo, serializeNutritionEntries } from '$lib/utils/nutrition'
@@ -89,6 +89,7 @@ export async function POST({ request, locals }) {
 			return aiConfig.response
 		}
 
+		const languageName = languageLabels[language] || 'English'
 		let prompt = ''
 
 		if (type === 'ingredients') {
@@ -133,6 +134,7 @@ Other formatting rules:
 4. Remove non-essential conversational text, keep only ingredient data
 5. Use decimal numbers (1.5 kg) instead of fractions
 6. Avoid prepositions like "of" (write "1.5 kg flour" not "1.5 kg of flour")
+7. Write the ingredients in ${languageName}
 
 Return ONLY a JSON object with an "ingredients" array (one cleaned ingredient per line).
 Each line should be a separate array element.
@@ -156,6 +158,7 @@ Rules:
 - Keep only the essential actions needed to execute the recipe
 - Maintain the same number of steps, just make each one more concise
 - Each instruction should be a separate array element
+- Write the instructions in ${languageName}
 
 ${markerRules(ingredientNamesForMarkers(ingredients, language))}
 
@@ -211,7 +214,7 @@ Rules:
 - Only include a section if you have genuinely useful suggestions for this specific recipe
 - If substitutions don't make sense for this recipe, omit the Substitutions section entirely
 - If additions don't make sense, omit the Additions section entirely
-- Write everything, including the section headings, in ${languageLabels[language] || 'English'}
+- Write everything, including the section headings, in ${languageName}
 - Write in plain, conversational prose
 - Keep it concise — 2–4 suggestions per section at most
 - Each section heading must be a markdown H1 (# Substitutions, # Additions), followed by a blank line
@@ -232,13 +235,10 @@ Return format:
 			)
 		}
 
-		// Use generateRecipeWithLLM for cleanup task
-		const response = await generateRecipeWithLLM({
+		const response = await editRecipeWithLLM({
 			prompt,
 			provider: aiConfig.provider,
-			model: aiConfig.model || undefined,
-			unitsPreference: userUnits,
-			language
+			model: aiConfig.model || undefined
 		})
 
 		// Extract the relevant field

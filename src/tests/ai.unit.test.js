@@ -5,7 +5,8 @@ import {
 	parseLLMJsonOutput,
 	translateRecipeWithLLM,
 	extractRecipeWithLLM,
-	generateRecipeWithLLM
+	generateRecipeWithLLM,
+	editRecipeWithLLM
 } from '$lib/utils/ai.js'
 
 // Read env live from process.env so vi.stubEnv applies (and the local .env can't leak in)
@@ -477,6 +478,27 @@ describe('generateRecipeWithLLM', () => {
 		})
 
 		expect(result.name).toBe('Chocolate Lava Cake')
+	})
+})
+
+describe('editRecipeWithLLM', () => {
+	afterEach(() => {
+		vi.unstubAllEnvs()
+	})
+
+	it('sends a long prompt whole', async () => {
+		vi.stubEnv('OPENAI_API_KEY', 'test-key')
+		vi.stubEnv('LLM_TEXT_MODEL', 'test-text-model')
+		const invoke = vi.fn().mockResolvedValue({ content: '{"instructions":["Cook"]}' })
+		vi.mocked(ChatOpenAI).mockImplementation(function () {
+			return fake({ invoke })
+		})
+		const prompt = `${'Stir the pot. '.repeat(1000)}Return format: {}`
+
+		const result = await editRecipeWithLLM({ provider: 'openai', prompt })
+
+		expect(result).toEqual({ instructions: ['Cook'] })
+		expect(invoke.mock.calls[0][0].at(-1).content).toBe(prompt)
 	})
 })
 
