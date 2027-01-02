@@ -48,8 +48,9 @@
 		{isPublic ? $t('importPage.importPublic') : $t('importPage.importPrivate')}
 	</Checkbox>
 
-	<Button type="submit" class="self-start w-auto" aria-busy={busy} disabled={busy}
-		>{$t('importPage.importAction')}</Button>
+	<Button type="submit" class="self-start w-auto" aria-busy={busy} disabled={busy}>
+		{$t('importPage.importAction')}
+	</Button>
 </form>
 
 <FeedbackMessage

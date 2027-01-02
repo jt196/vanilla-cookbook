@@ -595,8 +595,9 @@
 				<a href={cancelHref} class="btn btn-soft btn-secondary btn-sm">{$t('common.cancel')}</a>
 			{/if}
 			{#if onDelete}
-				<Button type="button" size="sm" style="soft" color="error" onclick={onDelete}
-					>{$t('recipeForm.delete')}</Button>
+				<Button type="button" size="sm" style="soft" color="error" onclick={onDelete}>
+					{$t('recipeForm.delete')}
+				</Button>
 			{/if}
 			<Button type="submit" size="sm">{resolvedButtonText}</Button>
 		</div>

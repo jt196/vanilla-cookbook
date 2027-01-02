@@ -53,10 +53,11 @@
 					{#each displayNutrition.entries as entry, i (i)}
 						<TableRow>
 							<TableCell tag="th" scope="row">{entry.name}</TableCell>
-							<TableCell
-								>{typeof entry.quantity === 'number'
+							<TableCell>
+								{typeof entry.quantity === 'number'
 									? `${entry.quantity}${entry.unit ? ` ${entry.unit}` : ''}`
-									: entry.raw}</TableCell>
+									: entry.raw}
+							</TableCell>
 							{#if hasNotes}
 								<TableCell>{entry.note || '-'}</TableCell>
 							{/if}

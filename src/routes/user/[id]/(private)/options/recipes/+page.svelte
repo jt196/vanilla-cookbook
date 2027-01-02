@@ -204,7 +204,9 @@
 				style="outline"
 				loading={downloadingImages}
 				disabled={downloadingImages}
-				onclick={downloadMissingImages}>{$t('recipePrefs.missingImagesButton')}</Button>
+				onclick={downloadMissingImages}>
+				{$t('recipePrefs.missingImagesButton')}
+			</Button>
 		</div>
 	</div>
 {/if}

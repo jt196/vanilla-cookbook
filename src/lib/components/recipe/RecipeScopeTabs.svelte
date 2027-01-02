@@ -21,7 +21,9 @@
 				href={tab.href}
 				class="tab"
 				class:tab-active={tab.id === active}
-				aria-current={tab.id === active ? 'page' : undefined}>{tab.label}</a>
+				aria-current={tab.id === active ? 'page' : undefined}>
+				{tab.label}
+			</a>
 		{/each}
 	</div>
 </nav>

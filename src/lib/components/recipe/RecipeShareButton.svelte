@@ -90,7 +90,8 @@
 	<p class="py-4">{$t('recipe.makePublicDesc')}</p>
 	<div class="modal-action">
 		<button class="btn btn-outline" onclick={cancelShare}>{$t('common.cancel')}</button>
-		<button class="btn btn-primary" onclick={confirmMakePublic}
-			>{$t('recipe.makePublicShare')}</button>
+		<button class="btn btn-primary" onclick={confirmMakePublic}>
+			{$t('recipe.makePublicShare')}
+		</button>
 	</div>
 </Dialog>

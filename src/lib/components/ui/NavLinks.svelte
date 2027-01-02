@@ -108,14 +108,14 @@
 		{/if}
 	{:else}
 		<li>
-			<a href="/recipe/new" class="flex items-center gap-2"
-				><span class="text-primary"><New width="20px" /></span><span>{$t('nav.newRecipe')}</span
-				></a>
+			<a href="/recipe/new" class="flex items-center gap-2">
+				<span class="text-primary"><New width="20px" /></span><span>{$t('nav.newRecipe')}</span>
+			</a>
 		</li>
 		<li>
-			<a href={`/user/${user.userId}/options/settings`} class="flex items-center gap-2"
-				><span class="text-primary"><Settings width="20px" /></span><span>{$t('nav.settings')}</span
-				></a>
+			<a href={`/user/${user.userId}/options/settings`} class="flex items-center gap-2">
+				<span class="text-primary"><Settings width="20px" /></span><span>{$t('nav.settings')}</span>
+			</a>
 		</li>
 	{/if}
 {:else}

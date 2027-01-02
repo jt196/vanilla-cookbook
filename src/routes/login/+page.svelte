@@ -66,8 +66,9 @@
 					required />
 
 				<div class="card-actions justify-end mt-6">
-					<Button type="submit" class="w-full" loading={submitting} disabled={submitting}
-						>{$t('auth.loginBtn')}</Button>
+					<Button type="submit" class="w-full" loading={submitting} disabled={submitting}>
+						{$t('auth.loginBtn')}
+					</Button>
 				</div>
 			</form>
 

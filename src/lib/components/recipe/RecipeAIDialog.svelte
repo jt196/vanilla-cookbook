@@ -141,10 +141,9 @@
 								'bg-success/20': line.type === 'added'
 							}}>
 							{#if line.type !== 'same'}
-								<span class="sr-only"
-									>{$t(
-										line.type === 'added' ? 'recipeAi.addedLine' : 'recipeAi.removedLine'
-									)}</span>
+								<span class="sr-only">
+									{$t(line.type === 'added' ? 'recipeAi.addedLine' : 'recipeAi.removedLine')}
+								</span>
 							{/if}
 							{line.text}
 						</li>

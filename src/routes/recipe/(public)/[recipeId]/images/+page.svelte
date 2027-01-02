@@ -90,8 +90,9 @@
 
 <div class="mb-4">
 	<h3 class="text-2xl font-semibold mb-2">{recipe?.name}</h3>
-	<a href="/recipe/{recipe?.uid}/view" class="btn btn-soft btn-secondary btn-sm"
-		>{$t('photos.viewRecipe')}</a>
+	<a href="/recipe/{recipe?.uid}/view" class="btn btn-soft btn-secondary btn-sm">
+		{$t('photos.viewRecipe')}
+	</a>
 </div>
 
 {#if filteredPhotos.length > 0}
@@ -106,7 +107,9 @@
 								onclick={() => handleDeletePhoto(photo.id)}
 								role="button"
 								tabindex="0"
-								onkeydown={(e) => e.key === 'Enter' && handleDeletePhoto(photo.id)}>✕</span>
+								onkeydown={(e) => e.key === 'Enter' && handleDeletePhoto(photo.id)}>
+								✕
+							</span>
 						{/if}
 						{#if !viewMode && !photo.isMain}
 							<button
@@ -135,10 +138,12 @@
 									class="input input-sm input-bordered w-48"
 									bind:value={editingNotes}
 									placeholder={$t('photos.enterNotes')} />
-								<button type="button" class="btn btn-xs btn-primary" onclick={saveNotes}
-									>{$t('photos.save')}</button>
-								<button type="button" class="btn btn-xs btn-ghost" onclick={cancelEditingNotes}
-									>{$t('photos.cancel')}</button>
+								<button type="button" class="btn btn-xs btn-primary" onclick={saveNotes}>
+									{$t('photos.save')}
+								</button>
+								<button type="button" class="btn btn-xs btn-ghost" onclick={cancelEditingNotes}>
+									{$t('photos.cancel')}
+								</button>
 							{:else}
 								<p class="text-xs text-base-content/70 italic">
 									{photo.notes || $t('photos.noNotes')}
@@ -146,7 +151,9 @@
 								<button
 									type="button"
 									class="btn btn-xs btn-ghost"
-									onclick={() => startEditingNotes(photo)}>{$t('photos.edit')}</button>
+									onclick={() => startEditingNotes(photo)}>
+									{$t('photos.edit')}
+								</button>
 							{/if}
 						</div>
 					{:else if photo.notes}
@@ -158,10 +165,14 @@
 						class="absolute left-2 right-2 top-1/2 flex -translate-y-1/2 transform justify-between pointer-events-none">
 						<a
 							href="#slide{(index - 1 + filteredPhotos.length) % filteredPhotos.length}"
-							class="btn btn-circle btn-sm opacity-70 hover:opacity-100 pointer-events-auto">❮</a>
+							class="btn btn-circle btn-sm opacity-70 hover:opacity-100 pointer-events-auto">
+							❮
+						</a>
 						<a
 							href="#slide{(index + 1) % filteredPhotos.length}"
-							class="btn btn-circle btn-sm opacity-70 hover:opacity-100 pointer-events-auto">❯</a>
+							class="btn btn-circle btn-sm opacity-70 hover:opacity-100 pointer-events-auto">
+							❯
+						</a>
 					</div>
 				{/if}
 			</div>

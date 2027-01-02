@@ -214,8 +214,9 @@
 <div class="flex flex-col gap-6 w-full md:w-2/3 lg:w-1/2">
 	<!-- Logout -->
 	<form method="POST">
-		<Button id="logout" formaction="/logout" type="submit" class="w-auto"
-			>{$t('nav.logout')}</Button>
+		<Button id="logout" formaction="/logout" type="submit" class="w-auto">
+			{$t('nav.logout')}
+		</Button>
 	</form>
 
 	<!-- Account Info -->
@@ -299,8 +300,9 @@
 			messageCode={passwordsMismatch ? 'settings.msg.passwordMismatch' : null}
 			isError={true} />
 		<footer>
-			<Button type="submit" disabled={isPasswordSubmitDisabled}
-				>{$t('settings.updatePassword')}</Button>
+			<Button type="submit" disabled={isPasswordSubmitDisabled}>
+				{$t('settings.updatePassword')}
+			</Button>
 			<FeedbackMessage
 				message={passwordFeedback}
 				messageCode={passwordFeedbackCode}
@@ -346,14 +348,18 @@
 				color="error"
 				style="outline"
 				loading={setPrivateBusy}
-				onclick={() => openVisibilityConfirm('private')}>{$t('settings.makeAllPrivate')}</Button>
+				onclick={() => openVisibilityConfirm('private')}>
+				{$t('settings.makeAllPrivate')}
+			</Button>
 			<Button
 				type="button"
 				color="success"
 				style="outline"
 				loading={setPrivateBusy}
 				class="ml-2"
-				onclick={() => openVisibilityConfirm('public')}>{$t('settings.makeAllPublic')}</Button>
+				onclick={() => openVisibilityConfirm('public')}>
+				{$t('settings.makeAllPublic')}
+			</Button>
 		</div>
 		<FeedbackMessage
 			message={visibilityFeedback}

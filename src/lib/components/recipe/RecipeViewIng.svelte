@@ -143,8 +143,9 @@
 </script>
 
 <div class="ingredient-line" class:highlight={isHighlighted}>
-	<button class="add-btn" onclick={() => handleAddToShoppingList(ingredient)}
-		><Shopping width="10px" fill="white" /></button>
+	<button class="add-btn" onclick={() => handleAddToShoppingList(ingredient)}>
+		<Shopping width="10px" fill="white" />
+	</button>
 	<!-- svelte-ignore a11y_click_events_have_key_events -->
 	<!-- svelte-ignore a11y_no_static_element_interactions -->
 	<div onclick={handleClick}>
@@ -213,10 +214,12 @@
 								<i>
 									| {ingredient.dryIngredient.custom
 										? $t('ingredientMatch.customDensity')
-										: ingredient.dryIngredient.name} ({ingredient.dryIngredient.gramsPerCup} g/cup)</i>
+										: ingredient.dryIngredient.name} ({ingredient.dryIngredient.gramsPerCup} g/cup)
+								</i>
 								{#if ingredient.matchConfidence}
 									<small class="muted">
-										· {$t(`ingredientMatch.confidence.${ingredient.matchConfidence}`)}</small>
+										· {$t(`ingredientMatch.confidence.${ingredient.matchConfidence}`)}
+									</small>
 								{/if}
 							{/if}
 							{#if onCheckMatch && needsMatchCheck}
