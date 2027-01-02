@@ -79,9 +79,10 @@
 		<h1 class="text-3xl md:text-4xl font-bold mb-4">{recipe?.name}</h1>
 	</InlineEdit>
 
-	<InfoText class="my-2"
-		>{$t('recipe.created')}
-		<span class="italic">{localDateAndTime(recipe.created)}</span></InfoText>
+	<InfoText class="my-2">
+		{$t('recipe.created')}
+		<span class="italic">{localDateAndTime(recipe.created)}</span>
+	</InfoText>
 
 	<InlineEdit
 		{editing}
@@ -110,7 +111,9 @@
 						href={recipe.source_url}
 						target="_blank"
 						rel="noopener noreferrer"
-						class="link link-primary">{recipe.source}</a>
+						class="link link-primary">
+						{recipe.source}
+					</a>
 				{:else if recipe?.source}
 					{$t('recipe.sourceLabel')} {recipe.source}
 				{:else if recipe?.source_url}
@@ -118,7 +121,9 @@
 						href={recipe.source_url}
 						target="_blank"
 						rel="noopener noreferrer"
-						class="link link-primary">{$t('recipe.source')}</a>
+						class="link link-primary">
+						{$t('recipe.source')}
+					</a>
 				{/if}
 			</InfoText>
 		{/if}

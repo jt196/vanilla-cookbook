@@ -207,14 +207,18 @@
 	<TableHead>
 		<TableRow>
 			<TableCell tag="th" scope="col">{$t('admin.users.username')}</TableCell>
-			<TableCell tag="th" scope="col" class="hidden sm:table-cell"
-				>{$t('admin.users.email')}</TableCell>
-			<TableCell tag="th" scope="col" class="hidden sm:table-cell"
-				>{$t('admin.users.recipes')}</TableCell>
-			<TableCell tag="th" scope="col" class="hidden sm:table-cell"
-				>{$t('admin.users.adminCol')}</TableCell>
-			<TableCell tag="th" scope="col" class="hidden sm:table-cell"
-				>{$t('admin.users.rootCol')}</TableCell>
+			<TableCell tag="th" scope="col" class="hidden sm:table-cell">
+				{$t('admin.users.email')}
+			</TableCell>
+			<TableCell tag="th" scope="col" class="hidden sm:table-cell">
+				{$t('admin.users.recipes')}
+			</TableCell>
+			<TableCell tag="th" scope="col" class="hidden sm:table-cell">
+				{$t('admin.users.adminCol')}
+			</TableCell>
+			<TableCell tag="th" scope="col" class="hidden sm:table-cell">
+				{$t('admin.users.rootCol')}
+			</TableCell>
 			<TableCell tag="th" scope="col">{$t('admin.users.editCol')}</TableCell>
 			<TableCell tag="th" scope="col">{$t('admin.users.deleteCol')}</TableCell>
 		</TableRow>
@@ -222,11 +226,12 @@
 	<TableBody>
 		{#each users as user (user.id)}
 			<TableRow>
-				<TableCell tag="th" scope="row"
-					>{user.username}
+				<TableCell tag="th" scope="row">
+					{user.username}
 					{#if user.id === currentAdminUserId}
 						<span class="you-label">{$t('admin.users.youLabel')}</span>
-					{/if}</TableCell>
+					{/if}
+				</TableCell>
 				<TableCell class="hidden sm:table-cell">{user.email}</TableCell>
 				<TableCell class="hidden sm:table-cell">
 					{#if user.recipesCount > 0}

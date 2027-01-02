@@ -151,7 +151,8 @@
 					inline />
 
 				<Checkbox name="seedRecipes" bind:checked={recipeSeed} size="sm" color="primary">
-					{$t('setup.addSampleRecipes')}</Checkbox>
+					{$t('setup.addSampleRecipes')}
+				</Checkbox>
 
 				<Dropdown
 					name="units"
@@ -166,8 +167,9 @@
 					bind:selected={adminLanguage} />
 
 				<div class="card-actions justify-end mt-6">
-					<Button type="submit" class="w-full" disabled={isSubmitDisabled}
-						>{$t('setup.createAdmin')}</Button>
+					<Button type="submit" class="w-full" disabled={isSubmitDisabled}>
+						{$t('setup.createAdmin')}
+					</Button>
 				</div>
 			</form>
 		</div>

@@ -136,8 +136,9 @@
 										)
 									: $t('recipe.neverCooked')}>
 								{#if item.log?.length > 1}
-									<span class="badge badge-success badge-xs text-success-content font-bold min-w-5"
-										>{item.log.length}</span>
+									<span class="badge badge-success badge-xs text-success-content font-bold min-w-5">
+										{item.log.length}
+									</span>
 								{:else}
 									<Check checked={logged} width="16px" height="16px" />
 								{/if}
@@ -187,8 +188,9 @@
 			<p class="text-sm text-base-content/70 md:text-left">
 				{$t('common.by')}
 				{#if viewerUserId && item.userId === viewerUserId}
-					<a href="/user/{viewerUserId}/recipes" class="link link-primary font-medium"
-						>{$t('common.me')}</a>
+					<a href="/user/{viewerUserId}/recipes" class="link link-primary font-medium">
+						{$t('common.me')}
+					</a>
 				{:else}
 					<a href="/user/{item.userId}/recipes" class="link link-primary">
 						{item.auth_user?.username ?? 'Unknown'}

@@ -254,9 +254,10 @@
 
 	<div
 		class="hidden sm:flex items-center gap-4 border-t border-base-300 px-4 py-2 text-xs text-base-content/60">
-		<span
-			><kbd class="kbd kbd-xs">↑</kbd> <kbd class="kbd kbd-xs">↓</kbd>
-			{$t('palette.navigate')}</span>
+		<span>
+			<kbd class="kbd kbd-xs">↑</kbd> <kbd class="kbd kbd-xs">↓</kbd>
+			{$t('palette.navigate')}
+		</span>
 		<span><kbd class="kbd kbd-xs">↵</kbd> {$t('palette.open')}</span>
 		<span class="ml-auto"><kbd class="kbd kbd-xs">esc</kbd> {$t('palette.close')}</span>
 	</div>

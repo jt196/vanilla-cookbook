@@ -182,8 +182,9 @@
 					message={$t('aiSetup.modelMissingBanner')}>
 					<span>
 						{$t('aiSetup.modelMissingBanner')}
-						<a class="link font-semibold" href={`/user/${user.userId}/options/admin/site`}
-							>{$t('aiSetup.openSiteSettings')}</a>
+						<a class="link font-semibold" href={`/user/${user.userId}/options/admin/site`}>
+							{$t('aiSetup.openSiteSettings')}
+						</a>
 					</span>
 				</FeedbackMessage>
 			</div>

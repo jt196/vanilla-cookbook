@@ -429,7 +429,8 @@
 			color="primary">
 			{settings.registrationAllowed
 				? $t('admin.site.registrationEnabled')
-				: $t('admin.site.registrationDisabled')}</Checkbox>
+				: $t('admin.site.registrationDisabled')}
+		</Checkbox>
 		<Checkbox
 			name="requireLogin"
 			bind:checked={settings.requireLogin}
@@ -438,7 +439,8 @@
 			color="primary">
 			{settings.requireLogin
 				? $t('admin.site.requireLoginEnabled')
-				: $t('admin.site.requireLoginDisabled')}</Checkbox>
+				: $t('admin.site.requireLoginDisabled')}
+		</Checkbox>
 		<InfoText>{$t('admin.site.requireLoginHint')}</InfoText>
 		{#if oidcEnabled}
 			<Checkbox
@@ -447,9 +449,8 @@
 				legend={$t('admin.site.oidcAutoProvision')}
 				size="sm"
 				color="primary">
-				{settings.oidcAutoProvision
-					? $t('admin.site.oidcEnabled')
-					: $t('admin.site.oidcDisabled')}</Checkbox>
+				{settings.oidcAutoProvision ? $t('admin.site.oidcEnabled') : $t('admin.site.oidcDisabled')}
+			</Checkbox>
 			<InfoText>{$t('admin.site.oidcHint')}</InfoText>
 		{/if}
 		<footer class="flex flex-col gap-2">
@@ -683,8 +684,9 @@
 			{/if}
 
 			<footer class="flex flex-col gap-2">
-				<Button type="submit" class="self-start w-auto"
-					>{$t('admin.site.updateLlmSettings')}</Button>
+				<Button type="submit" class="self-start w-auto">
+					{$t('admin.site.updateLlmSettings')}
+				</Button>
 				<FeedbackMessage message={llmFeedback} messageCode={llmFeedbackCode} inline />
 			</footer>
 		</form>
@@ -754,10 +756,12 @@
 					<TableRow>
 						<TableCell tag="th">{$t('admin.site.backupType')}</TableCell>
 						<TableCell tag="th">{$t('admin.site.backupCreated')}</TableCell>
-						<TableCell tag="th" class="hidden sm:table-cell"
-							>{$t('admin.site.backupSize')}</TableCell>
-						<TableCell tag="th" class="hidden sm:table-cell"
-							>{$t('admin.site.backupFilename')}</TableCell>
+						<TableCell tag="th" class="hidden sm:table-cell">
+							{$t('admin.site.backupSize')}
+						</TableCell>
+						<TableCell tag="th" class="hidden sm:table-cell">
+							{$t('admin.site.backupFilename')}
+						</TableCell>
 					</TableRow>
 				</TableHead>
 				<TableBody>

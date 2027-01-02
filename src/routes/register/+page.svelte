@@ -119,11 +119,13 @@
 					legend={$t('admin.users.seedRecipes')}
 					size="sm"
 					color="primary">
-					{$t('auth.seedAccount')}</Checkbox>
+					{$t('auth.seedAccount')}
+				</Checkbox>
 
 				<div class="card-actions justify-end mt-6">
-					<Button type="submit" disabled={isSubmitDisabled} class="w-full"
-						>{$t('auth.registerBtn')}</Button>
+					<Button type="submit" disabled={isSubmitDisabled} class="w-full">
+						{$t('auth.registerBtn')}
+					</Button>
 				</div>
 			</form>
 

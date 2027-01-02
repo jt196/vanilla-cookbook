@@ -178,8 +178,9 @@
 			: $t('recipe.markCooked')}
 		data-testid="check-button">
 		{#if logs?.length > 1}
-			<span class="badge badge-success badge-sm text-success-content font-bold min-w-5"
-				>{logs.length}</span>
+			<span class="badge badge-success badge-sm text-success-content font-bold min-w-5">
+				{logs.length}
+			</span>
 		{:else}
 			<Check checked={logs?.length > 0} width="20px" height="20px" fill="currentColor" />
 		{/if}

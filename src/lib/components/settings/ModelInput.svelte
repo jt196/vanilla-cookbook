@@ -199,8 +199,9 @@
 									class:font-semibold={model.value === value}>
 									<span class="break-all">{model.value}</span>
 									{#if model.label !== model.value}
-										<span class="text-xs text-base-content/60"
-											>{model.label.replace(` (${model.value})`, '')}</span>
+										<span class="text-xs text-base-content/60">
+											{model.label.replace(` (${model.value})`, '')}
+										</span>
 									{/if}
 								</span>
 							</li>

@@ -204,8 +204,9 @@
 			checked={selectedMode === 'url'} />
 		<div class="tab-content bg-base-100 border-base-300 p-2 ml-0 mr-0">
 			<Input type="text" placeholder={$t('recipeNew.urlPlaceholder')} bind:value={url} />
-			<Button type="submit" class="w-auto self-start mt-2" disabled={isUrlEmpty}
-				>{$t('recipeNew.scrapeUrl')}</Button>
+			<Button type="submit" class="w-auto self-start mt-2" disabled={isUrlEmpty}>
+				{$t('recipeNew.scrapeUrl')}
+			</Button>
 		</div>
 
 		{#if textParsingAvailable || sharedText}

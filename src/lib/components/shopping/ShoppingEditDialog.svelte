@@ -58,8 +58,9 @@
 			bind:value={item.unit} />
 
 		<div class="modal-action justify-between">
-			<Button type="button" color="error" onclick={() => (isOpen = false)}
-				>{$t('common.cancel')}</Button>
+			<Button type="button" color="error" onclick={() => (isOpen = false)}>
+				{$t('common.cancel')}
+			</Button>
 			<div class="flex gap-2">
 				<Button
 					type="button"

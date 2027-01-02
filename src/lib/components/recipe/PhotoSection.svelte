@@ -181,7 +181,9 @@
 							onclick={() => handleDeletePhoto(photo.id)}
 							role="button"
 							tabindex="0"
-							onkeydown={(e) => e.key === 'Enter' && handleDeletePhoto(photo.id)}>✕</span>
+							onkeydown={(e) => e.key === 'Enter' && handleDeletePhoto(photo.id)}>
+							✕
+						</span>
 						{#if photo.isMain}
 							<img
 								src={photoSrc(photo.id, { thumbnail: true })}
