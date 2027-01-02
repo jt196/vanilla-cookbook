@@ -6,7 +6,7 @@ import {
 	translateRecipeWithLLM,
 	extractRecipeWithLLM,
 	generateRecipeWithLLM,
-	editRecipeWithLLM
+	runRecipePromptWithLLM
 } from '$lib/utils/ai.js'
 
 // Read env live from process.env so vi.stubEnv applies (and the local .env can't leak in)
@@ -481,7 +481,7 @@ describe('generateRecipeWithLLM', () => {
 	})
 })
 
-describe('editRecipeWithLLM', () => {
+describe('runRecipePromptWithLLM', () => {
 	afterEach(() => {
 		vi.unstubAllEnvs()
 	})
@@ -495,7 +495,7 @@ describe('editRecipeWithLLM', () => {
 		})
 		const prompt = `${'Stir the pot. '.repeat(1000)}Return format: {}`
 
-		const result = await editRecipeWithLLM({ provider: 'openai', prompt })
+		const result = await runRecipePromptWithLLM({ provider: 'openai', prompt })
 
 		expect(result).toEqual({ instructions: ['Cook'] })
 		expect(invoke.mock.calls[0][0].at(-1).content).toBe(prompt)
