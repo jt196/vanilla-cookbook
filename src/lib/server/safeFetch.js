@@ -2,13 +2,15 @@
  * Fetch for user-supplied URLs (recipe pages, recipe images).
  *
  * Only http(s) URLs whose host resolves to a public address are fetched, and every
- * redirect hop is checked the same way. This keeps the scraper and image downloader
+ * redirect hop is checked the same way. Connections are opened only to addresses that were
+ * checked as part of connecting. This keeps the scraper and image downloader
  * pointed at the public web rather than the server's own network.
  *
  * @module safeFetch
  */
 import { lookup } from 'node:dns/promises'
 import { isIP } from 'node:net'
+import { Agent, fetch as undiciFetch } from 'undici'
 
 const MAX_REDIRECTS = 5
 
@@ -81,6 +83,49 @@ export function isPrivateAddress(ip) {
 }
 
 /**
+ * Throw unless there is at least one address and all of them are public.
+ *
+ * @param {string} host - Hostname, for the error message
+ * @param {Array<{ address: string }>} addresses
+ * @returns {void}
+ */
+function assertPublicAddresses(host, addresses) {
+	if (addresses.length === 0 || addresses.some(({ address }) => isPrivateAddress(address))) {
+		throw new Error(`Refusing to fetch ${host}: not a public address`)
+	}
+}
+
+/**
+ * Resolve a hostname, throwing unless every address it resolves to is public.
+ *
+ * @param {string} host
+ * @returns {Promise<import('node:dns').LookupAddress[]>}
+ */
+async function lookupPublic(host) {
+	const addresses = await lookup(host, { all: true })
+	assertPublicAddresses(host, addresses)
+	return addresses
+}
+
+/**
+ * DNS lookup used when a connection is opened. The socket connects to exactly the addresses
+ * checked here, with no second lookup.
+ *
+ * @type {import('node:net').LookupFunction}
+ */
+const connectLookup = (host, options, callback) => {
+	lookupPublic(host).then(
+		(addresses) => {
+			if (options.all) callback(null, addresses)
+			else callback(null, addresses[0].address, addresses[0].family)
+		},
+		(error) => callback(error, '')
+	)
+}
+
+const publicOnlyAgent = new Agent({ connect: { lookup: connectLookup } })
+
+/**
  * Throw unless `url` is http(s) and its host resolves only to public addresses.
  *
  * @param {string | URL} url
@@ -94,15 +139,14 @@ export async function assertPublicUrl(url) {
 	}
 
 	const host = parsed.hostname.replace(/^\[|\]$/g, '')
-	const addresses = isIP(host) ? [{ address: host }] : await lookup(host, { all: true })
-	if (addresses.length === 0 || addresses.some(({ address }) => isPrivateAddress(address))) {
-		throw new Error(`Refusing to fetch ${parsed.hostname}: not a public address`)
-	}
+	if (isIP(host)) assertPublicAddresses(host, [{ address: host }])
+	else await lookupPublic(host)
 	return parsed
 }
 
 /**
- * `fetch` for untrusted URLs: checks the URL and each redirect target with `assertPublicUrl`.
+ * `fetch` for untrusted URLs: checks the URL and each redirect target with `assertPublicUrl`,
+ * and only opens connections to public addresses.
  *
  * @param {string | URL} url
  * @param {RequestInit} [init]
@@ -111,7 +155,19 @@ export async function assertPublicUrl(url) {
 export async function safeFetch(url, init = {}) {
 	let current = await assertPublicUrl(url)
 	for (let hop = 0; hop <= MAX_REDIRECTS; hop++) {
-		const response = await fetch(current.href, { ...init, redirect: 'manual' })
+		// undici's own fetch: its Agent isn't guaranteed to work with the version built into Node
+		const response = /** @type {Response} */ (
+			/** @type {unknown} */ (
+				await undiciFetch(
+					current.href,
+					/** @type {import('undici').RequestInit} */ ({
+						...init,
+						redirect: 'manual',
+						dispatcher: publicOnlyAgent
+					})
+				)
+			)
+		)
 		const location = response.headers.get('location')
 		if (response.status < 300 || response.status >= 400 || !location) return response
 		current = await assertPublicUrl(new URL(location, current))
