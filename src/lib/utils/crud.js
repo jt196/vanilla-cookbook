@@ -174,6 +174,23 @@ export const patchRecipe = (uid, fields) =>
 	asResult(`/api/recipe/${uid}`, jsonInit('PATCH', fields), 'Error saving recipe field')
 
 /**
+ * Asks the AI to change a recipe by following an instruction. Nothing is saved.
+ * @param {import('$lib/utils/recipeEdit').RecipeText} recipe
+ * @param {string} instruction
+ * @returns {Promise<{ success: boolean, data?: { changes: import('$lib/utils/recipeEdit').RecipeText, summary: string }, error?: string, code?: string | null }>}
+ */
+export const requestRecipeEdit = (recipe, instruction) =>
+	asResult('/api/recipe/edit', jsonInit('POST', { recipe, instruction }), 'Error editing recipe')
+
+/**
+ * Runs one of the AI cleanup actions on some recipe text. Nothing is saved.
+ * @param {{ type: 'ingredients' | 'directions' | 'nutrition' | 'suggestions', content: string, ingredients?: string, userUnits?: string, language?: string }} options
+ * @returns {Promise<{ success: boolean, data?: any, error?: string, code?: string | null }>}
+ */
+export const cleanupRecipeText = (options) =>
+	asResult('/api/recipe/cleanup', jsonInit('POST', options), 'Error cleaning up recipe text')
+
+/**
  * Updates an existing recipe.
  * @param {FormData} formData - Recipe JSON under `recipe`, optional files under `images`.
  * @param {string} recipeId

@@ -254,6 +254,12 @@ describe('PATCH /api/recipe/[uid]', () => {
 		expect((await res.json()).recipe).toEqual({ notes: 'Less salt' })
 	})
 
+	it('keeps the original directions when an AI summary is saved in place', async () => {
+		const body = { directions: 'Short', directions_original: 'Long text' }
+		await patch(body)
+		expect(vi.mocked(prisma.recipe.update).mock.calls[0][0].data).toEqual(body)
+	})
+
 	it('reads times together with the stored ones, so the total still adds up', async () => {
 		vi.mocked(prisma.recipe.findUnique).mockResolvedValue(
 			fake({ uid: 'r1', userId: 'u1', prep_time: 'PT10M', cook_time: null, total_time: null })
