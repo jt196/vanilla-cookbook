@@ -133,6 +133,9 @@ importers:
       sharp:
         specifier: ^0.35.5
         version: 0.35.6(@types/node@26.6.6)
+      undici:
+        specifier: ^8.12.3
+        version: 8.12.3
       unzipper:
         specifier: ^0.12.5
         version: 0.12.5

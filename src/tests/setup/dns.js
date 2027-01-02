@@ -6,3 +6,10 @@ import { vi } from 'vitest'
 vi.mock('node:dns/promises', () => ({
 	lookup: vi.fn(async () => [{ address: '93.184.216.34', family: 4 }])
 }))
+
+// safeFetch uses undici's fetch, so send it to the global `fetch` that tests stub.
+// safeFetch.connect.test.js uses the real one.
+vi.mock('undici', async (importOriginal) => ({
+	...(await importOriginal()),
+	fetch: (url, init) => globalThis.fetch(url, init)
+}))
