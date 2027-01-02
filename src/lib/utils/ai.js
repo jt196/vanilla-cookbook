@@ -427,7 +427,7 @@ export async function generateRecipeWithLLM({
  * @param {string} [options.model] - Specific model to use
  * @returns {Promise<any>} The parsed JSON output
  */
-export async function editRecipeWithLLM({ prompt, provider, model }) {
+export async function runRecipePromptWithLLM({ prompt, provider, model }) {
 	const messages = [
 		new SystemMessage('You are an expert recipe editing AI. Respond with JSON only.'),
 		new HumanMessage(prompt)

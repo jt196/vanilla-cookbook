@@ -1,5 +1,5 @@
 import { requireAuth } from '$lib/server/authHelpers'
-import { editRecipeWithLLM } from '$lib/utils/ai'
+import { runRecipePromptWithLLM } from '$lib/utils/ai'
 import { json } from '@sveltejs/kit'
 import { resolveAIConfig } from '$lib/server/aiHelpers'
 import { parseNutritionInfo, serializeNutritionEntries } from '$lib/utils/nutrition'
@@ -235,7 +235,7 @@ Return format:
 			)
 		}
 
-		const response = await editRecipeWithLLM({
+		const response = await runRecipePromptWithLLM({
 			prompt,
 			provider: aiConfig.provider,
 			model: aiConfig.model || undefined
