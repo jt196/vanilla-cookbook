@@ -501,7 +501,7 @@
 			const response = await fetch('/api/recipe/cleanup', {
 				method: 'POST',
 				headers: { 'Content-Type': 'application/json' },
-				body: JSON.stringify({ type: 'suggestions', content })
+				body: JSON.stringify({ type: 'suggestions', content, language: userLanguage })
 			})
 
 			if (!response.ok) {

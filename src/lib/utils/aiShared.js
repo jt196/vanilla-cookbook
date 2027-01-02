@@ -1,4 +1,5 @@
 import { languageLabels } from '$lib/submodules/recipe-ingredient-parser/src/i18n'
+import { condenseHtml, MAX_LLM_CONTENT } from './parse/condenseHtml.js'
 
 export const RECIPE_JSON_SHAPE = `{
   "name": "",
@@ -21,7 +22,8 @@ const languageMap = languageLabels
 
 /**
  * Build the LLM prompt for extracting a recipe from pasted text, page HTML or an image.
- * Content is truncated to 40,000 characters.
+ * Content is limited to 40,000 characters; larger HTML pages are condensed to their visible
+ * text first (see `condenseHtml`).
  *
  * @param {{ inputLabel?: string, content?: string, url?: string, language?: string }} [options]
  *   `inputLabel` is 'Text', 'HTML' or 'Image'; `url` is only included for HTML;
@@ -35,13 +37,15 @@ export function buildRecipeExtractionPrompt({
 	language = 'eng'
 } = {}) {
 	const blockType = inputLabel
-	const urlLine = inputLabel.toLowerCase() === 'html' && url ? `\nURL: ${url}` : ''
-	const trimmedContent = content?.substring(0, 40000) || ''
+	const isHtml = inputLabel.toLowerCase() === 'html'
+	const urlLine = isHtml && url ? `\nURL: ${url}` : ''
+	const trimmedContent = isHtml
+		? condenseHtml(content || '')
+		: content?.substring(0, MAX_LLM_CONTENT) || ''
 	const languageName = languageMap[language] || 'English'
-	const htmlInstruction =
-		inputLabel.toLowerCase() === 'html'
-			? '1. If the content is HTML, check for structured data like Schema.org Recipe JSON-LD.'
-			: '1. Parse the content like user-pasted recipe text or OCR from an image.'
+	const htmlInstruction = isHtml
+		? '1. If the content is HTML, check for structured data like Schema.org Recipe JSON-LD.'
+		: '1. Parse the content like user-pasted recipe text or OCR from an image.'
 	const subject = { html: 'page', image: 'image' }[inputLabel.toLowerCase()] || 'text'
 	const noRecipeInstruction = `\nIMPORTANT: If the ${subject} does not contain actual recipe ingredients or cooking instructions, return ONLY: {"_noRecipe": true}`
 
@@ -80,7 +84,7 @@ ${blockType}:
  * @returns {string}
  */
 export function buildVideoTextExtractionPrompt({ content = '', url = '', language = 'eng' } = {}) {
-	const trimmedContent = content.substring(0, 40000)
+	const trimmedContent = content.substring(0, MAX_LLM_CONTENT)
 	const urlLine = url ? `\nSource URL: ${url}` : ''
 	const languageName = languageMap[language] || 'English'
 

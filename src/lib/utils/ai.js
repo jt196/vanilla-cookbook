@@ -7,6 +7,7 @@ import {
 	parseRecipeJsonOutput,
 	RECIPE_JSON_SHAPE
 } from '$lib/utils/aiShared'
+import { buildRecipeEditPrompt } from '$lib/utils/recipeEdit'
 
 /**
  * Map of measurement system codes to human-readable descriptions for AI prompts
@@ -342,8 +343,7 @@ export async function extractRecipeFromVideoText({
  * @param {string} [options.content=''] - Text/HTML content to extract from
  * @param {string} [options.type='html'] - Content type: 'html', 'text', or 'image'
  * @param {string} [options.url=''] - Source URL (for HTML extraction)
- * @param {Buffer} [options.imageBuffer] - Image data (for image extraction)
- * @param {string} [options.imageMimeType] - Image MIME type
+ * @param {Buffer[]} [options.images] - JPEG photos of the recipe, in page order (for image extraction)
  * @param {string} [options.language='eng'] - Language code for output
  * @returns {Promise<Object>} Parsed recipe object
  */
@@ -353,33 +353,37 @@ export async function extractRecipeWithLLM({
 	content = '',
 	type = 'html',
 	url = '',
-	imageBuffer,
-	imageMimeType,
+	images = [],
 	language = 'eng'
 }) {
 	/** @type {import('@langchain/core/messages').BaseMessage[]} */
 	const messages = [new SystemMessage('You are an expert recipe extraction AI.')]
 
 	if (type === 'image') {
-		if (!imageBuffer || !imageMimeType) {
+		if (!images.length) {
 			throw new Error('Missing image data')
 		}
 
-		const imageDataURI = bufferToBase64ImageDataURI(imageBuffer, imageMimeType)
 		const prompt = buildRecipePrompt('Image', '', '', language)
+		const pagesNote =
+			images.length > 1
+				? `\n\nThe ${images.length} images are photos of the same recipe, in order. Combine them into one recipe.`
+				: ''
 
 		messages.push(
 			new HumanMessage({
 				content: [
-					{ type: 'text', text: prompt },
-					{ type: 'image_url', image_url: { url: imageDataURI } }
+					{ type: 'text', text: prompt + pagesNote },
+					...images.map((image) => ({
+						type: 'image_url',
+						image_url: { url: bufferToBase64ImageDataURI(image, 'image/jpeg') }
+					}))
 				]
 			})
 		)
 	} else {
-		const trimmedContent = content.substring(0, 40000)
 		const blockType = type === 'html' ? 'HTML' : 'Text'
-		const prompt = buildRecipePrompt(blockType, trimmedContent, url, language)
+		const prompt = buildRecipePrompt(blockType, content, url, language)
 
 		messages.push(new HumanMessage(prompt))
 	}
@@ -414,6 +418,25 @@ export async function generateRecipeWithLLM({
 }
 
 /**
+ * Run a complete prompt that edits or comments on an existing recipe (clean-up, tips). The
+ * prompt is sent whole, so it must state its own rules, language and JSON output format.
+ *
+ * @param {Object} options
+ * @param {string} options.prompt - The full prompt, including the recipe text
+ * @param {string} [options.provider] - LLM provider (openai, anthropic, etc.)
+ * @param {string} [options.model] - Specific model to use
+ * @returns {Promise<any>} The parsed JSON output
+ */
+export async function runRecipePromptWithLLM({ prompt, provider, model }) {
+	const messages = [
+		new SystemMessage('You are an expert recipe editing AI. Respond with JSON only.'),
+		new HumanMessage(prompt)
+	]
+
+	return invokeLLM({ provider, model, type: 'text', messages })
+}
+
+/**
  * Translate an existing recipe object to a target language using an LLM.
  *
  * @param {Object} options
@@ -434,6 +457,32 @@ export async function translateRecipeWithLLM({
 	const messages = [
 		new SystemMessage('You are an expert recipe translation AI.'),
 		new HumanMessage(buildRecipeTranslatePrompt(recipe, language, fromLanguage))
+	]
+
+	return invokeLLM({ provider, model, type: 'text', messages })
+}
+
+/**
+ * Change a recipe by following a free-text instruction ("make it vegan") using an LLM.
+ *
+ * @param {Object} options
+ * @param {import('$lib/utils/recipeEdit').RecipeText} options.recipe - Recipe text to change
+ * @param {string} options.instruction - What the user wants done
+ * @param {string} [options.provider]
+ * @param {string} [options.model]
+ * @param {string} [options.language='eng'] - Language for the summary of the changes
+ * @returns {Promise<any>} The model's raw answer; check it with `readRecipeEdit`
+ */
+export async function editRecipeWithLLM({
+	recipe,
+	instruction,
+	provider,
+	model,
+	language = 'eng'
+}) {
+	const messages = [
+		new SystemMessage('You are an expert recipe editing AI.'),
+		new HumanMessage(buildRecipeEditPrompt({ recipe, instruction, language }))
 	]
 
 	return invokeLLM({ provider, model, type: 'text', messages })

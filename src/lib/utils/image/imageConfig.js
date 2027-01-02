@@ -38,6 +38,13 @@ function parseGenerationSize(raw, fallbackDimension) {
 }
 
 export const RECIPE_IMAGE_MAX_DIMENSION = parseMaxDimension(env.RECIPE_IMAGE_MAX_DIMENSION)
+
+/**
+ * Size for photos an AI model reads recipes from. Small print on a full page is hard to read
+ * below 1568px, which is also the most that some models use.
+ */
+export const AI_PHOTO_MAX_DIMENSION = Math.max(RECIPE_IMAGE_MAX_DIMENSION, 1568)
+
 export const RECIPE_IMAGE_GENERATION_SIZE = parseGenerationSize(
 	env.RECIPE_IMAGE_GENERATION_SIZE,
 	RECIPE_IMAGE_MAX_DIMENSION

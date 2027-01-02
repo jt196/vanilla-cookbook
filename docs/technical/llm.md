@@ -58,12 +58,15 @@ Migration from v0.3.x to v1.x was completed with smoke tests verifying provider 
   - Uses `extractRecipeWithLLM` (text/html parse) or `generateRecipeWithLLM` (prompt-to-recipe).
 - `src/routes/api/recipe/scrape/[url]/+server.js`
   - Structured scrape first; LLM fallback when standard extraction is incomplete.
+  - Pages over 40,000 characters are condensed to their title and description tags, recipe JSON-LD and visible text before they go into the prompt (`condenseHtml`).
 - `src/routes/api/recipe/parse/image/+server.js`
   - Uses `extractRecipeWithLLM` with image content blocks.
 - `src/routes/api/recipe/translate/+server.js`
   - Uses `translateRecipeWithLLM`.
+- `src/routes/api/recipe/edit/+server.js`
+  - Uses `editRecipeWithLLM` to change a recipe by following a free-text instruction. Returns only the changed fields and a summary, and saves nothing. An answer without a summary is treated as cut off and rejected.
 - `src/routes/api/recipe/cleanup/+server.js`
-  - Uses LLM generation path for cleanup/normalization tasks.
+  - Uses `runRecipePromptWithLLM`, which sends each cleanup or tips prompt whole.
 
 ### Prompting and output contracts
 

@@ -151,8 +151,10 @@ const PATCHABLE_FIELDS = [
 	'total_time',
 	'servings',
 	'ingredients',
+	'ingredients_original',
 	'equipment',
 	'directions',
+	'directions_original',
 	'notes',
 	'nutritional_info'
 ]

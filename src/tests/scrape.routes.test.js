@@ -95,7 +95,7 @@ describe('API Routes - /api/recipe/scrape/[url]', () => {
 		expect(extractRecipeWithLLM).not.toHaveBeenCalled()
 	})
 
-	it('attempts AI fallback when scrape failure still includes HTML content', async () => {
+	it('attempts AI fallback when scrape failure still includes HTML content, in the user language', async () => {
 		const scrapeError = Object.assign(
 			new Error('Upstream site returned HTTP 402 Payment Required'),
 			{ html: '<html><body>blocked page</body></html>' }
@@ -119,7 +119,7 @@ describe('API Routes - /api/recipe/scrape/[url]', () => {
 						'https://www.allrecipes.com/recipe/239541/chef-johns-fresh-salmon-cakes/'
 					)
 				},
-				locals: userLocals
+				locals: { user: { ...userLocals.user, language: 'deu' } }
 			})
 		)
 		const data = await response.json()
@@ -130,7 +130,8 @@ describe('API Routes - /api/recipe/scrape/[url]', () => {
 			expect.objectContaining({
 				provider: 'openai',
 				type: 'html',
-				content: '<html><body>blocked page</body></html>'
+				content: '<html><body>blocked page</body></html>',
+				language: 'deu'
 			})
 		)
 	})
