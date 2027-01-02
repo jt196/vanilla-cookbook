@@ -128,13 +128,13 @@ describe('parseHelpersClient', () => {
 			})
 		})
 
-		it('handleImage requires an image and sends at most 5 plus the language', async () => {
+		it('handleImage requires an image and sends at most 3 plus the language', async () => {
 			await expect(handleImage(null, [])).rejects.toMatchObject({ code: 'recipeNew.msg.noImage' })
 
 			fetchMock.mockResolvedValue(json(200, rawRecipe))
 			await handleImage(null, Array(7).fill(file), 'ita')
 			const body = fetchMock.mock.calls[0][1].body
-			expect(body.getAll('image')).toHaveLength(5)
+			expect(body.getAll('image')).toHaveLength(3)
 			expect(body.get('language')).toBe('ita')
 		})
 

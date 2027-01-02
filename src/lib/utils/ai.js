@@ -343,8 +343,7 @@ export async function extractRecipeFromVideoText({
  * @param {string} [options.content=''] - Text/HTML content to extract from
  * @param {string} [options.type='html'] - Content type: 'html', 'text', or 'image'
  * @param {string} [options.url=''] - Source URL (for HTML extraction)
- * @param {Buffer} [options.imageBuffer] - Image data (for image extraction)
- * @param {string} [options.imageMimeType] - Image MIME type
+ * @param {Buffer[]} [options.images] - JPEG photos of the recipe, in page order (for image extraction)
  * @param {string} [options.language='eng'] - Language code for output
  * @returns {Promise<Object>} Parsed recipe object
  */
@@ -354,33 +353,37 @@ export async function extractRecipeWithLLM({
 	content = '',
 	type = 'html',
 	url = '',
-	imageBuffer,
-	imageMimeType,
+	images = [],
 	language = 'eng'
 }) {
 	/** @type {import('@langchain/core/messages').BaseMessage[]} */
 	const messages = [new SystemMessage('You are an expert recipe extraction AI.')]
 
 	if (type === 'image') {
-		if (!imageBuffer || !imageMimeType) {
+		if (!images.length) {
 			throw new Error('Missing image data')
 		}
 
-		const imageDataURI = bufferToBase64ImageDataURI(imageBuffer, imageMimeType)
 		const prompt = buildRecipePrompt('Image', '', '', language)
+		const pagesNote =
+			images.length > 1
+				? `\n\nThe ${images.length} images are photos of the same recipe, in order. Combine them into one recipe.`
+				: ''
 
 		messages.push(
 			new HumanMessage({
 				content: [
-					{ type: 'text', text: prompt },
-					{ type: 'image_url', image_url: { url: imageDataURI } }
+					{ type: 'text', text: prompt + pagesNote },
+					...images.map((image) => ({
+						type: 'image_url',
+						image_url: { url: bufferToBase64ImageDataURI(image, 'image/jpeg') }
+					}))
 				]
 			})
 		)
 	} else {
-		const trimmedContent = content.substring(0, 40000)
 		const blockType = type === 'html' ? 'HTML' : 'Text'
-		const prompt = buildRecipePrompt(blockType, trimmedContent, url, language)
+		const prompt = buildRecipePrompt(blockType, content, url, language)
 
 		messages.push(new HumanMessage(prompt))
 	}

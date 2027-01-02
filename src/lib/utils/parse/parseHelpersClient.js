@@ -1,4 +1,5 @@
 import { nutritionProcess } from '$lib/utils/filters'
+import { shrinkPhoto } from '$lib/utils/image/shrinkPhoto'
 
 // Long enough for the server's AI fallback, which can take a minute or more
 const SCRAPE_TIMEOUT_MS = 120000
@@ -186,7 +187,7 @@ export async function handleParse(
 }
 
 /**
- * Parse a recipe from up to 5 photos with AI.
+ * Parse a recipe from up to 3 photos with AI. Large photos are shrunk before upload.
  *
  * @param {Event|null} event - Optional event to prevent default on.
  * @param {File|File[]} imageInput - The selected image file(s).
@@ -200,7 +201,8 @@ export async function handleImage(event = null, imageInput, language = 'eng') {
 	if (!files.length) throw makeCodedError('No image provided', 'recipeNew.msg.noImage')
 
 	const formData = new FormData()
-	files.slice(0, 5).forEach((file) => formData.append('image', file))
+	const photos = await Promise.all(files.slice(0, 3).map(shrinkPhoto))
+	photos.forEach((photo) => formData.append('image', photo))
 	formData.append('language', language)
 
 	return toFormRecipe(

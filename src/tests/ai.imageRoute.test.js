@@ -6,15 +6,13 @@ vi.mock('$lib/utils/ai', () => ({ extractRecipeWithLLM: vi.fn() }))
 vi.mock('$lib/server/aiHelpers', () => ({ resolveAIConfig: vi.fn() }))
 vi.mock('$lib/server/authHelpers', () => ({ requireAuth: vi.fn() }))
 vi.mock('$lib/utils/image/imageBackend', () => ({
-	resizeImageBuffer: vi.fn(async (buffer) => buffer),
-	stitchImages: vi.fn(async () => Buffer.from('stitched'))
+	preparePhotoForAI: vi.fn(async (buffer) => Buffer.from(`ready-${buffer}`))
 }))
 vi.mock('file-type', () => ({ fileTypeFromBuffer: vi.fn() }))
 
 import { extractRecipeWithLLM } from '$lib/utils/ai'
 import { resolveAIConfig } from '$lib/server/aiHelpers'
 import { requireAuth } from '$lib/server/authHelpers'
-import { stitchImages } from '$lib/utils/image/imageBackend'
 import { fileTypeFromBuffer } from 'file-type'
 import { POST } from '../routes/api/recipe/parse/image/+server.js'
 import { fake } from './helpers/fake.js'
@@ -72,17 +70,17 @@ describe('POST /api/recipe/parse/image', () => {
 		const res = await post(imageRequest(1))
 		expect(res.status).toBe(200)
 		expect(await res.json()).toMatchObject({ name: 'Soup', _source: 'AI', _status: 'complete' })
-		expect(stitchImages).not.toHaveBeenCalled()
 		expect(extractRecipeWithLLM).toHaveBeenCalledWith(
 			expect.objectContaining({ type: 'image', provider: 'openai', language: 'deu' })
 		)
 	})
 
-	it('stitches at most three photos into one image', async () => {
+	it('sends at most three photos, separately and in order', async () => {
 		await post(imageRequest(5))
-		expect(vi.mocked(stitchImages).mock.calls[0][0]).toHaveLength(3)
 		expect(extractRecipeWithLLM).toHaveBeenCalledWith(
-			expect.objectContaining({ imageBuffer: Buffer.from('stitched') })
+			expect.objectContaining({
+				images: ['ready-img0', 'ready-img1', 'ready-img2'].map((text) => Buffer.from(text))
+			})
 		)
 	})
 

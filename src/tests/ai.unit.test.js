@@ -403,6 +403,27 @@ describe('extractRecipeWithLLM', () => {
 		expect(result.name).toBe("Chef John's Fresh Salmon Cakes")
 		expect(result.ingredients).toHaveLength(2)
 	})
+
+	it('sends each photo as its own JPEG, in order', async () => {
+		vi.stubEnv('LLM_IMAGE_MODEL', 'test-image-model')
+		const invoke = vi.fn().mockResolvedValue({ content: JSON.stringify(extractedRecipe) })
+		vi.mocked(ChatOpenAI).mockImplementation(function () {
+			return fake({ invoke })
+		})
+
+		await extractRecipeWithLLM({
+			provider: 'openai',
+			type: 'image',
+			images: [Buffer.from('one'), Buffer.from('two')]
+		})
+
+		const [prompt, ...photos] = invoke.mock.calls[0][0].at(-1).content
+		expect(prompt.text).toContain('The 2 images are photos of the same recipe')
+		expect(photos.map((photo) => photo.image_url.url)).toEqual([
+			`data:image/jpeg;base64,${Buffer.from('one').toString('base64')}`,
+			`data:image/jpeg;base64,${Buffer.from('two').toString('base64')}`
+		])
+	})
 })
 
 describe('generateRecipeWithLLM', () => {

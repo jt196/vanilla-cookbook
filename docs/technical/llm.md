@@ -58,6 +58,7 @@ Migration from v0.3.x to v1.x was completed with smoke tests verifying provider 
   - Uses `extractRecipeWithLLM` (text/html parse) or `generateRecipeWithLLM` (prompt-to-recipe).
 - `src/routes/api/recipe/scrape/[url]/+server.js`
   - Structured scrape first; LLM fallback when standard extraction is incomplete.
+  - Pages over 40,000 characters are condensed to their title and description tags, recipe JSON-LD and visible text before they go into the prompt (`condenseHtml`).
 - `src/routes/api/recipe/parse/image/+server.js`
   - Uses `extractRecipeWithLLM` with image content blocks.
 - `src/routes/api/recipe/translate/+server.js`
